@@ -1,0 +1,68 @@
+{
+ "date": "2026-11-30",
+ "field": "policy",
+ "generated_at": "2026-11-29T22:06:14+00:00",
+ "fetched": 25,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:2e614879ed6dd468",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "Department of Justice Announces Nearly $150 Million to Hire Over 1,000 Law Enforcement Officers and Deputies",
+   "url": "https://www.justice.gov/usao-sdga/pr/department-justice-announces-nearly-150-million-hire-over-1000-law-enforcement",
+   "published": "2026-11-27T12:00:00+00:00",
+   "summary": "Through the Office of Community Oriented Policing Services (COPS Office), the Department of Justice today announced it has awarded nearly $150 million under the 2026 COPS Hiring Program (CHP). CHP is a competitive grant program that provides funding directly to state, local, tribal, and territorial law enforcement agencies to pay for the entry-level salaries and fringe benefits of newly hired and rehired full-time sworn officers/deputies to make America safe again.",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.justice.gov/usao-sdga/pr/department-justice-announces-nearly-150-million-hire-over-1000-law-enforcement",
+   "candidate": true
+  },
+  {
+   "id": "url:4385d42b841a87df",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "U.S. Attorney Toepfer Announces $3.7M in Grants to Hire 24 Law Enforcement Officers and Deputies in Northern Ohio",
+   "url": "https://www.justice.gov/usao-ndoh/pr/us-attorney-toepfer-announces-37m-grants-hire-24-law-enforcement-officers-and-deputies",
+   "published": "2026-11-27T12:00:00+00:00",
+   "summary": "U.S. Attorney David M. Toepfer has announced that the Justice Department’s Office of Community Oriented Policing Services has awarded $3,778,460 under the 2026 COPS Hiring Program.",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.justice.gov/usao-ndoh/pr/us-attorney-toepfer-announces-37m-grants-hire-24-law-enforcement-officers-and-deputies",
+   "candidate": true
+  },
+  {
+   "id": "url:fa4421e18f67d3bc",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "Department Of Justice Announces Nearly $150 Million To Hire Over 1,000 Law Enforcement Officers and Deputies",
+   "url": "https://www.justice.gov/usao-edtn/pr/department-justice-announces-nearly-150-million-hire-over-1000-law-enforcement",
+   "published": "2026-11-27T12:00:00+00:00",
+   "summary": "",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.justice.gov/usao-edtn/pr/department-justice-announces-nearly-150-million-hire-over-1000-law-enforcement",
+   "candidate": true
+  },
+  {
+   "id": "url:abff96987dd1c171",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "U.S. Attorney for the District of Kansas announces contribution to Protecting Americans from Fraud in Largest-Ever Crackdown on Scammers",
+   "url": "https://www.justice.gov/usao-ks/pr/us-attorney-district-kansas-announces-contribution-protecting-americans-fraud-largest",
+   "published": "2026-11-27T12:00:00+00:00",
+   "summary": "Justice Department’s Anti-Scam Surge Follows Executive Order Directing Government-Wide Crackdown on Predatory Schemes",
+   "tags": [],
+   "score": 3.75,
+   "primary_source": "https://www.justice.gov/usao-ks/pr/us-attorney-district-kansas-announces-contribution-protecting-americans-fraud-largest",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:2e614879ed6dd468",
+  "url:4385d42b841a87df",
+  "url:fa4421e18f67d3bc",
+  "url:abff96987dd1c171"
+ ],
+ "retries": []
+}

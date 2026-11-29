@@ -1,0 +1,26 @@
+{
+ "date": "2026-11-30",
+ "field": "ownership",
+ "generated_at": "2026-11-29T22:06:07+00:00",
+ "fetched": 32,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:82f6ecf5e113e175",
+   "field": "ownership",
+   "source": "api:Federal Register",
+   "title": "Mandatory Survey of U.S. Ownership of Foreign Securities as of December 31, 2026",
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24286/mandatory-survey-of-us-ownership-of-foreign-securities-as-of-december-31-2026",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "By this Notice, the Department of the Treasury is informing the public that it is conducting a mandatory survey of ownership of foreign securities by U.S. residents as of December 31, 2026. This Notice constitutes legal notification to all United States persons (defined below) who meet the reporting requirements set forth in this Notice that they must respond to, and comply with, this survey. The reporting form SHC (2026) and instructions may be printed from the Treasury website at: https://home.treasury.gov/data/treasury- international-capital-tic-system-home-page/tic-forms-instructions/ forms-shc.",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.federalregister.gov/documents/2026/11/30/2026-24286/mandatory-survey-of-us-ownership-of-foreign-securities-as-of-december-31-2026",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:82f6ecf5e113e175"
+ ],
+ "retries": []
+}
