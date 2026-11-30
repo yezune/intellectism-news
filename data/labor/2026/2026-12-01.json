@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-01",
+ "field": "labor",
+ "generated_at": "2026-11-30T22:07:04+00:00",
+ "fetched": 13,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:39e092eb83855053",
+   "field": "labor",
+   "source": "rss:US DOL",
+   "title": "US Labor Department cites New Jersey food manufacturer for continuing to expose workers to machine hazards",
+   "url": "http://www.dol.gov/newsroom/releases/osha/osha20261130",
+   "published": "2026-11-30T12:00:00+00:00",
+   "summary": "THOROFARE, NJ – The U.S. Department of Labor has cited a food manufacturer for failing to abate previous safety violations and for two repeat violations involving machine guarding hazards.&nbsp;Investigators with the Occupational Safety and Health Administration initially conducted an inspection of ACC Foods LLC in September 2025 under the National Emphasis Program on&nbsp;Amputations in Manufacturing Industries, resulting in violations for unguarded machine chains, sprockets, belts, and pulleys.&nbsp;OSHA then conducted a follow-up inspection of ACC Foods on April 28, 2026, and discovered no steps had been taken by the employer to abate the violations found in the initial inspection. The inspectors again found unguarded chains, rollers, pistons, cutters, conveyors, and sprockets on production lines that pose a hazard to employees.Consequently, the agency cited the employer for failure to abate the previous machine guarding violations and additionally cited ACC Foods for two repeat violations for failure to guard other belts and pulleys.&nbsp;OSHA proposed $342,265 in penalties.&nbsp;The employer has contested the findings before the independent Occupational Safety and Health Revie",
+   "tags": [],
+   "score": 5.25,
+   "primary_source": "http://www.dol.gov/newsroom/releases/osha/osha20261130",
+   "candidate": true
+  },
+  {
+   "id": "url:a9a8ba15ca2230de",
+   "field": "labor",
+   "source": "rss:UNI Global Union",
+   "title": "No union power without women’s power: Media, entertainment and arts unions hold first global women’s conference",
+   "url": "https://uniglobalunion.org/news/media-entertainment-arts-womens-conference/",
+   "published": "2026-11-30T14:22:55+00:00",
+   "summary": "More than 40 women trade unionists from 26 countries met in Bangkok on 30 November 2026 for the first UNI Media, Entertainment &#38; Arts (UNI MEI) Global Women Conference. In a resolution adopted at the close, they warned that the gender pay gap, after years of improvement in some countries, is growing again in many The post No union power without women’s power: Media, entertainment and arts unions hold first global women’s conference appeared first on UNI Global Union .",
+   "tags": [],
+   "score": 5.25,
+   "primary_source": "https://uniglobalunion.org/news/media-entertainment-arts-womens-conference/",
+   "candidate": true
+  },
+  {
+   "id": "url:842163ea8f1c5fba",
+   "field": "labor",
+   "source": "rss:UNI Global Union",
+   "title": "Building the future we want: UNI Youth rises in Bangkok",
+   "url": "https://uniglobalunion.org/news/uni-youth-rises-in-bangkok/",
+   "published": "2026-11-30T09:17:15+00:00",
+   "summary": "Meeting in person for the first time in ten years, young trade unionists from around the world have left the UNI Youth World Conference in Bangkok stronger, more united and more determined to build the future they want. Over 220 participants from 56 countries and 107 unions gathered in the Thai capital on 27–28 November The post Building the future we want: UNI Youth rises in Bangkok appeared first on UNI Global Union .",
+   "tags": [],
+   "score": 3.75,
+   "primary_source": "https://uniglobalunion.org/news/uni-youth-rises-in-bangkok/",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:39e092eb83855053",
+  "url:a9a8ba15ca2230de",
+  "url:842163ea8f1c5fba"
+ ],
+ "retries": []
+}
