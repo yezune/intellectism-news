@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-02",
+ "field": "labor",
+ "generated_at": "2026-12-01T22:08:14+00:00",
+ "fetched": 14,
+ "errors": {
+  "arxiv": "FetchError: HTTP 403: https://export.arxiv.org/api/query?search_query=cat%3Aecon.GN+AND+%28abs%3A%22labor%22+OR+abs%3A%22employment%22+OR+abs%3A%22automation%22+OR+abs%3A%22wage%22%29&sortBy=submittedDate&sortOrder=descending&max_results=100"
+ },
+ "items": [
+  {
+   "id": "url:e6de7719b05181c9",
+   "field": "labor",
+   "source": "rss:US DOL",
+   "title": "US Department of Labor investigation recovers $452K in back wages for 64 workers denied full wages by warehouse operator",
+   "url": "http://www.dol.gov/newsroom/releases/whd/whd20261201",
+   "published": "2026-12-01T12:00:00+00:00",
+   "summary": "FONTANA, CA&nbsp;– The U.S. Department of Labor has recovered $452,254 in back wages for 64 workers after an investigation found that a warehouse operator denied those workers their full wages, in violation of federal law.The department’s Wage and Hour Division determined that Arch Ebusiness International Inc. paid dock workers piece rates and warehouse workers daily rates, resulting in 19 employees earning less than the federal minimum wage, in violation of the Fair Labor Standards Act.&nbsp;Investigators also found that the employer failed to pay the required overtime premium of time and one-half the&nbsp;regular rate of pay for all hours worked over 40 in a workweek and did not maintain&nbsp;complete payroll records, a violation of the FLSA’s overtime requirements.&nbsp;Employees and employers can contact the Wage and Hour Division with questions and requests for&nbsp;compliance assistance&nbsp;at its toll-free helpline, 866-4US-WAGE (487-9243). Employers are encouraged to use the agency’s industry-specific&nbsp;compliance assistance toolkits&nbsp;to learn about their responsibilities under the laws enforced by the division.&nbsp;The agency’s&nbsp;PAID program offers employers a",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "http://www.dol.gov/newsroom/releases/whd/whd20261201",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:e6de7719b05181c9"
+ ],
+ "retries": []
+}

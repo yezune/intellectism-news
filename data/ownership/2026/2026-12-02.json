@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-02",
+ "field": "ownership",
+ "generated_at": "2026-12-01T22:08:21+00:00",
+ "fetched": 55,
+ "errors": {
+  "arxiv": "FetchError: HTTP 403: https://export.arxiv.org/api/query?search_query=cat%3Acs.CY+AND+%28abs%3A%22ownership%22+OR+abs%3A%22data%22+OR+abs%3A%22platform%22+OR+abs%3A%22antitrust%22%29&sortBy=submittedDate&sortOrder=descending&max_results=100"
+ },
+ "items": [
+  {
+   "id": "url:ba2975fd1c39037a",
+   "field": "ownership",
+   "source": "rss:DOJ",
+   "title": "Justice Department Obtains Remedies to Restore Competition in Critical Construction Products",
+   "url": "https://www.justice.gov/opa/pr/justice-department-obtains-remedies-restore-competition-critical-construction-products",
+   "published": "2026-12-01T12:00:00+00:00",
+   "summary": "The Antitrust Division announced today that it will require General Technologies Inc. (GTI) to refrain from conduct that would preserve its monopoly in products used in reinforcing concrete structures and to disclaim intellectual property acquired from a former competitor. These remedies address harm to competition caused by GTI’s acquisitions of its former rivals, Precision-Hayes International and P.T. Atlas Manufacturing.",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.justice.gov/opa/pr/justice-department-obtains-remedies-restore-competition-critical-construction-products",
+   "candidate": true
+  },
+  {
+   "id": "url:c7a914bda39f45f9",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "Privacy's Defenders Podcast: Privacy's Relay Race",
+   "url": "https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-privacys-relay-race",
+   "published": "2026-12-01T16:00:36+00:00",
+   "summary": "After 9/11, the FBI turned National Security Letters – a tool previously used sparingly to track spies – into a massive, secret program without judicial oversight. Companies receiving NSLs were ordered to produce customers’ records and never tell anyone, ever. A decade later, a small phone company called CREDO Mobile and a website protection company called Cloudflare decided to fight back. Each asked EFF to represent them; both were countersued by the government and remained EFF’s secret clients – even secret from each other – for more than six years. Today, a quarter-century after the Patriot Act, many of the surveillance technologies authorized in that moment are being used against people in the U.S., including those exercising their rights to protest and organize, and those simply trying to live their lives without being swept up by ICE. And as the AI era explodes, those technologies are becoming faster, cheaper, and more efficient. So the work to protect your privacy remains critical, even as EFF’s baton is passed to a new leader. Welcome to the fifth and final episode of “Privacy’s Defenders,” a podcast about the people – lawyers, journalists, hackers, and others – who’ve foug",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-privacys-relay-race",
+   "candidate": true
+  },
+  {
+   "id": "url:0ca0de17cd6b6c94",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "A New Tactic for Copyright Trolls Emerges",
+   "url": "https://www.eff.org/deeplinks/2026/12/new-tactic-copyright-trolls-emerges",
+   "published": "2026-12-01T20:39:48+00:00",
+   "summary": "It's already trivially easy to use copyright to censor critical speech. Copyright claims, either under the DMCA or through company policies like YouTube’s ContentID, provide a shortcut way to remove any content—true, parody, or simply opinion—that an institution, corporation, or public figure finds objectionable. Doing so is an assault on the promise of a free and open web with free and open exchanges of information, ideas, and creativity. We've been fighting this since it first started, and now we're fighting a new attack on free expression through copyright. In 2020, the Copyright Alternative in Small-Claims Enforcement Act (CASE Act) was sneaked into a giant omnibus bill at the end of the year. The CASE Act created a Copyright Claims Board (CCB), a pseudo-court that can hand out financial penalties as a result of claims lodged by anyone who is a rightsholder. In theory, you can avoid the CCB's actions and demand the person going after you go to a real court or drop the claim entirely by opting out of CCB jurisdiction. To do that, you can follow instructions that you’re supposed to receive when you are notified of a CCB action. And you should receive a reminder from the CCB about",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/new-tactic-copyright-trolls-emerges",
+   "candidate": true
+  },
+  {
+   "id": "url:64c64f6e043c2a3e",
+   "field": "ownership",
+   "source": "rss:DeepMind",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "published": "2026-12-01T16:58:29+00:00",
+   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "candidate": true
+  },
+  {
+   "id": "url:e093bb0035b60f22",
+   "field": "ownership",
+   "source": "rss:Hugging Face",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "published": "2026-11-30T22:15:02+00:00",
+   "summary": "",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:ba2975fd1c39037a",
+  "url:c7a914bda39f45f9",
+  "url:0ca0de17cd6b6c94",
+  "url:64c64f6e043c2a3e",
+  "url:e093bb0035b60f22"
+ ],
+ "retries": []
+}
