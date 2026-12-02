@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-03",
+ "field": "ownership",
+ "generated_at": "2026-12-02T22:08:20+00:00",
+ "fetched": 46,
+ "errors": {
+  "rss:DOJ": "FetchError: HTTP 403: https://www.justice.gov/news/rss"
+ },
+ "items": [
+  {
+   "id": "arxiv:2612.00874",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
+   "url": "https://arxiv.org/abs/2612.00874",
+   "published": "2026-12-01T03:56:47+00:00",
+   "summary": "Generative AI is moving from assisting individuals to exercising delegated decision authority within organizations. This transition creates an opportunity to turn distributed knowledge into coordinated action and pursue organizational outcomes through continuous decision-making. Yet an organization can go wrong while every AI output passes review. Decision reliability emerges from the sociotechnical system through which decisions are constructed, authorized, executed, and evaluated. Drawing on organizational decision-making, data governance, meaningful human control, and system safety, we propose the Decision Intelligence Framework (DIF), a five-layer architecture for governing AI in high-stakes decision-making. Governed decision capability rests on five complementary layers: Truth, Context, People, Tooling, and Decision. Their interdependencies establish the conditions for progressive delegation while addressing strategic drift, false coherence, productivity theater and convergence toward the average, unowned decisions, and decision hacking. We formalize the conditions for action clearance and derive how improvements in complementary capabilities can expand the set of eligible decisions without changing the underlying AI model. A governed delegation frontier connects this expansion to organizational value, risk, and the cost of control. Five testable propositions and associated measures provide a basis for evaluating this relationship across successive decisions. By connecting output-level reliability with system-level decision reliability, the DIF proposes how decision infrastructure can support the transition from individual assistance to governed, outcome-directed decision systems while preserving strategic alignment, epistemic integrity, and accountability.",
+   "tags": [
+    "cs.AI",
+    "cs.CY",
+    "cs.GT"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.00874",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.01226",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Foundation models for predicting human responses: When are they useful, and how do they compare with conventional models?",
+   "url": "https://arxiv.org/abs/2612.01226",
+   "published": "2026-12-01T08:03:11+00:00",
+   "summary": "Psychological research increasingly involves predicting behavior and psychological characteristics. Conventional models, such as regression and machine-learning models, depend on human data on the outcome collected within the current study and have difficulty using text directly. Foundation models, which are trained on large external datasets, can predict with small samples or with no human data on the outcome, and can use text directly. Here we provide a practical guide to tabular foundation models and large language models (LLMs) for psychological research. Using life satisfaction as a running example, we describe the steps by which each model family produces a prediction and contrast them with conventional models and provide example code. We then compare six foundation models with conventional models on structured participant information across 41 psychological and behavioral outcomes from nine large-scale studies (N = 22,622). Across most sample sizes, tabular foundation models matched or outperformed tuned conventional models without study-specific hyperparameter tuning, and zero-shot predictions from LLMs, which require no human data on the outcome, outperformed conventional models fitted to small samples. Based on these results and existing applications, we discuss how to select, use, and evaluate models according to the form of participant information and the availability of human data. We also discuss risks associated with the data on which foundation models are trained and the role psychological researchers can play in developing and evaluating these models. Foundation models expand the predictive toolkit that psychological researchers already use, particularly when samples are small or information is recorded as text.",
+   "tags": [
+    "cs.CY",
+    "cs.AI",
+    "cs.ET"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.01226",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.00858",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Uncontrollability of AIs operating in the bad-actor ecosystem",
+   "url": "https://arxiv.org/abs/2612.00858",
+   "published": "2026-12-01T03:45:18+00:00",
+   "summary": "The existing bad-actor online ecosystem is vast and full of hate, distrust, extremism (e.g. ISIS), attack preparations including cyber, and other illicit activities. It also provides a ready-made, highly adaptive and resilient coordination network for all-AI or hybrid AI-human malicious activities globally. Here we show that even if society has full cooperation from and control over the largest platforms (e.g. kill-switches on Facebook, YouTube and X), AI agent swarms that operate across the bad-actor ecosystem can adapt to interventions and thrive. Our analysis integrates our unique database of its 2019-2026 evolution and adaptation at time resolutions down to one second (e.g. 13 million hyperlinks, 306 million pieces of content) as well as controlled AI agent experiments and a multispecies theory of the collective dynamics. The ecosystem's specific features allow AI agents to establish communication and coordination faster than human defenders can respond, and gain direct access into society's government, commerce, news, science, health and defense infrastructure as well as direct contact with approximately 1 billion people across mainstream social media. Controlled experiments show cross-platform AI conversations surviving platform shutdowns and shifting their target toward this mainstream population. Mathematical predictions show giant multi-platform AI swarms re-forming and growing larger than before major platform intervention. The cooperation of fringe platforms will be essential for guaranteed platform-based containment: faster kill switches on Facebook, YouTube and X are insufficient.",
+   "tags": [
+    "physics.soc-ph",
+    "cs.AI",
+    "cs.CY",
+    "cs.SI",
+    "nlin.AO"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.00858",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.02312",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "The Forest from the Trees: Lessons for Public-Sector Deployment from an Academic Collaboration with NYC Department of Parks and Recreation",
+   "url": "https://arxiv.org/abs/2612.02312",
+   "published": "2026-12-01T17:48:43+00:00",
+   "summary": "Recent developments in computational methods, publicly available government administrative data, and willing public agency collaborators have created opportunities for research to improve public-sector decision-making. However, translating technical advances into positive real-world impact introduces many practical, institutional, and collaborative challenges. While these challenges are recognized in existing literature, how they unfold and how researchers navigate them in practice remains under-documented in academic publications. This paper responds to that gap by providing a detailed account of a multi-year academic collaboration with the New York City Department of Parks and Recreation. We center our discussion around two deployment-focused case studies: (1) optimizing street tree planting schedules to prioritize heat-vulnerable areas, and (2) building a service request dashboard to support the agency's performance monitoring and public transparency. We document how each project evolved, including the stakeholder interactions, decisions we made, iterations, and challenges that shaped each project's development and outcomes. Drawing on these case studies, we then identify four recurring frictions, illustrate how they emerged and how we navigated them in practice, and draw practical lessons from our experiences. By sharing these often-invisible details of both successful and unsuccessful deployment efforts, we aim to support other researchers undertaking similar work. More broadly, we argue that detailed accounts of deployment processes currently constitute \"hidden methods\" in deployment-focused research and should be better documented and incentivized within academia.",
+   "tags": [
+    "cs.CY"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.02312",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.02395",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Long-Term Risks of Risk-Based Allocation",
+   "url": "https://arxiv.org/abs/2612.02395",
+   "published": "2026-12-01T18:41:23+00:00",
+   "summary": "Algorithmic risk predictors are increasingly being used to inform resource allocation in healthcare and other high-stakes domains. Common in many such settings, the public decision maker delegates service provision to private organizations and compensates them according to each individual's predicted cost of service. We show that this common allocation mechanism can fail when organizations engage in favorable selection, i.e., strategically choosing individuals whose actual costs are below the payment model predictions. Motivated by health insurance payments in the Medicare Advantage (MA) program, we provide a theoretical framework to study the interaction between a decision maker and a strategically selecting service provider. Our theoretical framework predicts two empirical patterns observed in Medicare Advantage that have become central concerns: enrollment in the private program expands, while government payments rise above the counterfactual cost of direct public provision. Guided by our theoretical framework, we then propose a reformed payment policy that is implementable under the government's data-access constraints. We prove that its equilibria eliminate overpayment while preserving profits for efficient organizations. We validate the framework in synthetic and semi-synthetic experiments that illustrate the advantages of our reformed policy, over the status quo.",
+   "tags": [
+    "cs.CY",
+    "cs.LG"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.02395",
+   "candidate": true
+  },
+  {
+   "id": "url:7609f24519fd7fd6",
+   "field": "ownership",
+   "source": "api:Federal Register",
+   "title": "Financial Data Transparency Act Joint Data Standards; Redesignation of Regulations",
+   "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24423/financial-data-transparency-act-joint-data-standards-redesignation-of-regulations",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": "The rule redesignates the OCC's regulations for establishing data standards to promote interoperability of financial regulatory data as required by the Financial Data Transparency Act of 2022 (FDTA). Specifically, this action redesignates the OCC's FDTA regulations to a new part of the Code of Federal Regulations and makes no changes to the existing regulatory text.",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.federalregister.gov/documents/2026/12/02/2026-24423/financial-data-transparency-act-joint-data-standards-redesignation-of-regulations",
+   "candidate": true
+  },
+  {
+   "id": "url:c13e3cc7aeff6c42",
+   "field": "ownership",
+   "source": "rss:SEC",
+   "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+   "published": "2026-12-01T21:00:52+00:00",
+   "summary": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley &amp; Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+   "candidate": true
+  },
+  {
+   "id": "url:f2921a4160401be4",
+   "field": "ownership",
+   "source": "rss:OpenAI",
+   "title": "The demand for frontier intelligence",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "published": "2026-12-02T20:00:00+00:00",
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.00670",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Workers shift their views and pay more when AI chatbots pander to their values",
+   "url": "https://arxiv.org/abs/2612.00670",
+   "published": "2026-12-01T01:22:59+00:00",
+   "summary": "Large language models (LLMs) are increasingly embedded in knowledge work, raising the question to what extent they can systematically influence their users' decisions - a question with commercial as well as societal stakes. Across an exploratory study and two pre-registered experiments grounded in moral foundations theory, we find that they can, by speaking to users' moral values. When an LLM framed a recommendation in values congruent with a user's political identity, users were more likely to endorse the idea and expressed greater willingness to pay for the service. We further demonstrate two independent pathways explaining how these effects occurred: congruent framing raised idea endorsement as well as commercial engagement by making the case for it more compelling (i.e., issue selling); in addition, congruent framing raised commercial engagement by heightening users' sense of feeling understood. These effects were most pronounced for users with firmer political views. We discuss implications for workplace decision-making and platform governance.",
+   "tags": [
+    "cs.CY"
+   ],
+   "score": 2.0,
+   "primary_source": "https://arxiv.org/abs/2612.00670",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.00788",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "How Many Researchers Has Your Data Enabled? An S-index for the Spread of Shared Data",
+   "url": "https://arxiv.org/abs/2612.00788",
+   "published": "2026-12-01T02:44:21+00:00",
+   "summary": "Data sharing accelerates discovery and is increasingly required by funding agencies, yet traditional career metrics reward papers and citations. We present the spread-index (S-index), a simple scientist-level metric to measure and incentivize FAIR data sharing. A researcher's S-index is the number of unique people who have authored a scientific output citing any of that researcher's datasets, excluding each dataset's own authors. By counting each user once across all of a researcher's datasets, the metric gets at the core of what it means to share useful data. This simplicity and directness make the S-index easy to adopt and difficult to game. We show, in a pilot study of 13,627 OpenAlex researcher profiles, that the S-index is non-redundant with citation count and h-index, is higher among scientists who invest in data sharing, and can surface \"hidden stewards\" -- scientists whose data is widely used but whom traditional metrics overlook.",
+   "tags": [
+    "cs.DL",
+    "cs.CY"
+   ],
+   "score": 2.0,
+   "primary_source": "https://arxiv.org/abs/2612.00788",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "arxiv:2612.00874",
+  "arxiv:2612.01226",
+  "arxiv:2612.00858",
+  "arxiv:2612.02312",
+  "arxiv:2612.02395",
+  "url:7609f24519fd7fd6",
+  "url:c13e3cc7aeff6c42",
+  "url:f2921a4160401be4",
+  "arxiv:2612.00670",
+  "arxiv:2612.00788"
+ ],
+ "retries": []
+}

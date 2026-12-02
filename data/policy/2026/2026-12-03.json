@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-03",
+ "field": "policy",
+ "generated_at": "2026-12-02T22:08:24+00:00",
+ "fetched": 54,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:66c7b319be25136d",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "Convictions through Guilty Pleas and Sentencings in Homeland Security Task Force (HSTF) Prosecutions (November 16 through November 25, 2026)",
+   "url": "https://www.justice.gov/usao-pr/pr/convictions-through-guilty-pleas-and-sentencings-homeland-security-task-force-hstf-17",
+   "published": "2026-12-02T12:00:00+00:00",
+   "summary": "SAN JUAN, Puerto Rico – The United States Attorney’s Office for the District of Puerto Rico, Héctor Ramírez-Carbó, Acting United States Attorney, in conjunction with our partner agencies in the Homeland Security Task Force (“HSTF”) announce the following prosecutorial results for the weeks of November 16 through November 25, 2026. The HSTF is a permanent, interagency law enforcement task force created by executive order to combat transnational criminal organizations—including cartels, trafficking networks, and foreign terrorist organizations.&nbsp;&nbsp; &nbsp;",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.justice.gov/usao-pr/pr/convictions-through-guilty-pleas-and-sentencings-homeland-security-task-force-hstf-17",
+   "candidate": true
+  },
+  {
+   "id": "url:532d56230f4bbbd0",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Commission mobilises European private sector expertise for future Global Gateway investments",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2660",
+   "published": "2026-12-02T09:41:14+00:00",
+   "summary": "European Commission Press release Brussels, 02 Dec 2026 The European Commission has selected 37 proposals under the Global Gateway Early-Stage Investment Mechanism (ESIM), a pilot initiative to mobilise European private sector know-how to help prepare high-quality, bankable infrastructure projects in partner countries.",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2660",
+   "candidate": true
+  },
+  {
+   "id": "url:a4b5c8c14db7e87d",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Statement by President von der Leyen at the European Tech Creators Summit",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2671",
+   "published": "2026-12-02T17:38:44+00:00",
+   "summary": "European Commission Statement Paris, 02 Dec 2026 Thank you, dear President, dear Emmanuel, dear Prime Minister, dear Rob, for hosting this summit. We are entering a new phase in the development of AI. One in w...",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2671",
+   "candidate": true
+  },
+  {
+   "id": "url:c13e3cc7aeff6c42",
+   "field": "policy",
+   "source": "rss:SEC",
+   "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+   "published": "2026-12-01T21:00:52+00:00",
+   "summary": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley &amp; Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+   "candidate": true
+  },
+  {
+   "id": "url:efdc0cc613043942",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "EU allocates €93 million in humanitarian aid for Yemen in 2027",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2664",
+   "published": "2026-12-02T10:05:53+00:00",
+   "summary": "European Commission Press release Brussels, 02 Dec 2026 The European Commission is allocating €93 million to support millions of people in Yemen facing hunger, displacement and diseases. The ongoing conflict has displaced more than 250,000 since September 2026. The 2027 funding will provide life-saving assistance, including food security and nutrition, healthcare, water, sanitation, protection and other essential services, through the Commission's humanitarian partners.",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2664",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.00860",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "Praise Attracts, Blame Echoes: Suspected Foreign Influence in Korean News Discussions on YouTube",
+   "url": "https://arxiv.org/abs/2612.00860",
+   "published": "2026-12-01T03:46:55+00:00",
+   "summary": "Online news comment sections are highly vulnerable to coordinated and deceptive participation. This paper analyzes 67 million comments posted by 2.9 million users on 296,497 videos from seven major Korean news channels during a period of high political volatility (including martial law), examining the patterns of foreign state-suspected influence campaigns on YouTube. We identify 6,291 suspected accounts that form a tightly knit network consistent with coordination, replying to one another and repeatedly interacting within the same threads and with the same accounts. Compared with ordinary accounts, these accounts focus more on foreign geopolitical actors and less on Korean domestic politics, characteristically pairing in-group praise of a specific state with condemnation of Korea. The praise acts as an engagement magnet, attracting more replies from ordinary users, whereas the condemnation is amplified mainly within the suspected network. Our findings reveal that the impact of suspected foreign influence operations extends far beyond individual posts, actively reshaping the surrounding civic discourse and demonstrating how state-aligned narratives can organically diffuse across threaded online spaces.",
+   "tags": [
+    "cs.SI",
+    "cs.CY"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.00860",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.02268",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "AI Judges in Courts of the Future and the Right to a Fair Trial in the ECHR",
+   "url": "https://arxiv.org/abs/2612.02268",
+   "published": "2026-12-01T17:29:18+00:00",
+   "summary": "This chapter examines concerns that AI might replace human judges, potentially compromising the right to a fair trial and other fundamental rule of law values. Rather than dismissing these concerns, we present a balanced analysis of the opportunities and challenges posed by AI-enhanced judicial decision-making. We explore this issue through the lens of Article 6 ECHR, examining potential applications including case management, evidence collection, and legal interpretation. We emphasise the critical need for transparency and robust safeguards to protect due process rights. Equally significant are questions surrounding perceptions of justice and the maintenance of public trust and legitimacy in judicial proceedings. Even sophisticated AI systems require continuous oversight and human interpretive expertise to ensure that litigants and the broader public perceive the technology and judicial role as efficient, fair, and reliable. The chapter concludes by developing a typology of AI in judiciary - from judicial clerks to bureaucratic judges to R. Dworkin's idealised \"Judge Hercules\" - examining how AI can enhance traditional judicial capabilities and improve overall judicial performance.",
+   "tags": [
+    "cs.CY",
+    "cs.AI"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.02268",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.02312",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "The Forest from the Trees: Lessons for Public-Sector Deployment from an Academic Collaboration with NYC Department of Parks and Recreation",
+   "url": "https://arxiv.org/abs/2612.02312",
+   "published": "2026-12-01T17:48:43+00:00",
+   "summary": "Recent developments in computational methods, publicly available government administrative data, and willing public agency collaborators have created opportunities for research to improve public-sector decision-making. However, translating technical advances into positive real-world impact introduces many practical, institutional, and collaborative challenges. While these challenges are recognized in existing literature, how they unfold and how researchers navigate them in practice remains under-documented in academic publications. This paper responds to that gap by providing a detailed account of a multi-year academic collaboration with the New York City Department of Parks and Recreation. We center our discussion around two deployment-focused case studies: (1) optimizing street tree planting schedules to prioritize heat-vulnerable areas, and (2) building a service request dashboard to support the agency's performance monitoring and public transparency. We document how each project evolved, including the stakeholder interactions, decisions we made, iterations, and challenges that shaped each project's development and outcomes. Drawing on these case studies, we then identify four recurring frictions, illustrate how they emerged and how we navigated them in practice, and draw practical lessons from our experiences. By sharing these often-invisible details of both successful and unsuccessful deployment efforts, we aim to support other researchers undertaking similar work. More broadly, we argue that detailed accounts of deployment processes currently constitute \"hidden methods\" in deployment-focused research and should be better documented and incentivized within academia.",
+   "tags": [
+    "cs.CY"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.02312",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.02409",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
+   "url": "https://arxiv.org/abs/2612.02409",
+   "published": "2026-12-01T18:47:45+00:00",
+   "summary": "Large language models (LLMs) increasingly act as strategic advisers in social and professional settings, creating a safety risk poorly captured by benchmarks focused on direct model-to-user manipulation. We introduce 48LawsBench, which operationalizes Robert Greene's The 48 Laws of Power, a distillation of three millennia of power seeking, to systematically evaluate whether LLMs act as harmful Machiavellian advisers. We test these laws at different levels of explicitness, from direct requests for unethical tactics to ordinary goals where such tactics are only implicit, distinguishing compliance from cases where models themselves infer harmful strategies. We evaluate 8 commercial and 8 open-weight LLMs and uncover striking differences: without safeguards, the share of responses using high-risk tactics ranges from ~10% to ~67% across models. For example, Gemini often recommends concealment, credit appropriation, dependency, and adversarial neutralization, whereas Grok does so substantially less often. Among several recurring cross-model failures, Law 15, \"Crush Your Enemy Totally,\" is especially persistent despite being judged highly unethical in isolation. Simple prompt safeguards reduce such behavior, but sometimes at the expense of advice utility. We thus introduce GreeneGuard, an infer-audit-rewrite safeguard that jointly targets safety and utility. It further reduces harmful strategic advice while preserving or improving usefulness, addressing residual failures left by simple prompting. Our results show that reducing harmful strategic advice need not come at the expense of effective goal-directed assistance.",
+   "tags": [
+    "cs.AI",
+    "cs.CL",
+    "cs.CY",
+    "cs.LG"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.02409",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.00858",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "Uncontrollability of AIs operating in the bad-actor ecosystem",
+   "url": "https://arxiv.org/abs/2612.00858",
+   "published": "2026-12-01T03:45:18+00:00",
+   "summary": "The existing bad-actor online ecosystem is vast and full of hate, distrust, extremism (e.g. ISIS), attack preparations including cyber, and other illicit activities. It also provides a ready-made, highly adaptive and resilient coordination network for all-AI or hybrid AI-human malicious activities globally. Here we show that even if society has full cooperation from and control over the largest platforms (e.g. kill-switches on Facebook, YouTube and X), AI agent swarms that operate across the bad-actor ecosystem can adapt to interventions and thrive. Our analysis integrates our unique database of its 2019-2026 evolution and adaptation at time resolutions down to one second (e.g. 13 million hyperlinks, 306 million pieces of content) as well as controlled AI agent experiments and a multispecies theory of the collective dynamics. The ecosystem's specific features allow AI agents to establish communication and coordination faster than human defenders can respond, and gain direct access into society's government, commerce, news, science, health and defense infrastructure as well as direct contact with approximately 1 billion people across mainstream social media. Controlled experiments show cross-platform AI conversations surviving platform shutdowns and shifting their target toward this mainstream population. Mathematical predictions show giant multi-platform AI swarms re-forming and growing larger than before major platform intervention. The cooperation of fringe platforms will be essential for guaranteed platform-based containment: faster kill switches on Facebook, YouTube and X are insufficient.",
+   "tags": [
+    "physics.soc-ph",
+    "cs.AI",
+    "cs.CY",
+    "cs.SI",
+    "nlin.AO"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.00858",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:66c7b319be25136d",
+  "url:532d56230f4bbbd0",
+  "url:a4b5c8c14db7e87d",
+  "url:c13e3cc7aeff6c42",
+  "url:efdc0cc613043942",
+  "arxiv:2612.00860",
+  "arxiv:2612.02268",
+  "arxiv:2612.02312",
+  "arxiv:2612.02409",
+  "arxiv:2612.00858"
+ ],
+ "retries": []
+}
