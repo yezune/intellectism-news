@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-04",
+ "field": "policy",
+ "generated_at": "2026-12-03T22:09:37+00:00",
+ "fetched": 46,
+ "errors": {
+  "arxiv": "ReadTimeout: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)"
+ },
+ "items": [
+  {
+   "id": "url:36a5b94ef2f1f8d5",
+   "field": "policy",
+   "source": "rss:EFF",
+   "title": "What This Week's Cryptography News Means for You",
+   "url": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you",
+   "published": "2026-12-03T20:38:31+00:00",
+   "summary": "This week, news broke about encryption algorithms that will affect people’s privacy. It’s a big deal, but not the end of the world. There are already better algorithms available, and while it requires a big, urgent push from industry, the message for users is simple: keep your software up to date so you’ll get the upgraded algorithms as quickly as possible. Practice digital hygiene basics , like unique passwords and two-factor authentication. That way, even if one website or service becomes less secure, you will still be safe elsewhere. There were in fact two separate cryptography announcements this week, one of which has much larger immediate implications. The first piece of news shows that, against a big enough quantum computer, the post-quantum standard algorithms behave differently than expected. At impractically large key sizes, they don’t get stronger by as much as cryptographers thought. But this is a theoretical finding, not a practical one: no amount of computation can exist that would make it make a difference. It points at useful research directions for cryptographers, but for everyday people, “nothingburger” would be an overstatement, and it’s not the focus of this post",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you",
+   "candidate": true
+  },
+  {
+   "id": "url:4f12a5f61ef9d848",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "Department of Justice Super Intelligence Task Force Issues Guidance for Corporate Compliance",
+   "url": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance",
+   "published": "2026-12-03T12:00:00+00:00",
+   "summary": "The U.S. Department of Justice, in coordination with its Super Intelligence (SI) Task Force, is announcing guidance that prosecutors will use when evaluating corporate compliance programs at companies that develop, deploy, or use SI. Today marks another important milestone for the Department in its commitment to investigate and prosecute SI misconduct to protect American innovation and our citizens.",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance",
+   "candidate": true
+  },
+  {
+   "id": "url:5cbb07ed8f845efa",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Joint statement following the first MERCOSUR-European Union Trade Council",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2693",
+   "published": "2026-12-03T19:43:16+00:00",
+   "summary": "European Commission Statement Montevideo, 03 Dec 2026 1. The first MERCOSUR–European Union Trade Council, established under the Interim Trade Agreement (ITA), met on 3 December 2026, in Montevideo, with the partici...",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2693",
+   "candidate": true
+  },
+  {
+   "id": "url:02c762ffd899d7ab",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Valencia and Regensburg win European Capital of Innovation Awards 2027",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2679",
+   "published": "2026-12-03T10:36:11+00:00",
+   "summary": "European Commission Press release Brussels, 03 Dec 2026 Today, the European Commission announced the winners of the 2027 European Capital of Innovation Awards (iCapital), marking the twelfth edition of a competition which recognises cities using innovation to improve the lives of their residents.",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2679",
+   "candidate": true
+  },
+  {
+   "id": "url:09f79f461a1c2ad1",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "EU commits €175 million in humanitarian aid for Syria in 2027",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2678",
+   "published": "2026-12-03T09:27:15+00:00",
+   "summary": "European Commission Press release Brussels, 03 Dec 2026 The European Commission is allocating €175 million in humanitarian aid for Syria in 2027 to address the urgent needs of vulnerable people suffering over the years of conflict, displacement and the deterioration of essential services.",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2678",
+   "candidate": true
+  },
+  {
+   "id": "url:295fb5e790c5644c",
+   "field": "policy",
+   "source": "rss:SEC",
+   "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+   "published": "2026-12-02T18:15:00+00:00",
+   "summary": "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940. The Commission’s guidance reminds investment advisers that they…",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+   "candidate": true
+  },
+  {
+   "id": "url:4aeb6a730abea2de",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Remarks by Commissioner Šefčovič at the press conference following the first MERCOSUR-European Union Trade Council",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2694",
+   "published": "2026-12-03T19:49:39+00:00",
+   "summary": "European Commission Speech Montevideo, 03 Dec 2026 Thank you, Minister Lubetkin – dear Mario – for your hospitality. Two years ago in Montevideo, we concluded the EU-Mercosur Partnership Agreement. It was the fi...",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2694",
+   "candidate": true
+  },
+  {
+   "id": "url:6647096bf25b5f28",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Keynote speech by Commissioner Albuquerque at the Digital Finance Summit 2026",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2682",
+   "published": "2026-12-03T10:59:18+00:00",
+   "summary": "European Commission Speech Brussels, 03 Dec 2026 Good morning, ladies and gentlemen. Many thanks to Fintech Belgium for the opportunity to take part in today's event. And I would like to congratulate the organ...",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2682",
+   "candidate": true
+  },
+  {
+   "id": "url:67cf39df32147d2d",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Daily News 03 / 12 / 2026",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2681",
+   "published": "2026-12-03T10:50:14+00:00",
+   "summary": "European Commission Daily news Brussels, 03 Dec 2026 Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements The Europ...",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2681",
+   "candidate": true
+  },
+  {
+   "id": "url:82527e93198f9658",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Video message by President von der Leyen at the Adopt AI Summit 2026",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2683",
+   "published": "2026-12-03T11:35:22+00:00",
+   "summary": "European Commission Speech Brussels, 03 Dec 2026 President Macron, dear Emmanuel, Ladies and gentlemen, Welcome to the 2026 Adopt AI Summit. You have come together from different countries, industries, and dis...",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2683",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:36a5b94ef2f1f8d5",
+  "url:4f12a5f61ef9d848",
+  "url:5cbb07ed8f845efa",
+  "url:02c762ffd899d7ab",
+  "url:09f79f461a1c2ad1",
+  "url:295fb5e790c5644c",
+  "url:4aeb6a730abea2de",
+  "url:6647096bf25b5f28",
+  "url:67cf39df32147d2d",
+  "url:82527e93198f9658"
+ ],
+ "retries": [
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CY+AND+%28abs%3A%22policy%22+OR+abs%3A%22regulation%22+OR+abs%3A%22governance%22+OR+abs%3A%22law%22%29&sortBy=submittedDate&sortOrder=descending&max_results=100",
+   "attempt": 1,
+   "status": 429,
+   "wait": 2
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CY+AND+%28abs%3A%22policy%22+OR+abs%3A%22regulation%22+OR+abs%3A%22governance%22+OR+abs%3A%22law%22%29&sortBy=submittedDate&sortOrder=descending&max_results=100",
+   "attempt": 2,
+   "status": null,
+   "wait": 5
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CY+AND+%28abs%3A%22policy%22+OR+abs%3A%22regulation%22+OR+abs%3A%22governance%22+OR+abs%3A%22law%22%29&sortBy=submittedDate&sortOrder=descending&max_results=100",
+   "attempt": 3,
+   "status": 429,
+   "wait": 10
+  }
+ ]
+}

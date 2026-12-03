@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-04",
+ "field": "ownership",
+ "generated_at": "2026-12-03T22:08:44+00:00",
+ "fetched": 63,
+ "errors": {
+  "arxiv": "ReadTimeout: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)"
+ },
+ "items": [
+  {
+   "id": "url:36a5b94ef2f1f8d5",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "What This Week's Cryptography News Means for You",
+   "url": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you",
+   "published": "2026-12-03T20:38:31+00:00",
+   "summary": "This week, news broke about encryption algorithms that will affect people’s privacy. It’s a big deal, but not the end of the world. There are already better algorithms available, and while it requires a big, urgent push from industry, the message for users is simple: keep your software up to date so you’ll get the upgraded algorithms as quickly as possible. Practice digital hygiene basics , like unique passwords and two-factor authentication. That way, even if one website or service becomes less secure, you will still be safe elsewhere. There were in fact two separate cryptography announcements this week, one of which has much larger immediate implications. The first piece of news shows that, against a big enough quantum computer, the post-quantum standard algorithms behave differently than expected. At impractically large key sizes, they don’t get stronger by as much as cryptographers thought. But this is a theoretical finding, not a practical one: no amount of computation can exist that would make it make a difference. It points at useful research directions for cryptographers, but for everyday people, “nothingburger” would be an overstatement, and it’s not the focus of this post",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you",
+   "candidate": true
+  },
+  {
+   "id": "url:95a7a7ed4c7edf08",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "The Justice Department Is Helping Patent Owners Dodge Antitrust Scrutiny",
+   "url": "https://www.eff.org/deeplinks/2026/12/justice-department-helping-patent-owners-dodge-antitrust-scrutiny",
+   "published": "2026-12-03T20:30:16+00:00",
+   "summary": "A patent grants its owner a limited monopoly over a certain technology. If a patent covers technology that is integrated into a technical standard, like streaming video, it can give it's owners leverage over an entire industry—with major consequences for consumers. When patent owners say they have inventions that are critical to a standard, the promises they make along the way matter. Often, industry standards-setting organizations will only agree to incorporate patents into a standardized technology if the patent owners agree to fair and reasonable licensing rates, sometimes called FRAND or RAND rates. If patent owners later violate those promises, there should be ways to hold them accountable. And when those violations undermine competition, they raise serious antitrust concerns. In two recent cases, Disney and Samsung have accused patent-holding companies of breaking their licensing promises. In both of those cases, an unexpected but powerful voice weighed in: the U.S. Department of Justice, which went out of its way to tip the scales in favor of the patent owners, and against arguments that could benefit consumers. Unfortunately, this is part of a broader pattern we’ve seen eme",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/justice-department-helping-patent-owners-dodge-antitrust-scrutiny",
+   "candidate": true
+  },
+  {
+   "id": "url:97eeb16efc6f3bb5",
+   "field": "ownership",
+   "source": "rss:OpenAI",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "published": "2026-12-02T08:00:00+00:00",
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "candidate": true
+  },
+  {
+   "id": "url:c794660dc50f3523",
+   "field": "ownership",
+   "source": "rss:Hugging Face",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "published": "2026-12-03T15:55:32+00:00",
+   "summary": "",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://huggingface.co/blog/allenai/molmo3",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:36a5b94ef2f1f8d5",
+  "url:95a7a7ed4c7edf08",
+  "url:97eeb16efc6f3bb5",
+  "url:c794660dc50f3523"
+ ],
+ "retries": [
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CY+AND+%28abs%3A%22ownership%22+OR+abs%3A%22data%22+OR+abs%3A%22platform%22+OR+abs%3A%22antitrust%22%29&sortBy=submittedDate&sortOrder=descending&max_results=100",
+   "attempt": 1,
+   "status": 429,
+   "wait": 2
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CY+AND+%28abs%3A%22ownership%22+OR+abs%3A%22data%22+OR+abs%3A%22platform%22+OR+abs%3A%22antitrust%22%29&sortBy=submittedDate&sortOrder=descending&max_results=100",
+   "attempt": 2,
+   "status": null,
+   "wait": 5
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.CY+AND+%28abs%3A%22ownership%22+OR+abs%3A%22data%22+OR+abs%3A%22platform%22+OR+abs%3A%22antitrust%22%29&sortBy=submittedDate&sortOrder=descending&max_results=100",
+   "attempt": 3,
+   "status": 429,
+   "wait": 10
+  }
+ ]
+}
