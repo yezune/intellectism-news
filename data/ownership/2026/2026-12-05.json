@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-05",
+ "field": "ownership",
+ "generated_at": "2026-12-04T22:06:00+00:00",
+ "fetched": 66,
+ "errors": {},
+ "items": [
+  {
+   "id": "arxiv:2612.05386",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Abundance through Automation: Robots, AI and Universal Desired Resources for a Society of Care",
+   "url": "https://arxiv.org/abs/2612.05386",
+   "published": "2026-12-03T10:04:39+00:00",
+   "summary": "Artificial intelligence and robotics make the automation of most human labor in production a concrete prospect, and a person whose only asset is such labor then has no claim on what machines produce. We design an institution for that economy from its technology. Production is carried out by cells, groups of robots run by an artificial steward, which have no owner and are bound by a public charter. A cell reproduces itself at cost, covers in full what illness or disability requires, and pays the rest to all persons as an equal and unconditional dividend. It keeps within an ecological budget, coordinates with other cells without a center, and opens its records to juries drawn by lot. We prove that a cell sustains itself without surplus, that the dividend makes a floor of goods, subsistence and education included, affordable at every price whether or not a person works, and that every equilibrium is efficient. Scarcity ends exactly when all desired bundles fit within the budget, and the motive for conflict over goods is bounded by the value of scarcity. Cells find prices at a known rate from footprint demands alone, pooled reserve keeps service through failures and covers care, and juries detect falsified records at a rate set by the civic competence of the population. Experiments on closed forms, synthetic economies and national emissions data measure each guarantee.",
+   "tags": [
+    "cs.CY"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.05386",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.05616",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Governing model memory: the operationalisation of enforcement of the right to erasure under the GDPR",
+   "url": "https://arxiv.org/abs/2612.05616",
+   "published": "2026-12-03T12:53:37+00:00",
+   "summary": "Deploying LLMs poses significant challenges for enforcing the right to erasure under Article 17 GDPR. Unlike traditional databases, LLMs lack mechanisms for the targeted removal of data and store information in distributed, probabilistic representations. Rather than diminishing fundamental rights, this technical complexity necessitates reexamining how the right to erasure is implemented and enforced under conditions of scale, opacity and probabilistic inference. This paper reconceptualises the right to erasure as a governance mechanism for regulating informational power within LLMs. Erasure in LLMs should be considered not just a technical process, but a socio-technical enforcement procedure involving accountability, verification and institutional governance. Acknowledging that erasure in LLMs is not an all or nothing concept, but admits degrees of approximation, this paper examines how erasure obligations can be operationalised, rather than asking whether perfect erasure is technically achievable. However, approximation does not equate to permissiveness. The paper also assesses whether existing technical unlearning approaches can meet the legal standards for erasure and considers how much model architecture and training design constrain or enable compliance. It argues that GDPR compliant erasure in LLMs cannot be achieved merely by suppressing output, as is currently done in practice, but requires verifiable elimination of a data points influence on the model.",
+   "tags": [
+    "cs.CY"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.05616",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.06041",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Algorithmic Amplification on X before National Elections in Europe",
+   "url": "https://arxiv.org/abs/2612.06041",
+   "published": "2026-12-03T16:42:35+00:00",
+   "summary": "Feed-ranking algorithms of social media platforms can impact public opinion, yet we have little insight into user feeds before elections. Here, we focus on understanding the default ``For You'' feed algorithm of X, formerly known as Twitter, before two key national elections of 2025 in the European Union: the German federal election and the Polish presidential election. We find that most recorded appearances of politicians' posts in the audited For You feeds came from right-wing parties. The most frequently appearing accounts included far-right politicians and activists, as well as the owner of X, Elon Musk, who in 2025 supported Germany's far-right AfD. We find that political parties at both ends of the German and Polish ideological spectra are overrepresented relative to their posting activity. To study the factors associated with post appearances, we model recorded feed appearances and apply explainable AI techniques. After accounting for observed post and account characteristics, our results suggest that the visibility of parties at the extremes of the German and Polish political spectra was significantly amplified by the feed algorithm. We discuss the relationship of these findings to major platform updates introduced after the 2022 ownership change of X. Our results highlight the importance of platform transparency and independent auditing mechanisms, such as the ones introduced by the European Union's Digital Services Act.",
+   "tags": [
+    "cs.CY",
+    "cs.AI",
+    "cs.SI"
+   ],
+   "score": 3.5,
+   "primary_source": "https://arxiv.org/abs/2612.06041",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.04986",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "What Crosses Borders on Netflix? Origins, Markets, and Genre Signatures",
+   "url": "https://arxiv.org/abs/2612.04986",
+   "published": "2026-12-03T04:56:41+00:00",
+   "summary": "Global streaming platforms now shape which countries' content becomes visible abroad. A long-standing debate asks whether such platforms broaden cross-border exposure or repackage existing hierarchies. Prior work has compared national markets in aggregate or fit gravity models to bilateral flows, leaving open which titles travel from where to where. We answer this at the title level. Using nearly 440,000 weekly Netflix Top-10 entries from 94 markets over 236 weeks, we ask whether each title enters each foreign market's chart. These charts capture platform-mediated visibility, the joint result of catalog availability, audience demand, and algorithmic exposure. We report three findings. First, stable country baselines carry most of the predictive signal. The producing country matters most, the watching market less, and title content adds a modest but robust increment. Surprisingly, country-pair proximity, such as distance and shared language, adds little beyond these baselines, and this pattern replicates on Steam's game charts. Second, a few origin-genre combinations travel beyond what origin and genre separately predict. They are Korean drama and Japanese action and family films. Third, markets with strong domestic production respond differently. Korea and Japan receive fewer than half of foreign global hits, and those reaching Korea arrive nearly three weeks after their global debut. The United States and India receive about 70% of them within a week on average. Cross-border visibility on Netflix thus sits between the two views, structured by specific origin-genre signatures on top of a stable origin-and-consumer hierarchy.",
+   "tags": [
+    "cs.SI",
+    "cs.CY"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.04986",
+   "candidate": true
+  },
+  {
+   "id": "url:294380d1fa5d8b93",
+   "field": "ownership",
+   "source": "rss:Hugging Face",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "published": "2026-12-04T15:30:06+00:00",
+   "summary": "",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "arxiv:2612.05386",
+  "arxiv:2612.05616",
+  "arxiv:2612.06041",
+  "arxiv:2612.04986",
+  "url:294380d1fa5d8b93"
+ ],
+ "retries": []
+}
