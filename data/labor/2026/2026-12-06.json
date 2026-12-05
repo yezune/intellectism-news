@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-06",
+ "field": "labor",
+ "generated_at": "2026-12-05T22:05:41+00:00",
+ "fetched": 30,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:62ec0f768d32e0a6",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "Assistant(e) Administratif(ve) et Financier(e) de projet - G5 (Dakar, SN)",
+   "url": "https://jobs.ilo.org/job/Dakar-Assistant%28e%29-Administratif%28ve%29-et-Financier%28e%29-de-projet-G5/1463647333/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-05T00:00:00+00:00",
+   "summary": "Grade: G5 No. du poste: DC/DAKAR/G/2026/03 Date de publication: 05 décembre 2026 Date de clôture ( minuit, l'heure de Dakar ): 19 décembre Job ID: 13983 Département: BR Afrique Unité: ETD/BP-Dakar Lieu d'affectation: Dakar, Sénégal Durée : Durée Determinée Le BIT lance un appel à manifestation d'intérêt pour la position ci-dessus. Le processus de sélection n'est pas soumis aux règles et procédures définies à l'annexe I du Statut du personnel du BIT. Peuvent participer: Les candidats/tes internes du BIT, en accord avec les paragraphes 31 et 32 de l'annexe I du Statut du personnel. Les candidats/tes externes. Le BIT attache une grande importance à la diversité parmi son personnel. Les candidatures de femmes et d'hommes qualifiés, et aussi celles de personnes handicapées sont encouragées. Si vous vous trouvez dans l'incapacité de compléter le formulaire en ligne du fait d'un handicap, veuillez envoyer un courriel à ilojobs@ilo.org . Les candidatures émanant de personnes qualifiées originaires d'Etats Membres non représentés ou sous-représentés ou d'Etats Membres amenés à le devenir prochainement d'après les prévisions relatives aux effectifs retiendront particulièrement l'attention. O",
+   "tags": [],
+   "score": 5.25,
+   "primary_source": "https://jobs.ilo.org/job/Dakar-Assistant%28e%29-Administratif%28ve%29-et-Financier%28e%29-de-projet-G5/1463647333/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:62ec0f768d32e0a6"
+ ],
+ "retries": []
+}

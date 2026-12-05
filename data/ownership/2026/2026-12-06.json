@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-06",
+ "field": "ownership",
+ "generated_at": "2026-12-05T22:05:48+00:00",
+ "fetched": 54,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:8f604d7c810bbe36",
+   "field": "ownership",
+   "source": "api:Federal Register",
+   "title": "Amendment of Class D and Class E Airspace; Minneapolis, MN and St. Paul, MN",
+   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24560/amendment-of-class-d-and-class-e-airspace-minneapolis-mn-and-st-paul-mn",
+   "published": "2026-12-03T00:00:00+00:00",
+   "summary": "This action proposes to amend the Class D and Class E airspace at multiple airports in Minneapolis, MN, and St, Paul, MN. The FAA is proposing this action due to an airspace review conducted due to the decommissioning of the Minneapolis very high frequency omnidirectional range (VOR) as part of the VOR Minimum Operational Network (MON) Program. This action would also update the name and geographic coordinates of Anoka County/Blaine Airport (Janes Field), Minneapolis, MN; and St. Paul Downtown Airport/Holman Field, St. Paul, MN; and the geographic coordinates of Crystal Airport, Minneapolis, MN; Flying Cloud Airport, Minneapolis, MN; and Lake Elmo Airport, Minneapolis, MN, to coincide with the FAA's aeronautical database. This action would bring the airspace into compliance with FAA orders and support instrument flight rule (IFR) procedures and operations.",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.federalregister.gov/documents/2026/12/03/2026-24560/amendment-of-class-d-and-class-e-airspace-minneapolis-mn-and-st-paul-mn",
+   "candidate": true
+  },
+  {
+   "id": "url:149774eb547b279f",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "How EFF and Certbot Are Working to Protect Websites",
+   "url": "https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites",
+   "published": "2026-12-04T23:38:28+00:00",
+   "summary": "Earlier this week, news broke about encryption algorithms that will require an urgent push from industry to remedy. Right now, there’s a lot of work to do to protect people’s privacy, but we’re hard at work getting software like Certbot ready to protect nearly 50 million domains. If you’re a current Certbot user and just need to know what to do, jump down to directions at the bottom of this post. What Is Certbot? EFF has a long history of helping to spread the use of encryption. Certbot is part of EFF’s successful moonshot to encrypt the entire web and ensure we can connect and communicate privately and securely on the world’s websites. The modern web is an encrypted web because EFF builds and maintains its backbone. Secure communications over the web rely on HTTPS, which lets browsers verify the identity of web servers. For example, it lets you know that you really are on your bank’s website and protects the contents of the information you send them. This requires a digital certificate that used to cost potentially thousands of dollars for a single website every single year, and took time and effort to set up and maintain. So, in 2016 we built Certbot to fetch a certificate from L",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:8f604d7c810bbe36",
+  "url:149774eb547b279f"
+ ],
+ "retries": []
+}
