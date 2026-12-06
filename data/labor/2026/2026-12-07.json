@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-07",
+ "field": "labor",
+ "generated_at": "2026-12-06T22:05:33+00:00",
+ "fetched": 19,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:1f9fd053bed79b27",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "Internship on Reintegration for Migrant Workers Project (Dhaka, BD)",
+   "url": "https://jobs.ilo.org/job/Dhaka-Internship-on-Reintegration-for-Migrant-Workers-Project/1463659933/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-06T00:00:00+00:00",
+   "summary": "Grade: Internship Publication date: 6 December 2026 Application deadline (midnight local time): 16 December 2026 Vacancy no.: Intern/Dhaka/2026/01 Job ID: 13979 Department: RO-Asia and the Pacific Organization Unit: CO-Dhaka Location: Dhaka Duration of contract: 6 Months ILO Internship Programme provides an opportunity for talented individuals to: (a) increase understanding of relevant issues at the international level by involving them directly in the work of the Office and the application of ILO principles, programmes and strategies; (b) gain practical experience with the ILO directly related to their field of study. The internship programme is not intended to lead to a career in the ILO. There should be no expectation of further employment at the end of the internship. The ILO values diversity. We welcome applications from qualified women and men, particularly those with disabilities and from non- or under- represented member States. If you are unable to complete our online application form due to a disability, please send an email to ilojobs@ilo.org IMPORTANT: Please only apply for an internship if you fulfil the following two criteria: (1) You have no close relative serving in",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://jobs.ilo.org/job/Dhaka-Internship-on-Reintegration-for-Migrant-Workers-Project/1463659933/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  },
+  {
+   "id": "url:8e7f7b1bc3ebe48c",
+   "field": "labor",
+   "source": "api:Federal Register",
+   "title": "Becoming A Labor Arbitrator Refresher Course",
+   "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24775/becoming-a-labor-arbitrator-refresher-course",
+   "published": "2026-12-07T00:00:00+00:00",
+   "summary": "The Federal Mediation and Conciliation Service (FMCS) is issuing this notice to announce the Becoming A Labor Arbitrator (BALA) Refresher Course for the Agency.",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.federalregister.gov/documents/2026/12/07/2026-24775/becoming-a-labor-arbitrator-refresher-course",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:1f9fd053bed79b27",
+  "url:8e7f7b1bc3ebe48c"
+ ],
+ "retries": []
+}

@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-07",
+ "field": "ownership",
+ "generated_at": "2026-12-06T22:05:40+00:00",
+ "fetched": 48,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:8f77c3b122739b8f",
+   "field": "ownership",
+   "source": "api:Federal Register",
+   "title": "Cost of Living Adjustment to Royalty Rates for Webcaster Statutory License",
+   "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24792/cost-of-living-adjustment-to-royalty-rates-for-webcaster-statutory-license",
+   "published": "2026-12-07T00:00:00+00:00",
+   "summary": "The Copyright Royalty Judges (\"Judges\") announce cost of living adjustments (\"COLAs\") in the royalty rates that commercial and noncommercial noninteractive webcasters pay for eligible transmissions pursuant to the statutory licenses for the public performance of and for the making of ephemeral reproductions of sound recordings.",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.federalregister.gov/documents/2026/12/07/2026-24792/cost-of-living-adjustment-to-royalty-rates-for-webcaster-statutory-license",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:8f77c3b122739b8f"
+ ],
+ "retries": []
+}
