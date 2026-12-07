@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-08",
+ "field": "labor",
+ "generated_at": "2026-12-07T22:05:45+00:00",
+ "fetched": 18,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:773860c2a7d0a470",
+   "field": "labor",
+   "source": "rss:US DOL",
+   "title": "US Department of Labor recovers $414K in back wages for 110 employees denied full pay by Oklahoma City-based jewelry retailer",
+   "url": "http://www.dol.gov/newsroom/releases/whd/whd20261207",
+   "published": "2026-12-07T12:00:00+00:00",
+   "summary": "OKLAHOMA CITY – The U.S. Department of Labor has recovered $414,072 in back wages for 110 employees of Huntington Fine Jewelers Inc. after an investigation found the retailer violated federal minimum wage and overtime laws.&nbsp;The department’s Wage and Hour Division investigated the pay practices of Huntington Fine Jewelers Inc. and uncovered Fair Labor Standards Act violations at its six retail stores in Midwest City, Norman, Oklahoma City, Shawnee, Stillwater and Yukon. Violations included illegal deductions from employees’ paychecks for training expenses that reduced employees’ wages below the federal minimum wage of $7.25 per hour and failure to pay employees for required events held outside of their regular work hours.Investigators also found that the employer misapplied overtime exemptions for multiple staff members and failed to pay overtime to hourly staff who worked more than 40 hours in a workweek. Some staff were paid a day rate that did not include required overtime premiums, and commissions and nondiscretionary bonuses were not included in the regular rate of pay, which denied employees their full overtime compensation. The division assessed the retailer $48,288 in c",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "http://www.dol.gov/newsroom/releases/whd/whd20261207",
+   "candidate": true
+  },
+  {
+   "id": "url:954dc182c06dcb07",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "Internship on Labour Law and International Labour Standards (ILS) (Dhaka, BD)",
+   "url": "https://jobs.ilo.org/job/Dhaka-Internship-on-Labour-Law-and-International-Labour-Standards-%28ILS%29/1463736233/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-07T00:00:00+00:00",
+   "summary": "Grade: Internship Publication date: 7 December 2026 Application deadline (midnight local ti me): 19 December 2026 Vacancy no.: Intern/Dhaka/2026/02 Job ID: 13997 Department: RO-Asia and the Pacific Organization Unit: CO-Dhaka Location: Dhaka Duration of contract: 6 months ILO Internship Programme provides an opportunity for talented individuals to: (a) increase understanding of relevant issues at the international level by involving them directly in the work of the Office and the application of ILO principles, programmes and strategies; (b) gain practical experience with the ILO directly related to their field of study. The internship programme is not intended to lead to a career in the ILO. There should be no expectation of further employment at the end of the internship. The ILO values diversity. We welcome applications from qualified women and men, particularly those with disabilities and from non- or under- represented member States. If you are unable to complete our online application form due to a disability, please send an email to ilojobs@ilo.org IMPORTANT: Please only apply for an internship if you fulfil the following two criteria: (1) You have no close relative serving i",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://jobs.ilo.org/job/Dhaka-Internship-on-Labour-Law-and-International-Labour-Standards-%28ILS%29/1463736233/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  },
+  {
+   "id": "url:fccaf28d5e51fb1f",
+   "field": "labor",
+   "source": "rss:US DOL",
+   "title": "US Department of Labor, IRS, Pension Benefit Guaranty Corp. release information for annual benefits plan report/return filings",
+   "url": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261207",
+   "published": "2026-12-07T12:00:00+00:00",
+   "summary": "WASHINGTON –&nbsp;The U.S. Department of Labor today announced that its Employee Benefits Security Administration joined the Internal Revenue Service and Pension Benefit Guaranty Corp. in releasing&nbsp;informational copies of the 2026 Form 5500, Form 5500-SF, IRS Form 5500-EZ, IRS Form 5558 and related instructions&nbsp;online.&nbsp;The IRS will release paper copies of Form 5500-EZ and instructions for 2026 separately on its website after Jan. 1, 2027.Federal regulations require that pension and welfare benefit plans file an annual return/report regarding their financial condition, investments, and operations. Generally, plans file the necessary Form 5500 series return/report along with required schedules and attachments.Each form’s instructions include a Changes to Note section highlighting important updates to the forms, schedules, and instructions for 2026, including the following changes for Form 5500 and Form 5500-SF:Filers are reminded not to attach a copy of their IRS Form 5558 extension to their Form 5500 or Form 5500-SF filing.Schedule MB and SB filers are reminded to check that the enrolled actuary’s name matches their most recent enrollment number.The instructions for t",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261207",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:773860c2a7d0a470",
+  "url:954dc182c06dcb07",
+  "url:fccaf28d5e51fb1f"
+ ],
+ "retries": []
+}
