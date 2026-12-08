@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-09",
+ "field": "labor",
+ "generated_at": "2026-12-08T22:07:30+00:00",
+ "fetched": 27,
+ "errors": {
+  "rss:NBER": "ReadTimeout: HTTPSConnectionPool(host='www.nber.org', port=443): Read timed out. (read timeout=30)"
+ },
+ "items": [
+  {
+   "id": "url:82962f263674da69",
+   "field": "labor",
+   "source": "rss:UNI Global Union",
+   "title": "Amazon agrees first union-negotiated bonus for Italian logistics workers",
+   "url": "https://uniglobalunion.org/news/amazon-italy-bonus/",
+   "published": "2026-12-08T10:50:19+00:00",
+   "summary": "Amazon&#8217;s Italian logistics arm has agreed to pay all its workers a performance bonus of up to €1,200 a year under a deal with Italy&#8217;s main transport unions. It is the first time the company has agreed a bonus through collective bargaining. Amazon Italia Logistica signed the agreements on 5 December with Filt CGIL, Fit The post Amazon agrees first union-negotiated bonus for Italian logistics workers appeared first on UNI Global Union .",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://uniglobalunion.org/news/amazon-italy-bonus/",
+   "candidate": true
+  },
+  {
+   "id": "url:e826551a29e68cb8",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "National Project Coordinator (Khartoum, SD)",
+   "url": "https://jobs.ilo.org/job/Khartoum-National-Project-Coordinator/1464272033/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-08T00:00:00+00:00",
+   "summary": "Grade: NOA Publication date: 08 December 2026 Application deadline ( midnight local time): 07 January 2027 Vacancy no.: RBSA/SUDAN/NO/2026/13 Job ID: 14012 Department: RO-Africa Organization Unit: CO-Addis Ababa Location: Khartoum Contract type: Fixed Term The recruitment process for National Officer positions is subject to specific local recruitment and eligibility criteria. The following are eligible to apply: ILO Internal candidates in accordance with paragraphs 31 and 32 of Annex I of the Staff Regulations. External candidates The ILO values diversity among its staff and welcomes applications from qualified female candidates. We also encourage applicants with disabilities. If you are unable to complete our online application form due to a disability, please send an email to ilojobs@ilo.org . *Conditions of employment for external candidates: In conformity with existing ILO practice, the appointment of an external candidate will normally be made at the first step of this grade. Introduction Sudan is experiencing one of the most severe humanitarian and economic crises in the world following the outbreak of conflict in April 2023. The conflict has disrupted markets, fractured dome",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://jobs.ilo.org/job/Khartoum-National-Project-Coordinator/1464272033/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  },
+  {
+   "id": "url:777774fcd8228cfd",
+   "field": "labor",
+   "source": "rss:US DOL",
+   "title": "US Department of Labor finalizes landmark investment selection rule for 401(k) plan fiduciaries",
+   "url": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261208",
+   "published": "2026-12-08T12:00:00+00:00",
+   "summary": "WASHINGTON – The U.S. Department of Labor’s Employee Benefits Security Administration today issued a historic final regulation increasing potential retirement investment options for more than 90 million Americans.&nbsp;The final rule, Fiduciary Duties in Selecting Designated Investment Alternatives, explains the factors that fiduciaries of 401(k) plans should consider when selecting investments for their investment lineups. It also establishes a safe harbor for plan fiduciaries to use when making these selections. The rulemaking initiative follows President Trump’s Executive Order, “Democratizing Access to Alternative Assets for 401(k) Investors.”Litigation risk has largely prevented 401(k) plan fiduciaries from offering America’s workers the types of investment options used by pension plans, such as private markets and other alternative assets. The final rule establishes parity between pension plans and 401(k) plans by making clear that a plan fiduciary who follows an objective, thorough, and analytical investment selection process is entitled to deference under the law.“President Trump is delivering on his promise to help Americans build wealth by expanding retirement investment ",
+   "tags": [],
+   "score": 5.25,
+   "primary_source": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261208",
+   "candidate": true
+  },
+  {
+   "id": "url:bf663e6e9bb5971f",
+   "field": "labor",
+   "source": "rss:UNI Global Union",
+   "title": "UNI joins ITUC call to defend human and trade union rights in a volatile world",
+   "url": "https://uniglobalunion.org/news/workers-rights-human-rights-day-2026/",
+   "published": "2026-12-08T11:55:53+00:00",
+   "summary": "Ahead of Human Rights Day on 10 December, the International Trade Union Confederation (ITUC) is calling on governments, employers and international institutions to recommit to democracy, social justice and human rights. This means putting workers – and their rights – “at the centre of efforts to build a peaceful, prosperous and sustainable future for all.” The post UNI joins ITUC call to defend human and trade union rights in a volatile world appeared first on UNI Global Union .",
+   "tags": [],
+   "score": 5.25,
+   "primary_source": "https://uniglobalunion.org/news/workers-rights-human-rights-day-2026/",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.11288",
+   "field": "labor",
+   "source": "arxiv",
+   "title": "Exposed does not mean hosed: understanding AI potential at work",
+   "url": "https://arxiv.org/abs/2612.11288",
+   "published": "2026-12-07T15:20:31+00:00",
+   "summary": "AI exposure measures are widely cited in media and policy discussions as evidence that AI will eliminate jobs, but this reading goes well beyond what they show. Exposure indicates where work could change, not whether, when or how change will occur. In this Perspective, we diagnose four failure modes in how exposure is measured and communicated: ambiguity about what is being measured, unquantified uncertainty, restrictive representations of work and the omission of adoption context. We describe what better measurement looks like, including activity-based representations of work, continuous semantic measures of how closely tasks overlap with AI capabilities, and uncertainty intervals. We then set out a research agenda linking exposure to adoption, task change, job restructuring and job loss, and offer guidance for policy makers and the public on reading exposure evidence. Exposure measures are valuable inputs to downstream analysis, but they are not stand-alone forecasts of wages, employment or training needs.",
+   "tags": [
+    "econ.GN",
+    "cs.AI"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.11288",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.11213",
+   "field": "labor",
+   "source": "arxiv",
+   "title": "Who Bears the Markdown?",
+   "url": "https://arxiv.org/abs/2612.11213",
+   "published": "2026-12-07T14:43:53+00:00",
+   "summary": "We estimate a production function on Portuguese administrative data to measure each worker's markdown (marginal product over pay) without a wage-setting model. We find that marginal products vary mostly across firms and pay mostly across workers, so markdowns differ widely both within and across employers. Inside the firm, coworker differences account for 39 percent of markdown variance and mainly affect pay distribution rather than output. Across firms, pay is only 2.4 percent higher where the same worker produces 10 percent more, and cutting persistent cross-firm markdown variance by 10 percent raises value added by 4.7 percent. Existing models of monopsony and compensating differentials reproduce only a small share of these costly cross-firm differences.",
+   "tags": [
+    "econ.GN"
+   ],
+   "score": 3.5,
+   "primary_source": "https://arxiv.org/abs/2612.11213",
+   "candidate": true
+  },
+  {
+   "id": "url:4b9d8660acc1ec7d",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "Senior Administrative and Finance Assistant (Mount Hagen, PG)",
+   "url": "https://jobs.ilo.org/job/Mount-Hagen-Senior-Administrative-and-Finance-Assistant/1371852933/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-08T02:00:00+00:00",
+   "summary": "Grade: G6 Vacancy no.: DC/PNG/G6/2026/03 Publication date: 07 December 2026 Application deadline (midnight local time): 28 December 2026 Job ID: 13545 Department: RO - Asia and Pacific Organization Unit: CO-Suva Location: Mount Hagen, PNG Contract type: FT Contract duration: 1 Year with possibility of extension Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in technical cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In order to support the best informed process in the filling of the above-mentioned vacancy by direct selection, the ILO invites interested candidates to submit their application online by the above date. The following are eligible to apply: ILO Internal candidates in accordance with paragraphs 31 and 32 of Annex I of the Staff Regulations. External candidates* *The recruitment process for General Service positions is subject to specific local recruitment criteria. The ILO may only offer a contract to persons who have a valid residency status and work permit in xxxxxxxxxx. The ILO values diversity among its staff and welcomes applications from qualifi",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://jobs.ilo.org/job/Mount-Hagen-Senior-Administrative-and-Finance-Assistant/1371852933/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  },
+  {
+   "id": "url:8ae7fabe05709502",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "Technical Officer - Project Coordinator - Parental leave replacement- P3 (Dhaka, BD)",
+   "url": "https://jobs.ilo.org/job/Dhaka-Technical-Officer-Project-Coordinator-Parental-leave-replacement-P3/1464155633/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-08T00:00:00+00:00",
+   "summary": "Grade: P3 Vacancy no.: DC/DHAKA/P/2026/02 Publication date: 8 December 2026 Application deadline (midnight Dhak a time): 26 December 2026 Job ID: 13974 Department: RO-Asia and the Pacific Organization Unit: CO-Dhaka Location: Dhaka Contract type: Short Term Contract duration: Six (6) months, from 14 February to 13 August 2027 (parental leave replacement, not renewable) Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in technical cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In order to support the best informed process in the filling of the present vacancy by direct selection, the ILO invites interested candidates to submit their candidature online by the above date. Technical cooperation appointments are not expected to lead to a career in the ILO and they do not carry any expectation of renewal or conversion to any other type of appointment in the Organization. A Short Term (ST) contract will be given. The following are eligible to apply: ILO Internal candidates in accordance with paragraphs 31 and 32 of Annex I of the Staff Regulations. External candidates. Th",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://jobs.ilo.org/job/Dhaka-Technical-Officer-Project-Coordinator-Parental-leave-replacement-P3/1464155633/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  },
+  {
+   "id": "url:c27b0458fc349d53",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "Finance and Administrative Assistant (Karachi, PK)",
+   "url": "https://jobs.ilo.org/job/Karachi-Finance-and-Administrative-Assistant/1464083833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-08T00:00:00+00:00",
+   "summary": "Grade: G6 Vacancy no.: DC/ISLAMABAD/GS/2026/02 Publication date: 08-December-2026 Application deadline ( midnight local time ): 20 -Dec-2026 Job ID: 13967 Department: RO-Asia and the Pacific Organization Unit: CO-Islamabad Location: Karachi Contract type: Fixed Term Contract duration: Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in technical cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In order to support the best informed process in the filling of the above-mentioned vacancy by direct selection, the ILO invites interested candidates to submit their application online by the above date. The following are eligible to apply: ILO Internal candidates in accordance with paragraphs 31 and 32 of Annex I of the Staff Regulations. External candidates* *The recruitment process for General Service positions is subject to specific local recruitment criteria. The ILO values diversity among its staff and welcomes applications from qualified female candidates. We also encourage applicants with disabilities. If you are unable to complete our online application form due to a ",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://jobs.ilo.org/job/Karachi-Finance-and-Administrative-Assistant/1464083833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  },
+  {
+   "id": "url:ce45fcdebd8b473d",
+   "field": "labor",
+   "source": "rss:UNI Global Union",
+   "title": "G4S and Allied Universal, security giant or zombie?",
+   "url": "https://uniglobalunion.org/news/g4s-zombie/",
+   "published": "2026-12-08T09:20:06+00:00",
+   "summary": "A new report by the Centre for International Corporate Tax Accountability &#38; Research (CICTAR), “Security Giant or Zombie?” suggests that Allied Universal/G4S may be one of the world’s largest private equity zombies, crippled by its nearly $14 billion in debt. The post G4S and Allied Universal, security giant or zombie? appeared first on UNI Global Union .",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://uniglobalunion.org/news/g4s-zombie/",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:82962f263674da69",
+  "url:e826551a29e68cb8",
+  "url:777774fcd8228cfd",
+  "url:bf663e6e9bb5971f",
+  "arxiv:2612.11288",
+  "arxiv:2612.11213",
+  "url:4b9d8660acc1ec7d",
+  "url:8ae7fabe05709502",
+  "url:c27b0458fc349d53",
+  "url:ce45fcdebd8b473d"
+ ],
+ "retries": [
+  {
+   "url": "https://www.nber.org/rss/new.xml",
+   "attempt": 1,
+   "status": null,
+   "wait": 2
+  },
+  {
+   "url": "https://www.nber.org/rss/new.xml",
+   "attempt": 2,
+   "status": null,
+   "wait": 5
+  },
+  {
+   "url": "https://www.nber.org/rss/new.xml",
+   "attempt": 3,
+   "status": null,
+   "wait": 10
+  }
+ ]
+}

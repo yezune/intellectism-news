@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-09",
+ "field": "ownership",
+ "generated_at": "2026-12-08T22:07:37+00:00",
+ "fetched": 54,
+ "errors": {},
+ "items": [
+  {
+   "id": "arxiv:2612.11647",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Every Liter Has a ZIP Code: A Spatiotemporal Assessment of U.S. Data Center Water Consumption Across Subwatersheds",
+   "url": "https://arxiv.org/abs/2612.11647",
+   "published": "2026-12-07T18:37:06+00:00",
+   "summary": "The rapid growth of AI has increased data center water consumption, both onsite for cooling and offsite at the power plants that generate data center electricity. Existing estimates of data center water consumption are typically national or regional annual totals, yet water is a local and seasonal resource with limited fungibility: it flows in one direction through a network of subwatersheds. We trace the 2024 onsite and offsite water consumption of 1,451 data centers in the contiguous U.S. to their source subwatersheds, identified by 12-digit hydrologic unit codes (HUC12s), month by month. We then follow the resulting streamflow reduction downstream through the U.S. Geological Survey surface water network. We estimate that these data centers consumed 37.94 billion gallons (Bgal) of water, including 15.17 Bgal onsite and 22.77 Bgal offsite (excluding evaporation from hydropower reservoirs). Their fresh water is drawn from just 857 of the 86,733 subwatersheds, and 55 supply half of it. Water does not follow electricity or carbon: the 100 power plants that consume the most water for data centers account for 72.6% of the offsite water but only 26.5% of the data center electricity and 40.0% of the associated CO2 emissions. Averaged across source subwatersheds, freshwater consumption in July and August is about 35% above the monthly average. Surface water consumption can reduce streamflow to varying degrees across 3,849 downstream subwatersheds, home to 42.2 million residents. Under the streamflow conditions of the August 2011 drought, upstream data center water consumption would reach at least 10% of modeled streamflow in 21 of these subwatersheds. We recommend subwatershed-level and monthly water reporting, downstream impact assessment for data center siting and electricity sourcing, and place- and time-matched water-positive commitments.",
+   "tags": [
+    "cs.CY"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.11647",
+   "candidate": true
+  },
+  {
+   "id": "url:9d8294588bf0e28a",
+   "field": "ownership",
+   "source": "rss:OpenAI",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "published": "2026-12-08T05:00:00+00:00",
+   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://openai.com/index/millennium-expands-openai-access",
+   "candidate": true
+  },
+  {
+   "id": "url:eaafbc5de73e157b",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition",
+   "url": "https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition",
+   "published": "2026-12-08T02:58:45+00:00",
+   "summary": "When you buy a phone, even an iPhone, you should be able to learn about cheaper ways to purchase digital content, including subscriptions, premium app features, ebooks, and games. But for years, Apple* has banned app developers from telling users about alternative payment options that could avoid the massive commissions Apple charges for the use of its own payment system. Even after a federal court ordered Apple to stop restricting developers from informing consumers about lower-cost alternatives to Apple’s in-app payment system, Apple imposed new fees and onerous design rules on links to those external payment methods, making them all but impossible for developers to use. Then, Apple asked the Supreme Court to approve its end-run around the trial court’s order. That’s why EFF, along with Public Knowledge and with help from attorney Margaret MacLean and her colleagues at the Lowey Dannenberg firm, filed an amicus brief urging the Supreme Court to uphold the lower court’s decision holding Apple in contempt for violating the injunction. We argue that Apple’s attempts to circumvent the injunction are harming consumers by increasing prices, restricting choices, stifling innovation, and",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition",
+   "candidate": true
+  },
+  {
+   "id": "url:eb73433af6acc707",
+   "field": "ownership",
+   "source": "rss:SEC",
+   "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+   "published": "2026-12-08T14:06:33+00:00",
+   "summary": "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non…",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "arxiv:2612.11647",
+  "url:9d8294588bf0e28a",
+  "url:eaafbc5de73e157b",
+  "url:eb73433af6acc707"
+ ],
+ "retries": []
+}
