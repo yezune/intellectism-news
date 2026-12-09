@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-10",
+ "field": "ownership",
+ "generated_at": "2026-12-09T22:07:30+00:00",
+ "fetched": 67,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:021711ecdec6a32c",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "🔞 New Year, New Age Gates | EFFector 38.22",
+   "url": "https://www.eff.org/deeplinks/2026/12/new-year-new-age-gates-effector-3822",
+   "published": "2026-12-09T17:02:25+00:00",
+   "summary": "Come January 2027, everyday social media browsing in two of the country's largest states will look noticeably different. Under the guise of safety, age-gating mandates in California and New York will trade away everyday user privacy and free expression while pushing platforms to gather even more personal data on users. In our latest EFFector newsletter , we're talking about how the new year will bring new age-gating rules . JOIN OUR NEWSLETTER For over 35 years, EFFector has been your guide to understanding the intersection of technology, civil liberties, and the law. This issue covers what recent cryptography news means for you, weaponized police drones , and the problems with New York and California's new age-gating rules . Prefer to listen in? EFFector is now available on all major podcast platforms. This time we're talking to EFF's Rory Mir about tech monopolies, service outages, and what we can do to build a more resilient internet. You can find the episode and subscribe on your podcast platform of choice : %3Ciframe%20height%3D%22200px%22%20width%3D%22100%25%22%20frameborder%3D%22no%22%20scrolling%3D%22no%22%20seamless%3D%22%22%20src%3D%22https%3A%2F%2Fplayer.simplecast.com%2",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/new-year-new-age-gates-effector-3822",
+   "candidate": true
+  },
+  {
+   "id": "url:4fd2cc89ad01d2aa",
+   "field": "ownership",
+   "source": "rss:Hugging Face",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "published": "2026-12-09T19:14:53+00:00",
+   "summary": "",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.12297",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Behavior-Informed Student Modeling in Programming Practice",
+   "url": "https://arxiv.org/abs/2612.12297",
+   "published": "2026-12-08T01:31:53+00:00",
+   "summary": "Knowledge tracing typically models student learning from sequences of problems and correctness outcomes. In programming practice, these interaction sequences can be supplemented with behavioral information such as submission timing and compile errors. We investigate whether incorporating behavioral information can improve Deep Knowledge Tracing (DKT) models. We compare two representations of programming behavior: Attempt-Level Signals, which summarize students' progress on the current problem and recent activity, and Sequential Behavior Patterns, which capture recurring within-problem behaviors across multiple submissions. Using data from 912 CS1 students across two semesters, we evaluate how each representation affects DKT performance. Attempt-Level Signals produced the largest improvement in next-attempt prediction and generalized across semesters. Sequential Behavior Patterns produced smaller overall gains but were more informative for predicting students' first compilable problem submission, while Attempt-Level Signals were more useful for subsequent submissions. These findings suggest that behavioral representations are useful at distinct points in students' problem-solving, motivating further study of behavioral signals for modeling and support.",
+   "tags": [
+    "cs.AI",
+    "cs.CY",
+    "cs.LG"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.12297",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.12447",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Budgeted Oversight of AI Pre-Visit Summaries of Wearable Data in Type 2 Diabetes",
+   "url": "https://arxiv.org/abs/2612.12447",
+   "published": "2026-12-08T04:18:26+00:00",
+   "summary": "Wearables and continuous glucose monitors record how people with type 2 diabetes live between visits, yet family physicians rarely see these data. An AI system can turn 14 days of glucose, activity and sleep data into a one-page summary before each visit, but language models still make errors, and asking clinicians to verify every line adds the workload the summary is meant to remove. This paper proposes Oversight Budgeting, a process that treats the checking of AI output as clinical work with a fixed time budget. A Summary Evidence Label tags each statement as measured or interpreted, names data gaps and flags at most three statements for a one-tap answer. Software, nurses, clinicians and an AI steward share the remaining checks, and a monthly audit with a statistical decision rule can switch AI interpretation off. The paper reviews frameworks for digital transformation and AI adoption, plans a staged rollout in Ontario team-based primary care, and designs a randomized experiment with 210 clinicians and a cluster-randomized trial in 20 clinics to test whether the process keeps errors out of the record without adding clinician time.",
+   "tags": [
+    "cs.HC",
+    "cs.CY"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.12447",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.12527",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Accelerating night light from data centers reaches millions of residents",
+   "url": "https://arxiv.org/abs/2612.12527",
+   "published": "2026-12-08T06:01:15+00:00",
+   "summary": "Artificial intelligence has accelerated data center construction and strained power grids and planning systems. However, the light that data center campuses add near residences is little studied, although night light has been linked to shorter sleep and other health effects. We assembled 621 data center campuses worldwide with satellite night radiance for 2014 to July 2026 and found that the radiance they added per year rose 2.6 times after ChatGPT's release in November 2022. We estimated from 520 planned campuses that new campuses would appear 9.3 times as often by 2028 as in December 2022 to July 2026. The campus light likely moved about 190,000 residents within 2 km from unlit to lit and raised the night radiance of about 4.3 million residents already lit by more than 5 nW cm$^{-2}$ sr$^{-1}$. Most residents moved from unlit to lit lived in rural or peri-urban areas, and campuses with less lit land around them moved a larger percentage of nearby residents from unlit to lit. If campuses could be sited at least 2 km from populated land, the number of residents with such a rise would fall by a median of 86%. Night light may be considered alongside power supply when new campuses are planned.",
+   "tags": [
+    "cs.CY"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.12527",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.12534",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Reimagining National Entrance Examinations: A Technology-Based Architecture for Secure, Fair and Resilient Examinations",
+   "url": "https://arxiv.org/abs/2612.12534",
+   "published": "2026-12-08T06:12:18+00:00",
+   "summary": "Large-scale national entrance examinations face two fundamental challenges: preventing advance leakage of examination papers and ensuring fairness across multiple examination sessions. This paper proposes a technology-based architecture that addresses these challenges through a fundamental departure from conventional secrecy-based examination systems. The proposed near-zero-secrecy architecture relies on a large, academically reviewed and psychometrically calibrated Question Bank, whose contents progressively become publicly accessible through regular practice examinations. AI-assisted question generation, verification and multilingual translation facilitate the creation and maintenance of the Question Bank. Controlled pilot examinations provide empirical response data for estimating question parameters using Item Response Theory (IRT). The paper develops a mathematical framework and algorithms for automated, randomised, just-in-time assembly of examination papers that satisfy prescribed academic requirements and exhibit comparable psychometric characteristics across sessions. Cryptographic safeguards and a distributed examination infrastructure support secure and resilient examination administration. Computational illustrations demonstrate the underlying mathematical framework and paper-assembly algorithms. The proposed architecture offers a means of substantially reducing dependence on secrecy while improving transparency and supporting fairness. Its adoption, however, requires extensive psychometric, computational, security and operational validation.",
+   "tags": [
+    "cs.CY",
+    "cs.CR"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.12534",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.12747",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "AI-Moderated Patient Interviews at Scale: A New Methodology for Real-World Evidence",
+   "url": "https://arxiv.org/abs/2612.12747",
+   "published": "2026-12-08T08:45:24+00:00",
+   "summary": "Evidence from patients' own words shows how a disease and its treatment affect daily life in ways that clinical records rarely capture. Recruited-panel interviews reach few patients, social media listening does not allow researchers to ask questions and structured patient platforms are built around predefined items. We describe a methodology for collecting longitudinal real-world data through on-demand interviews conducted by a large language model. Patients personalise an AI health companion by telling their story in their own language and receive educational content in return. A mechanism we call the Focus Graph keeps the interview state outside the model and decides what may be asked next and when the interview is complete. A retrospective phase captures the patient's history and a prospective phase follows the journey as new events occur. Narratives are de-identified and converted into a versioned log of events, each linked to the text it was extracted from and results are shared only as anonymised aggregates. Over sixty thousand patients and caregivers have used the platform across more than ten languages and more than twenty disease areas to date.",
+   "tags": [
+    "cs.HC",
+    "cs.CL",
+    "cs.CY"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.12747",
+   "candidate": true
+  },
+  {
+   "id": "url:a43e64e836f8828a",
+   "field": "ownership",
+   "source": "rss:DOJ",
+   "title": "“Blade” trafficker admits guilt after found with victim’s school computer",
+   "url": "https://www.justice.gov/usao-sdtx/pr/blade-trafficker-admits-guilt-after-found-victims-school-computer",
+   "published": "2026-12-09T12:00:00+00:00",
+   "summary": "A 45-year-old Houston resident has pleaded guilty to sex trafficking of a minor",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.justice.gov/usao-sdtx/pr/blade-trafficker-admits-guilt-after-found-victims-school-computer",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:021711ecdec6a32c",
+  "url:4fd2cc89ad01d2aa",
+  "arxiv:2612.12297",
+  "arxiv:2612.12447",
+  "arxiv:2612.12527",
+  "arxiv:2612.12534",
+  "arxiv:2612.12747",
+  "url:a43e64e836f8828a"
+ ],
+ "retries": []
+}

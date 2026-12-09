@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-10",
+ "field": "policy",
+ "generated_at": "2026-12-09T22:07:35+00:00",
+ "fetched": 51,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:021711ecdec6a32c",
+   "field": "policy",
+   "source": "rss:EFF",
+   "title": "🔞 New Year, New Age Gates | EFFector 38.22",
+   "url": "https://www.eff.org/deeplinks/2026/12/new-year-new-age-gates-effector-3822",
+   "published": "2026-12-09T17:02:25+00:00",
+   "summary": "Come January 2027, everyday social media browsing in two of the country's largest states will look noticeably different. Under the guise of safety, age-gating mandates in California and New York will trade away everyday user privacy and free expression while pushing platforms to gather even more personal data on users. In our latest EFFector newsletter , we're talking about how the new year will bring new age-gating rules . JOIN OUR NEWSLETTER For over 35 years, EFFector has been your guide to understanding the intersection of technology, civil liberties, and the law. This issue covers what recent cryptography news means for you, weaponized police drones , and the problems with New York and California's new age-gating rules . Prefer to listen in? EFFector is now available on all major podcast platforms. This time we're talking to EFF's Rory Mir about tech monopolies, service outages, and what we can do to build a more resilient internet. You can find the episode and subscribe on your podcast platform of choice : %3Ciframe%20height%3D%22200px%22%20width%3D%22100%25%22%20frameborder%3D%22no%22%20scrolling%3D%22no%22%20seamless%3D%22%22%20src%3D%22https%3A%2F%2Fplayer.simplecast.com%2",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/new-year-new-age-gates-effector-3822",
+   "candidate": true
+  },
+  {
+   "id": "url:0910f7401337b66f",
+   "field": "policy",
+   "source": "rss:EFF",
+   "title": "Congress Can Take Action Now To Restore Strong Patent Reviews",
+   "url": "https://www.eff.org/deeplinks/2026/12/congress-can-take-action-now-restore-strong-patent-reviews",
+   "published": "2026-12-09T18:01:09+00:00",
+   "summary": "Small business owners and independent software developers are already beset by the thousands of bad software patents that get asserted every year. Now, they’re losing the rights they have to effectively challenge wrongly granted patents. That’s why EFF has signed on to coalition letters urging U.S. House and Senate lawmakers to restore access to the most effective type of patent challenge, inter partes review or IPR. Congress needs to confront this issue right now, as it is considering renewing the authority of the U.S. Patent and Trademark Office (USPTO) to set fees. IPR gives people a faster, less expensive way to challenge a bad patent than fighting it in district court, which can cost millions of dollars . Congress should tie any renewal of the USPTO’s fee-setting authority to a requirement that the agency do its job. As the letters explain, the Patent Office policies have “rendered most of the patents that are being asserted in court immune from review by the PTAB,” the Patent Trial and Appeal Board. For example, the agency has begun turning away almost any challenge to patents that are six-years-old or older, regardless of the evidence that the patent should not have been gra",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/congress-can-take-action-now-restore-strong-patent-reviews",
+   "candidate": true
+  },
+  {
+   "id": "url:4a77748eaa8b8d0a",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "Convictions through Guilty Pleas and Sentencings in Homeland Security Task Force (HSTF) Prosecutions (November 30 through December 4, 2026)",
+   "url": "https://www.justice.gov/usao-pr/pr/convictions-through-guilty-pleas-and-sentencings-homeland-security-task-force-hstf-18",
+   "published": "2026-12-09T12:00:00+00:00",
+   "summary": "SAN JUAN, Puerto Rico – The United States Attorney’s Office for the District of Puerto Rico, Héctor Ramírez-Carbó, Acting United States Attorney, in conjunction with our partner agencies in the Homeland Security Task Force (“HSTF”) announce the following prosecutorial results for the week of November 30 through December 4, 2026. The HSTF is a permanent, interagency law enforcement task force created by executive order to combat transnational criminal organizations—including cartels, trafficking networks, and foreign terrorist organizations.&nbsp;&nbsp; &nbsp;",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.justice.gov/usao-pr/pr/convictions-through-guilty-pleas-and-sentencings-homeland-security-task-force-hstf-18",
+   "candidate": true
+  },
+  {
+   "id": "url:6c249c1affa1fd74",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "Jury Convicts Southern California Man Of Making Threats Against Office Of Former Congressman Eric Swalwell",
+   "url": "https://www.justice.gov/usao-ndca/pr/jury-convicts-southern-california-man-making-threats-against-office-former-congressman",
+   "published": "2026-12-09T12:00:00+00:00",
+   "summary": "SAN FRANCISCO – A federal jury convicted Geoffrey Chad Giglio of making threats against the office of former Congressman Eric Swalwell in 2025",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.justice.gov/usao-ndca/pr/jury-convicts-southern-california-man-making-threats-against-office-former-congressman",
+   "candidate": true
+  },
+  {
+   "id": "url:b75bee7d6af1ec1f",
+   "field": "policy",
+   "source": "rss:SEC",
+   "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+   "published": "2026-12-08T12:10:05+00:00",
+   "summary": "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+   "candidate": true
+  },
+  {
+   "id": "url:bd6109bbbdc4d1ec",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Commissioner Roswall's speech at the event to mark the Second Progress Report of the Team Europe Initiative on Transboundary Water Management in Africa (TEI-TWM)",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2794",
+   "published": "2026-12-09T17:03:51+00:00",
+   "summary": "European Commission Speech Abu Dhabi, 09 Dec 2026 Excellencies, Honourable Ministers, Distinguished representatives of the African Union and African Ministers' Council on Water, Dear partners, ladies and g...",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2794",
+   "candidate": true
+  },
+  {
+   "id": "url:beaa936071f6b9db",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Commissioner Roswall's statement in the Panel on ID-F ‘Investments for Water' at the UN Water Conference 2026",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2780",
+   "published": "2026-12-09T10:10:35+00:00",
+   "summary": "European Commission Speech Abu Dhabi, 09 Dec 2026 Excellencies, Ladies and Gentlemen, If we want to deliver on SDG 6 and all water-related goals, we must move decisively from commitments to implementation. That...",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2780",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.12437",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "UsersFirst: A User-Centric Threat Modeling Framework for Privacy Notice and Choice",
+   "url": "https://arxiv.org/abs/2612.12437",
+   "published": "2026-12-08T03:59:30+00:00",
+   "summary": "Privacy regulations increasingly require notices and choices that are noticeable, usable, unambiguous, and free of deceptive design, yet existing privacy threat modeling frameworks offer limited guidance on evaluating them. We present UsersFirst, a user-centric threat modeling framework intended to supplement frameworks such as LINDDUN, the NIST Privacy Framework, and MITRE PANOPTIC. UsersFirst is organized around two phases. In the design phase, organizations identify the notices and choices they need to support based on regulatory requirements, corporate policies, and user expectations, and map them to touchpoints across the contexts in which users encounter a system. In the analysis phase, the resulting designs, or those of an existing system, are evaluated against a taxonomy of user-oriented threats in four categories: discovery and use, comprehension, appropriate choices, and manipulative elements. The framework lets organizations set their own risk thresholds and document their analysis and mitigations. An appendix defines each threat with evaluation questions and examples.",
+   "tags": [
+    "cs.CR",
+    "cs.CY",
+    "cs.HC"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.12437",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.13616",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "A Taxonomy of Remote Support Functions for Passenger Road Vehicle Fleets",
+   "url": "https://arxiv.org/abs/2612.13616",
+   "published": "2026-12-08T18:08:13+00:00",
+   "summary": "Remote humans in passenger-vehicle fleets perform safety-relevant functions that standards and regulations name and bound inconsistently. This paper derives a taxonomy of remote support functions by asking three questions of each documented situation in which a remote human is engaged: what the remote agent does, upon whom or what the behaviour acts, and by what means it reaches them. The questions are applied to an inventory of 38 such situations, of which 37 fall within the declared scope (human agents supporting a commercial passenger-fleet operation as it runs, through remote perception). The resulting taxonomy comprises i) five classes of remote support function (monitoring, advisory, coordination, fleet management and remote driving), ii) sub-classes within each class, formed by a stated principle, iii) seven boundary rules that decide which of two neighbouring classes a case belongs to, iv) an eleven-relation interaction layer recording how work passes between classes, and v) for each class, a name for the work and a name for the agent who performs it, assigned under naming rules declared in advance. Explicit distinctness, falsification, and scoping rules make the classification auditable and extensible. Illustrative applications show how qualifications, training, records and empirical reporting could be specified for each function.",
+   "tags": [
+    "cs.HC",
+    "cs.CY",
+    "cs.RO"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.13616",
+   "candidate": true
+  },
+  {
+   "id": "url:0377819782ab4b35",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Commissioner Roswall's speech at the event ‘100 Parties Initiative - Celebrating New Parties to the UN 1992 Water Convention'",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2781",
+   "published": "2026-12-09T10:15:00+00:00",
+   "summary": "European Commission Speech Abu Dhabi, 09 Dec 2026 Excellencies, distinguished guests, ladies and gentlemen. Water is a thread that ties us together – across time and across regions. All over the world, freshwat...",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2781",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:021711ecdec6a32c",
+  "url:0910f7401337b66f",
+  "url:4a77748eaa8b8d0a",
+  "url:6c249c1affa1fd74",
+  "url:b75bee7d6af1ec1f",
+  "url:bd6109bbbdc4d1ec",
+  "url:beaa936071f6b9db",
+  "arxiv:2612.12437",
+  "arxiv:2612.13616",
+  "url:0377819782ab4b35"
+ ],
+ "retries": []
+}
