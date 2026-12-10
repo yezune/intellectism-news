@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-11",
+ "field": "ownership",
+ "generated_at": "2026-12-10T22:07:18+00:00",
+ "fetched": 76,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:7184cc62ac025ac5",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "Congress Can Learn Lessons From a Video Privacy Law Passed in the 1980s",
+   "url": "https://www.eff.org/deeplinks/2026/12/congress-can-learn-lessons-video-privacy-law-passed-1980s",
+   "published": "2026-12-10T21:45:25+00:00",
+   "summary": "The 1988 Video Privacy Protection Act (VPPA) was passed long before the modern internet, but it should serve as a model for a future comprehensive consumer privacy law to protect all personal data. The VPPA Protects the Privacy of Videos You Watch The VPPA is not perfect. But even with its flaws, its 38-year-old protections are stronger than many of the privacy proposals we see today from Congress and the states. That needs to change. The law restricts companies from disclosing the movies and videos you watch, recognizing that your viewing history can open a window into who you are. The law was passed with a little bit of lawmakers’ own self-interest in mind. The idea to protect video rental history gained traction after judicial nominee Robert Bork's rental history was disclosed amid confirmation hearings. The VPPA typically requires a company to obtain opt-in consent to disclose your video data to other companies, and a court order to disclose it to police. Most importantly, the law gives consumers themselves the ability to defend their rights in court—with significant financial penalties if companies fail to comply. Companies don’t like that. The Law Just Survived a Challenge at",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/congress-can-learn-lessons-video-privacy-law-passed-1980s",
+   "candidate": true
+  },
+  {
+   "id": "url:7eab1645508aa3a9",
+   "field": "ownership",
+   "source": "api:Federal Register",
+   "title": "Information Collection; Certified Cost or Pricing Data and Data Other Than Certified Cost or Pricing Data",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25106/information-collection-certified-cost-or-pricing-data-and-data-other-than-certified-cost-or-pricing",
+   "published": "2026-12-10T00:00:00+00:00",
+   "summary": "In accordance with the Paperwork Reduction Act of 1995 and OMB regulations, OFPP, DoD, GSA, and NASA invite the public to comment on an extension concerning certified cost or pricing data and data other than certified cost or pricing data. OFPP, DoD, GSA, and NASA invite comments on: whether the proposed collection of information is necessary for the proper performance of the functions of Federal Government acquisitions, including whether the information will have practical utility; the accuracy of the estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including the use of automated collection techniques or other forms of information technology. OMB has approved this information collection for use through April 30, 2027. OFPP, DoD, GSA, and NASA propose that OMB extend its approval for use for three additional years beyond the current expiration date.",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.federalregister.gov/documents/2026/12/10/2026-25106/information-collection-certified-cost-or-pricing-data-and-data-other-than-certified-cost-or-pricing",
+   "candidate": true
+  },
+  {
+   "id": "url:aea704a3f1a469dd",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "EFF Fights for the Right to Post Repair Guides Online",
+   "url": "https://www.eff.org/deeplinks/2026/12/eff-fights-right-post-repair-guides-online",
+   "published": "2026-12-10T21:48:27+00:00",
+   "summary": "When crucial medical devices break, people should be able to fix them. iFixit , an EFF ally, provides the public with the information necessary to do so. iFixit’s Repair Guide Database contains repair guides and manuals for thousands of products, including medical equipment. Thanks to this project, biomedical technicians can quickly and easily access information they need to keep their equipment running—saving time, money, and lives. Not everyone appreciates iFixit’s life-saving work. A representative of Philips, a major manufacturer of medical equipment, is misusing copyright law to have materials in this database taken offline. The firm sent a copyright infringement notice to Amazon Web Services, which hosts the database, regarding a service manual for a medical imaging device. Under the Digital Millennium Copyright Act, these kinds of notices often prompt websites to take down the allegedly infringing material, making them a nearly effortless means of censoring the web. EFF is helping iFixit fight back. We sent a letter to the firm explaining that iFixit’s posting of the service manual was a non-infringing fair use, and iFixit won’t be taking down the post. As EFF explained in i",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/eff-fights-right-post-repair-guides-online",
+   "candidate": true
+  },
+  {
+   "id": "url:d144f5d457deb607",
+   "field": "ownership",
+   "source": "rss:Hugging Face",
+   "title": "The Open Data Behind Nemotron Models",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "published": "2026-12-10T19:15:09+00:00",
+   "summary": "",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.15240",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs",
+   "url": "https://arxiv.org/abs/2612.15240",
+   "published": "2026-12-09T16:22:21+00:00",
+   "summary": "Governments are under pressure to set policy on AI and jobs, as use of frontier AI has grown rapidly in the few years since these systems became widely available. Anthropic, OpenAI, Microsoft, and Google have begun to analyze and publish findings from usage data: anonymized records of what people ask AI systems to do. A review finds these studies promising, but identifies eight limitations that currently restrict how reliably their findings can inform policy, the most important being the lack of comparability across platforms and the inability to combine their statistics. Two are mainly reporting problems, which a common reporting standard could largely address, and six are mainly measurement problems, which a standard can only contain: progress on them requires further research and external data. We propose a framework of two reporting tiers: public releases based on shared definitions and comparable across developers, which would measure adoption and what AI is used for, and a controlled-access tier, which would give accredited researchers much more detailed tables and could link usage to job postings, official statistics, and confidential employment records, supporting research on the measurement problems. We then survey the roles that developers, cloud intermediaries, statistical agencies, and international organizations could play, and the safeguards needed for evidence produced by commercial actors. The framework would support national efforts to build evidence on AI and jobs. The World Bank, the IMF, the OECD, and technology companies are now developing a Global AI Adoption Index, and the framework indicates what the Index would need to collect to serve labor market research.",
+   "tags": [
+    "cs.CY",
+    "econ.GN"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.15240",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.15297",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Inclusive governance for language as digital public infrastructure: A case study of the proposed Kenya language corpus framework",
+   "url": "https://arxiv.org/abs/2612.15297",
+   "published": "2026-12-09T16:57:08+00:00",
+   "summary": "The global artificial intelligence (AI) ecosystem is increasingly dependent on vast repositories of language data, yet the governance structures that oversee this data collection have remained persistently extractive, replicating long-standing patterns of colonial knowledge extraction to the detriment of linguistically diverse and historically marginalised communities. This paper investigates how a national language corpus can be governed as just digital public infrastructure (DPI) through a detailed case study of the proposed Kenya language corpus (KLC) framework. Drawing on qualitative, participatory research conducted through key informant interviews and focus group discussions with over 50 stakeholders from academia, government, the private sector, civil society, and language communities between October and December 2025, the paper applies a dual analytical lens comprising sociotechnical systems theory and data justice scholarship to interrogate how power, ownership, and benefit are structured within language data ecosystems. The study finds that just linguistic DPI requires, at minimum, four foundational pillars: a multistakeholder governance council with deliberate power sharing that seats language communities as primary decision makers; a contextually refined digital public goods definition that augments standard openness criteria with pro-local bias, sovereign technical stacks, and active redress of historical marginalisation; tiered, enforceable sanctions linked to national statutory bodies; and sustainability mechanisms that reconcile public funding with value attribution to ensure commercial benefits are repatriated to contributing communities.",
+   "tags": [
+    "cs.CY"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.15297",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.14109",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Family-Facing Learning Analytics in AI-Supported Math Homework: Between Visibility and Agency",
+   "url": "https://arxiv.org/abs/2612.14109",
+   "published": "2026-12-09T00:02:44+00:00",
+   "summary": "Caregivers play an important role in middle school learning, yet learning analytics research has rarely examined how tutoring-system data should be represented when students and caregivers use the same information at home. We studied two AI-supported homework prototypes. Shared Goal-Setting presented students and caregivers with progress toward practice and mastery goals and configurable caregiver notifications. Instructional Conversation Support presented caregivers with current problem-solving traces and AI-generated suggestions for messages they could send to the student. We conducted two design workshops and six remote interviews with 16 middle school students and 10 caregivers. Caregivers favored interpretable progress information and content-specific guidance tied to students' current work. Students valued flexibility in goal setting and control over when caregiver involvement was activated. They also reacted negatively when system-generated motivational language was presented as wording for a caregiver to send. Our primary contribution is to identify family-facing learning analytics as a distinct design problem and to show how analytics-based homework support can balance caregiver actionability with student autonomy. The findings distinguish visibility from intervention and motivate role-specific designs for progress reporting, help activation, and generated communication.",
+   "tags": [
+    "cs.CY"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.14109",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.15301",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Shared roots, national divides: Mapping the commercial data supply network for large language models",
+   "url": "https://arxiv.org/abs/2612.15301",
+   "published": "2026-12-09T16:58:57+00:00",
+   "summary": "The structure of data supply chains for large language model (LLM) developers has not been analysed, limiting our understanding of critical dependencies in LLM supply chains. We reconstructed the commercial supply network from multiple public sources to assess risks from shared dependence and trace cross-border sourcing patterns. In our framework, research agents actively traced supply ties from both developers and suppliers, guided by an initial ontology of entities and relationships derived from a systematic scoping review of 341 works. We then applied ontology-based extraction, hierarchical attribution, entity resolution and independent source verification to the retrieved evidence, identifying 1,950 typed supply relationships among 1,386 nodes. These transactions yielded the first network-wide map of the main flows of data, annotation labour and models. Network analysis showed that leading developers, including OpenAI, Google and Anthropic, shared direct data and labour suppliers more extensively than expected given the number of trading partners on each side. Faulty inputs at a shared supplier could thus affect several LLMs, and contamination could spread downstream via model reuse. Community detection without geographic labels revealed clusters along national lines, the two largest centred on US and Chinese firms. Domestic labour and in-house or equity-linked sourcing were more common in mainland China, while US developers relied more on independent suppliers and overseas labour. Among the main communities, direct ties between US and Chinese firms were sparse. US firms mainly provided model access to Chinese buyers, while Chinese firms mainly supplied data or annotation to US buyers. The network not only offers a system-wide view of commercial data supply, its shared risks and geopolitical structure but also gives regulators a tool to set priorities and choose oversight methods.",
+   "tags": [
+    "cs.AI",
+    "cs.CY"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.15301",
+   "candidate": true
+  },
+  {
+   "id": "url:26704865ba4f1c54",
+   "field": "ownership",
+   "source": "rss:OpenAI",
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "published": "2026-12-10T14:00:00+00:00",
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://openai.com/index/honoring-human-rights-defenders",
+   "candidate": true
+  },
+  {
+   "id": "url:2a964702e794a8be",
+   "field": "ownership",
+   "source": "rss:Hugging Face",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "published": "2026-12-10T09:18:08+00:00",
+   "summary": "",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:7184cc62ac025ac5",
+  "url:7eab1645508aa3a9",
+  "url:aea704a3f1a469dd",
+  "url:d144f5d457deb607",
+  "arxiv:2612.15240",
+  "arxiv:2612.15297",
+  "arxiv:2612.14109",
+  "arxiv:2612.15301",
+  "url:26704865ba4f1c54",
+  "url:2a964702e794a8be"
+ ],
+ "retries": []
+}

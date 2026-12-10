@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-11",
+ "field": "labor",
+ "generated_at": "2026-12-10T22:07:11+00:00",
+ "fetched": 30,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:17387acaa54736f0",
+   "field": "labor",
+   "source": "rss:US DOL",
+   "title": "US Department of Labor publishes final H-1B wage rule, protecting American workers from cheap foreign labor",
+   "url": "http://www.dol.gov/newsroom/releases/eta/eta20261210-1",
+   "published": "2026-12-10T12:00:00+00:00",
+   "summary": "WASHINGTON – The U.S. Department of Labor finalized a historic rule that updates the Office of Foreign Labor Certification’s regulations governing prevailing wages for certain EB-2 and EB-3 employment-based immigrant visas under the permanent labor certification program, known as PERM, and for H-1B, H-1B1 and E-3 nonimmigrant visas through the labor condition application process.Employers who hire foreign workers through the department’s programs obtain a prevailing wage that serves as a minimum wage that the employer must pay the foreign worker. President Trump’s proclamation,&nbsp;Restriction on Entry of Certain Nonimmigrant Workers,&nbsp;noted that the H-1B program has been distorted by certain employers who have chosen to abuse the program and use it to replace their American workforce with cheap foreign labor. Prevailing wage levels have long been set dramatically below the market rates that many American workers receive, creating an incentive for this type of abuse. The department’s revisions address the outdated prevailing wage methodology that was established more than two decades ago.“Under President Trump, the Department of Labor is ensuring that American workers are not ",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "http://www.dol.gov/newsroom/releases/eta/eta20261210-1",
+   "candidate": true
+  },
+  {
+   "id": "url:8d34a88607b559ab",
+   "field": "labor",
+   "source": "rss:US DOL",
+   "title": "US Department of Labor suspends PERM processing for Kroger amid ongoing investigations into foreign labor practices",
+   "url": "http://www.dol.gov/newsroom/releases/eta/eta20261210-0",
+   "published": "2026-12-10T12:00:00+00:00",
+   "summary": "WASHINGTON&nbsp;– The U.S. Department of Labor today suspended processing of Permanent Labor Certification applications for The Kroger Co. amid ongoing investigations by the department related to wage payments and potential misrepresentations, fraud, and abuse involving Kroger’s use of foreign labor programs. These enforcement efforts reflect the department’s ongoing coordination with the White House Task Force to Eliminate Fraud, chaired by Vice President JD Vance.In 2025, Kroger conducted multiple rounds of layoffs across its corporate, technology, and data analytics operations. It subsequently filed PERM applications sponsoring foreign nationals for software development, infrastructure engineering, and application performance optimization positions and attested that no relevant layoffs of U.S. workers similarly employed had occurred. Kroger also continued to file hundreds of Labor Condition Applications for H-1B visas.In addition, Kroger began new layoffs in November 2026 after announcing plans to shift capabilities overseas. The layoffs involve a reduction of 3,000 workers over the course of three years. Kroger continued to file PERM applications sponsoring foreign nationals th",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "http://www.dol.gov/newsroom/releases/eta/eta20261210-0",
+   "candidate": true
+  },
+  {
+   "id": "url:fc9dc38a81834d84",
+   "field": "labor",
+   "source": "rss:US DOL",
+   "title": "Unemployment Insurance Weekly Claims Report",
+   "url": "http://www.dol.gov/newsroom/releases/eta/eta20261210",
+   "published": "2026-12-10T12:00:00+00:00",
+   "summary": "In the week ending December 5, the advance figure for seasonally adjusted initial claims was 193,000, an increase of 12,000 from the previous week's unrevised level of 181,000. The 4-week moving average was 191,750, a decrease of 2,250 from the previous week's unrevised average of 194,000.",
+   "tags": [],
+   "score": 5.25,
+   "primary_source": "http://www.dol.gov/newsroom/releases/eta/eta20261210",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.15240",
+   "field": "labor",
+   "source": "arxiv",
+   "title": "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs",
+   "url": "https://arxiv.org/abs/2612.15240",
+   "published": "2026-12-09T16:22:21+00:00",
+   "summary": "Governments are under pressure to set policy on AI and jobs, as use of frontier AI has grown rapidly in the few years since these systems became widely available. Anthropic, OpenAI, Microsoft, and Google have begun to analyze and publish findings from usage data: anonymized records of what people ask AI systems to do. A review finds these studies promising, but identifies eight limitations that currently restrict how reliably their findings can inform policy, the most important being the lack of comparability across platforms and the inability to combine their statistics. Two are mainly reporting problems, which a common reporting standard could largely address, and six are mainly measurement problems, which a standard can only contain: progress on them requires further research and external data. We propose a framework of two reporting tiers: public releases based on shared definitions and comparable across developers, which would measure adoption and what AI is used for, and a controlled-access tier, which would give accredited researchers much more detailed tables and could link usage to job postings, official statistics, and confidential employment records, supporting research on the measurement problems. We then survey the roles that developers, cloud intermediaries, statistical agencies, and international organizations could play, and the safeguards needed for evidence produced by commercial actors. The framework would support national efforts to build evidence on AI and jobs. The World Bank, the IMF, the OECD, and technology companies are now developing a Global AI Adoption Index, and the framework indicates what the Index would need to collect to serve labor market research.",
+   "tags": [
+    "cs.CY",
+    "econ.GN"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.15240",
+   "candidate": true
+  },
+  {
+   "id": "url:0281546bedffefc9",
+   "field": "labor",
+   "source": "rss:US DOL",
+   "title": "ICYMI: US Department of Labor finalizes landmark 401(k) investment selection rule",
+   "url": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261210",
+   "published": "2026-12-10T12:00:00+00:00",
+   "summary": "WASHINGTON –&nbsp;The U.S. Department of Labor recently finalized the Fiduciary Duties in Selecting Designated Investment Alternatives rule, which has drawn broad support from retirement industry leaders, lawmakers, and policy experts, who say it reinforces fiduciary discretion, expands investment choice, and preserves important protections for retirement savers.Here’s what they are saying:Martin Small, BlackRock Chief Financial Officer and Global Head of Corporate Strategy: “The Department of Labor’s final rule is an important step toward spurring responsible innovation in retirement plans and improving outcomes for millions of American savers. As capital markets have evolved, retirement plans should evolve with them. BlackRock supports policies that modernize retirement investing, expand access, and strengthen diversification for the more than 35 million Americans we help prepare for life after work.”Scott Jennings: “The Trump Administration is making it easier for employers to offer more investment choices to you. The Labor Department finalized a rule yesterday that finalizes a path for investments like private equity, private credit and even cryptocurrency to show up in workpla",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261210",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:17387acaa54736f0",
+  "url:8d34a88607b559ab",
+  "url:fc9dc38a81834d84",
+  "arxiv:2612.15240",
+  "url:0281546bedffefc9"
+ ],
+ "retries": []
+}
