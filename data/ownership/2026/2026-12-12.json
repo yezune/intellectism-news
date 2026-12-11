@@ -1,0 +1,163 @@
+{
+ "date": "2026-12-12",
+ "field": "ownership",
+ "generated_at": "2026-12-11T22:09:03+00:00",
+ "fetched": 81,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:6b99cbda7b425679",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "Unofficial “Recomps” of Grand Theft Auto 6 Spotlight the Need For Stronger User Rights",
+   "url": "https://www.eff.org/deeplinks/2026/12/unofficial-recomps-grand-theft-auto-6-spotlight-need-stronger-user-rights",
+   "published": "2026-12-10T23:15:22+00:00",
+   "summary": "The recent blockbuster release of Grand Theft Auto VI kicked off a frenzy of unofficial efforts to make the game playable on desktop computers. Predictably, this has launched a cat-and-mouse game between GTA’s publisher Take-Two Interactive and hobbyists as the publisher tries to stop these projects from happening. Unfortunately, Take-Two is going much farther than simply stopping unauthorized distribution of their game—they are working to stop coders from making it easier for players to play the game they already bought on a different device. Take-Two’s campaign against these ports and “recomps” of GTA show just how hostile the law and publishers’ enforcement practices have become against the rights that users once took for granted, like the right to use media on different devices, sell or give away purchased copies of digital media, or even to keep playing games without the publisher’s ongoing support. Decompiling, studying, recompiling, and tinkering with software that you bought isn’t illegal as such. In fact, lawmakers and courts have made clear that studying software to learn how it works and using that knowledge to build new, compatible software, or to use programs in new wa",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/unofficial-recomps-grand-theft-auto-6-spotlight-need-stronger-user-rights",
+   "candidate": true
+  },
+  {
+   "id": "url:7541aff91f9ba412",
+   "field": "ownership",
+   "source": "rss:SEC",
+   "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+   "published": "2026-12-11T15:20:46+00:00",
+   "summary": "The Securities and Exchange Commission’s&nbsp;Office of the Advocate for Small Business Capital Formation today published and delivered to Congress its&nbsp;2026 staff report that serves as a comprehensive and data-rich resource on capital-raising…",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.16180",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Digital Transformation of Blockchain Technology Through Design Science Research in Information Systems",
+   "url": "https://arxiv.org/abs/2612.16180",
+   "published": "2026-12-10T06:01:27+00:00",
+   "summary": "Purpose: Blockchain Technology (BT) is rapidly disrupting Information Systems (IS), yet the full scope of this digital transformation remains fragmented across the literature. Traditional manual reviews struggle to capture the breadth of this spread. This study aims to reveal the semantic landscape of BT-oriented Design Science Research (DSR) and identify the key drivers, value propositions, and barriers influencing modern IS design. Design/methodology/approach: To generate new knowledge on BT artifacts, this study analyzes 348 existing studies using a proposed Natural Language Processing (NLP) framework named \"IntelliAnA\" (Intelligent Analyzer). Moving beyond manual coding, the study utilizes Latent Dirichlet Allocation (LDA) topic modeling to statistically uncover hidden thematic structures and diffusion patterns of BT within the DSR corpus. Findings: The analysis reveals that sustainability, trust, and transparency are the primary drivers fueling the digital transformation of IS via BT. The study identifies critical impact areas, specifically supply chain, finance, and healthcare, where BT offers enhanced value through decentralization. However, the transition is obstructed by significant technical scalability issues, organisational resistance, and regulatory ambiguity. Originality: This paper contributes to the field by introducing an AI-driven methodological approach (IntelliAnA) to the literature review process itself. It offers a complete data-driven roadmap of the conjunction between DSR and BT and distinguishes between hype and the reality of practical IS implementation.",
+   "tags": [
+    "cs.CY"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.16180",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.16831",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Strategic Games and Algorithmic Secrecy",
+   "url": "https://arxiv.org/abs/2612.16831",
+   "published": "2026-12-10T14:27:42+00:00",
+   "summary": "Whether algorithmic transparency enables gaming depends on three conditions: how tightly the decision-making proxies track the target that would ideally determine the outcome, how easily decision subjects can alter those proxies, and whether such strategic alterations lead to mistaken decisions. Industry, government, and some legal scholarship claim that algorithmic decision-making processes should stay opaque or secret because disclosure would let decision subjects \"game the system,\" a concern that machine learning research studies as strategic classification. We show that the range of situations in which disclosure enables socially undesirable gaming is narrow. Machine learning decision systems involve three layers of proxies (input data for features, features for the predicted outcome variable, and the outcome variable for the ideal decision criterion), and decision subjects can ordinarily exploit only the middle layer, by manipulating their features through the behavior those features record. Drawing on signaling models from game theory, we show that models combining many features in complex ways make gaming costly because it requires coordinated changes across features. Many strategic responses to disclosure are also socially beneficial, either because they amount to improvement, raising the subject's true qualification for a favorable decision, or because they correct errors that come from a poorly chosen outcome variable. Decision makers act strategically as well. They can invoke the threat of gaming to avoid accountability, and they can often reduce gaming by adopting stronger proxies instead of secrecy. Blanket claims that disclosure leads to gaming are therefore overblown. Partial disclosure, for example of outcome variables, data sources, feature lists without weights, or training data provenance, can often support accountability without enabling gaming.",
+   "tags": [
+    "cs.CY",
+    "cs.LG"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.16831",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.17165",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification",
+   "url": "https://arxiv.org/abs/2612.17165",
+   "published": "2026-12-10T17:31:40+00:00",
+   "summary": "The rapid proliferation of fake news on social media platforms presents significant challenges to public trust, political stability, and social cohesion. Recent advancements in fake news detection leverage Heterogeneous Graph Neural Networks (HGNNs) and Transformer-based models to capture multi-modal entity content and complex social interaction topologies. However, existing static heterogeneous architectures assume complete propagation cascades aggregated over extended time windows, rendering them ineffective during the critical early stages of misinformation dissemination before an article goes viral. In this paper, we propose T-HetTransformer, a continuous-time dynamic heterogeneous graph transformer framework designed for early-stage fake news detection. T-HetTransformer integrates a continuous-time functional event stream extractor into an encoder-decoder transformer topology, jointly modeling multi-modal entity semantics, complex network heterogeneity, and continuous-time cascade velocities. By incorporating a temporal-aware attention decay mechanism, our architecture prioritizes urgent, early-stage engagement burstiness while mitigating the noise of stale, long-term historical connections. Comprehensive experiments on three real-world benchmark datasets -- PolitiFact, GossipCop, and PHEME -- demonstrate that T-HetTransformer achieves state-of-the-art performance, outperforming competitive content-based, static heterogeneous graph, and continuous-time dynamic baselines. Crucially, under restricted early detection windows (\\(τ\\le 3\\) hours post-publication), T-HetTransformer maintains superior classification accuracy and Macro-F1 scores, proving its efficacy as a real-time mitigation system.",
+   "tags": [
+    "cs.NE",
+    "cs.CY"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.17165",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.17303",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Random Splits Overstate Knowledge Tracing",
+   "url": "https://arxiv.org/abs/2612.17303",
+   "published": "2026-12-10T18:53:47+00:00",
+   "summary": "Knowledge tracing (KT) models predict whether a learner will answer the next question correctly. Public KT benchmarks, including the widely used pyKT protocol, assign whole learners at random to training and test sets, so a model is trained on other learners' interactions that happen later in calendar time than the interactions it is tested on. A deployed model never has that information. We introduce KT-Timeline, a paired protocol that measures what this does to reported accuracy. On five public benchmarks we fix a cut-off time and score every model twice on exactly the same test interactions after the cut-off: once trained under the standard random learner split and once trained only on interactions before the cut-off. An amount-matched control separates the loss of training data from the shift in time, and a negative control repeats the comparison on interactions before the cut-off. Across four sequence models and a tree-based population-statistics probe, the standard split gives AUC that is 0.5 to 7.2 points higher on these future interactions, on every benchmark more than the margin between the two best sequence models. The gap comes from training on the future rather than from having less data in 17 of 25 model-benchmark pairs, is much smaller on interactions before the cut-off, and reaches 11.9 points on ASSISTments 2017 items never seen before the cut-off. Holding out the test learners' schools lowers AUC as well. The protocol also reorders models: on NeurIPS tasks 3-4 a feature-based logistic model moves from below to above every deep sequence model (Kendall tau = 0.50 over eight models). We argue that KT benchmarks should report a global-timeline evaluation alongside the random learner split, and we release code that regenerates every split from public data.",
+   "tags": [
+    "cs.LG",
+    "cs.CY"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.17303",
+   "candidate": true
+  },
+  {
+   "id": "url:2dfd4f648525da79",
+   "field": "ownership",
+   "source": "rss:SEC",
+   "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+   "published": "2026-12-10T14:57:00+00:00",
+   "summary": "The Securities and Exchange Commission today proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940 to better reflect current business practices and technological capabilities. The Commission also proposed a…",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+   "candidate": true
+  },
+  {
+   "id": "url:869e6acd58c424da",
+   "field": "ownership",
+   "source": "rss:OpenAI",
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "published": "2026-12-10T12:00:00+00:00",
+   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://openai.com/policies/au-privacy-information",
+   "candidate": true
+  },
+  {
+   "id": "url:a0beaac744c1327e",
+   "field": "ownership",
+   "source": "rss:OpenAI",
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "published": "2026-12-11T19:00:00+00:00",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "candidate": true
+  },
+  {
+   "id": "url:cf110853a2fa5f53",
+   "field": "ownership",
+   "source": "rss:Hugging Face",
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "published": "2026-12-10T15:05:52+00:00",
+   "summary": "",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:6b99cbda7b425679",
+  "url:7541aff91f9ba412",
+  "arxiv:2612.16180",
+  "arxiv:2612.16831",
+  "arxiv:2612.17165",
+  "arxiv:2612.17303",
+  "url:2dfd4f648525da79",
+  "url:869e6acd58c424da",
+  "url:a0beaac744c1327e",
+  "url:cf110853a2fa5f53"
+ ],
+ "retries": []
+}

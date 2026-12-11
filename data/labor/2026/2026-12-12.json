@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-12",
+ "field": "labor",
+ "generated_at": "2026-12-11T22:08:57+00:00",
+ "fetched": 28,
+ "errors": {
+  "rss:NBER": "ReadTimeout: HTTPSConnectionPool(host='www.nber.org', port=443): Read timed out. (read timeout=30)"
+ },
+ "items": [
+  {
+   "id": "url:a8fa331de0075efb",
+   "field": "labor",
+   "source": "rss:US DOL",
+   "title": "US Department of Labor issues statement on cyber incident targeting state unemployment insurance systems",
+   "url": "http://www.dol.gov/newsroom/releases/osec/osec20261211-0",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "WASHINGTON – The U.S. Department of Labor and its Office of Inspector General are coordinating with state workforce agencies and federal law enforcement in response to cyberattacks targeting state-administered unemployment insurance systems. No federal cyber infrastructure has been compromised or made vulnerable. The Office of Inspector General is now leading an active criminal investigation.“The Department of Labor continues to coordinate with our partners across the federal government to assess the breadth of the cyberattacks. This underscores the need for states to fully utilize the cybersecurity resources and technical assistance provided by the department to protect taxpayer dollars,” said U.S. Secretary of Labor Keith Sonderling. “We will continue to support state efforts to get their systems back online.”“The Department of Labor Office of Inspector General and our law enforcement partners are actively engaged in investigating cyber incidents affecting state workforce agencies. Investigators are working to determine the full scope of these incidents and identify those involved,” said Inspector General Anthony D’Esposito.While securing these systems is the responsibility of in",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "http://www.dol.gov/newsroom/releases/osec/osec20261211-0",
+   "candidate": true
+  },
+  {
+   "id": "url:b48f07c46c07ce5c",
+   "field": "labor",
+   "source": "rss:UNI Global Union",
+   "title": "Post & logistics unions in the Americas unite against cuts, privatization and unchecked automation",
+   "url": "https://uniglobalunion.org/news/post-logistics-unions-in-the-americas-mexico/",
+   "published": "2026-12-11T08:29:54+00:00",
+   "summary": "Postal and logistics unions from across the Americas representing a million workers met in Mexico City on 9 and 10 December for the 7th UNI Americas Post &#38; Logistics Regional Conference, co-hosted by the National Union of Mexican Postal Service Workers (SNTSEPOMEX). Union leaders from North America, Latin America and the Caribbean gathered to set The post Post &amp; logistics unions in the Americas unite against cuts, privatization and unchecked automation appeared first on UNI Global Union .",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://uniglobalunion.org/news/post-logistics-unions-in-the-americas-mexico/",
+   "candidate": true
+  },
+  {
+   "id": "url:c7563030068af6f9",
+   "field": "labor",
+   "source": "api:Federal Register",
+   "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+   "published": "2026-12-11T00:00:00+00:00",
+   "summary": "The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) regulations governing the prevailing wages for employment opportunities that United States (U.S.) employers seek to fill with alien workers on a permanent or temporary basis through certain EB-2 and EB-3 employment-based immigrant visas via the Permanent Labor Certification (PERM) program or through H-1B, H-1B1, or E-3 nonimmigrant visas. Specifically, DOL is amending its regulations governing the PERM program and Labor Condition Applications (LCAs) to incorporate changes to the computation of wage levels under the Department's four-tier prevailing wage structure based on the Occupational Employment and Wage Statistics (OEWS) wage survey administered by the Department's Bureau of Labor Statistics (BLS). These amendments will align prevailing wages with the wages paid to similarly employed U.S. workers, strengthen program integrity by discouraging the replacement of U.S. workers, and help ensure U.S. workers' wages and working conditions will not be adversely affected by these visa program",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+   "candidate": true
+  },
+  {
+   "id": "url:dde59d06a172dda8",
+   "field": "labor",
+   "source": "rss:US DOL",
+   "title": "US Department of Labor takes action following antisemitic event at Job Corps Center",
+   "url": "http://www.dol.gov/newsroom/releases/osec/osec20261211",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "WASHINGTON –&nbsp;Following revelations of antisemitic acts by students from the Quentin N. Burdick Job Corps Center in Minot, North Dakota, the Department of Labor released the following statement:“Every student who took part in these heinous actions has been expelled from the center. At my direction, the department has opened a federal investigation into the center, and anyone found to have perpetrated or facilitated these acts will be held accountable,” said U.S. Secretary of Labor Keith Sonderling. “I have also directed the department to examine Job Corps centers nationwide to ensure that not a single taxpayer dollar supports an environment where any form of hate is tolerated. Under President Trump’s leadership, this administration has zero tolerance for such conduct.”",
+   "tags": [],
+   "score": 5.25,
+   "primary_source": "http://www.dol.gov/newsroom/releases/osec/osec20261211",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.16805",
+   "field": "labor",
+   "source": "arxiv",
+   "title": "Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes",
+   "url": "https://arxiv.org/abs/2612.16805",
+   "published": "2026-12-10T14:06:10+00:00",
+   "summary": "AI agents can now write code to analyze an empirical research question and produce a report. We tested the consistency of AI agents' reports and whether features of the agent's environment can steer its methods and results. We ran Opus 4.6 and Opus 5 agents 3,200 times, estimating minimum wage effects on employment under 16 conditions. Two identical Opus 5 runs report the same estimate 1 percent of the time, against 31 percent for Opus 4.6. A difference in difference methods guide cut Opus 4.6's use of two-way fixed effects (TWFE) from every trial to 3-13 percent, but adding other contextual cues restored it to 85-97 percent. To make sense of the many estimates that AI agents can produce, researchers should make their target estimand and the basis for specification choices explicit, documenting how reported results were selected from a multiverse of potential analytic strategies.",
+   "tags": [
+    "econ.GN"
+   ],
+   "score": 3.5,
+   "primary_source": "https://arxiv.org/abs/2612.16805",
+   "candidate": true
+  },
+  {
+   "id": "url:af2f0ababb1216f0",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "Coordinador (a) Nacional de Proyecto - NOA (DC) (Tegucigalpa, HN)",
+   "url": "https://jobs.ilo.org/job/Tegucigalpa-Coordinador-%28a%29-Nacional-de-Proyecto-NOA-%28DC%29/1465618633/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-11T00:00:00+00:00",
+   "summary": "Grado: NOA Número de la vacante: DC/TGU/NOA/2026/072 Fecha de publicación: 11-12-2026 Fecha de cierre ( medianoche hora local ): 22-12-2026 Job ID: 13984 Departamento: OR–América Latina y el Caribe Unidad: ETD/OP-San José Lugar de destino: Tegucigalpa Tipo de contrato: Duración determinada Duración del contrato: 12 meses Pueden someter su candidatura: Los candidatos internos Los candidatos externos* *El proceso de reclutamiento para los puestos de funcionarios nacionales está sujeto a criterios específicos de contratación local y de elegibilidad. La OIT valora positivamente la diversidad de su personal y alienta las candidaturas de mujeres y hombres cualificados, con o sin discapacidad. Si no puede completar nuestro formulario de solicitud en línea debido a una discapacidad, por favor envíe un correo electrónico a nzuniga@ilo.org Los nombramientos efectuados con contrato de cooperación técnica no confieren expectativas de carrera en la OIT, una renovación automática de contrato, ni la conversión de éste con miras a una contratación de distinta índole en la Organización. Un año de contrato a plazo fijo será otorgado. Además, la prórroga de los contratos de cooperación técnica queda ",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://jobs.ilo.org/job/Tegucigalpa-Coordinador-%28a%29-Nacional-de-Proyecto-NOA-%28DC%29/1465618633/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:a8fa331de0075efb",
+  "url:b48f07c46c07ce5c",
+  "url:c7563030068af6f9",
+  "url:dde59d06a172dda8",
+  "arxiv:2612.16805",
+  "url:af2f0ababb1216f0"
+ ],
+ "retries": [
+  {
+   "url": "https://www.nber.org/rss/new.xml",
+   "attempt": 1,
+   "status": null,
+   "wait": 2
+  },
+  {
+   "url": "https://www.nber.org/rss/new.xml",
+   "attempt": 2,
+   "status": null,
+   "wait": 5
+  },
+  {
+   "url": "https://www.nber.org/rss/new.xml",
+   "attempt": 3,
+   "status": null,
+   "wait": 10
+  }
+ ]
+}
