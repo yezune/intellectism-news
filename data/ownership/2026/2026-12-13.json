@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-13",
+ "field": "ownership",
+ "generated_at": "2026-12-12T22:09:14+00:00",
+ "fetched": 64,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:f213d469e56914e6",
+   "field": "ownership",
+   "source": "rss:Hugging Face",
+   "title": "Accelerating Color’s beta development with open models",
+   "url": "https://huggingface.co/blog/color-speech",
+   "published": "2026-12-10T00:00:00+00:00",
+   "summary": "",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://huggingface.co/blog/color-speech",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:f213d469e56914e6"
+ ],
+ "retries": []
+}

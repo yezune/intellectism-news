@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-13",
+ "field": "labor",
+ "generated_at": "2026-12-12T22:09:07+00:00",
+ "fetched": 23,
+ "errors": {
+  "rss:NBER": "ConnectTimeout: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7a3700ca1310>, 'Connection to back.nber.org timed out. (connect timeout=30)'))"
+ },
+ "items": [],
+ "candidates": [],
+ "retries": [
+  {
+   "url": "https://www.nber.org/rss/new.xml",
+   "attempt": 1,
+   "status": null,
+   "wait": 2
+  },
+  {
+   "url": "https://www.nber.org/rss/new.xml",
+   "attempt": 2,
+   "status": null,
+   "wait": 5
+  },
+  {
+   "url": "https://www.nber.org/rss/new.xml",
+   "attempt": 3,
+   "status": null,
+   "wait": 10
+  }
+ ]
+}
