@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-14",
+ "field": "labor",
+ "generated_at": "2026-12-13T22:08:38+00:00",
+ "fetched": 20,
+ "errors": {
+  "rss:NBER": "ConnectTimeout: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x70183da99590>, 'Connection to back.nber.org timed out. (connect timeout=30)'))"
+ },
+ "items": [
+  {
+   "id": "url:48b978d4045021ed",
+   "field": "labor",
+   "source": "api:Federal Register",
+   "title": "Union Pacific Corporation and Union Pacific Railroad Company-Control-Norfolk Southern Corporation and Norfolk Southern Railway Company",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25371/union-pacific-corporation-and-union-pacific-railroad-company-control-norfolk-southern-corporation",
+   "published": "2026-12-14T00:00:00+00:00",
+   "summary": "The Surface Transportation Board (the Board) is accepting for consideration all responsive applications filed in Docket Nos. FD 36873 (Sub-No. 2) through (Sub-No. 57) listed in Appendix A. All the responsive applications, which are embraced by this decision, relate to the revised, primary application filed on April 30, 2026 (the Revised Application), by Union Pacific Corporation (UPC) and Union Pacific Railroad Company (UP) (collectively, Union Pacific) and Norfolk Southern Corporation (NSC) and Norfolk Southern Railway Company (NS) (collectively, Norfolk Southern) (Union Pacific and Norfolk Southern collectively, Applicants).",
+   "tags": [],
+   "score": 3.75,
+   "primary_source": "https://www.federalregister.gov/documents/2026/12/14/2026-25371/union-pacific-corporation-and-union-pacific-railroad-company-control-norfolk-southern-corporation",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:48b978d4045021ed"
+ ],
+ "retries": [
+  {
+   "url": "https://www.nber.org/rss/new.xml",
+   "attempt": 1,
+   "status": null,
+   "wait": 2
+  },
+  {
+   "url": "https://www.nber.org/rss/new.xml",
+   "attempt": 2,
+   "status": null,
+   "wait": 5
+  },
+  {
+   "url": "https://www.nber.org/rss/new.xml",
+   "attempt": 3,
+   "status": null,
+   "wait": 10
+  }
+ ]
+}
