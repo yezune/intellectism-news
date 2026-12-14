@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-15",
+ "field": "ownership",
+ "generated_at": "2026-12-14T22:09:27+00:00",
+ "fetched": 46,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:15a9ee0f167efc66",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
+   "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
+   "published": "2026-12-14T22:01:02+00:00",
+   "summary": "\"BECAUSE.\" That's the one-word reason a San Joaquin County deputy sheriff cited to justify 28 searches of automated license plate reader (ALPR) data through the Flock network in 2025. The deputy ran six other searches using the misspelling \"becasue.\" When a cop searches Flock ALPR data, they are generally required to leave a description of the reason for the search. Over the last year, EFF has analyzed search logs from thousands of agencies, uncovering reasons related to protests and racist language . The logs also revealed a widespread lack of accountability, with officers entering \"LOL,\" \" LMAO ,\" or even just mashing their keyboards when asked for justification. These findings come from the same kind of Network Audit Logs that have also revealed searches related to immigration enforcement and abortion . But perhaps nothing better captures the recklessness and hubris of these searches than the (at least) 33 agencies nationwide where an official ran an ALPR search and, when prompted to explain why, simply wrote \"because.\" Or, as one Flock user at the Missouri's Callaway County Sheriff's Office put it: \"BECAUSE I SAID SO.\" Click here for the PDF version. Virtually every standard po",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:15a9ee0f167efc66"
+ ],
+ "retries": []
+}

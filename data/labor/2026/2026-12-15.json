@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-15",
+ "field": "labor",
+ "generated_at": "2026-12-14T22:09:15+00:00",
+ "fetched": 22,
+ "errors": {
+  "rss:NBER": "ConnectTimeout: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x75535cc81310>, 'Connection to back.nber.org timed out. (connect timeout=30)'))"
+ },
+ "items": [
+  {
+   "id": "url:3fb8e8d31d00bcad",
+   "field": "labor",
+   "source": "rss:US DOL",
+   "title": "US Department of Labor announces availability of $65M in grants to help community colleges build Workforce Pell programs",
+   "url": "http://www.dol.gov/newsroom/releases/eta/eta20261214",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "WASHINGTON&nbsp;– The U.S. Department of Labor today announced the availability of $65 million in funding for programs that help community colleges rapidly and effectively meet the hiring needs of employers while also filling critical gaps in high-demand sectors, including nuclear energy and shipbuilding.&nbsp;Administered by the department’s Employment and Training Administration, this seventh round of Strengthening Community Colleges Training Grants will broaden access to programs that are eligible for Workforce Pell Grants and build on the sixth round of funding awarded in September. The funding will help statewide community college systems, or consortia of community colleges, develop and expand high-quality, short-term training programs that will be eligible for Workforce Pell. Projects nationwide may receive individual awards of up to approximately $10 million.“American workers should be able to get the training and credentials needed for high-paying careers without being forced to take on unnecessary student debt,” said U.S. Secretary of Labor Keith Sonderling. “By helping community colleges develop and expand training programs eligible for Workforce Pell Grants, we are openi",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "http://www.dol.gov/newsroom/releases/eta/eta20261214",
+   "candidate": true
+  },
+  {
+   "id": "url:292864c2db0bb407",
+   "field": "labor",
+   "source": "api:Federal Register",
+   "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Certification of Funeral Expenses Under the Longshore and Harbor Workers' Compensation Act",
+   "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23484/agency-information-collection-activities-submission-for-omb-review-comment-request-certification-of",
+   "published": "2026-11-18T00:00:00+00:00",
+   "summary": "The Department of Labor (DOL) is submitting this Office of Workers' Compensation Programs (OWCP)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.federalregister.gov/documents/2026/11/18/2026-23484/agency-information-collection-activities-submission-for-omb-review-comment-request-certification-of",
+   "candidate": true
+  },
+  {
+   "id": "url:152b41da246bf0c7",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "National Technical Officer (Beirut, LB)",
+   "url": "https://jobs.ilo.org/job/Beirut-National-Technical-Officer/1465933433/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-14T00:00:00+00:00",
+   "summary": "Grade: NOA Vacancy no.: BEY/RBSA/2026/19 Publication date: 14 December 2026 Application deadlin e (midnight local time): 05 January 2027 Job ID: 14031 Department: RO-Arab States/DWT-Beirut Organization Unit: RO-Arab States/DWT-Beirut Location: Beirut Contract type: Fixed Term Contract duration: One year (as of 01/03/2027) Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in technical cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In order to support the best informed process in the filling of the above-mentioned vacancy by direct selection, the ILO invites interested candidates to submit their application online by the above date. The following are eligible to apply: ILO Internal candidates in accordance with paragraphs 31 and 32 of Annex I of the Staff Regulations. External candidates* *The recruitment process for National Officer positions is subject to specific local recruitment and eligibility criteria. The ILO values diversity among its staff and welcomes applications from qualified female candidates. We also encourage applicants with disabilities. If you are u",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://jobs.ilo.org/job/Beirut-National-Technical-Officer/1465933433/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  },
+  {
+   "id": "url:55c657744c2c9ca0",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "National Project Coordinator (Phnom Penh, KH)",
+   "url": "https://jobs.ilo.org/job/Phnom-Penh-National-Project-Coordinator/1465758533/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-14T00:00:00+00:00",
+   "summary": "Grade: NOA Vacancy no.: DC/PHNOM PENH/NO/2026/03 Publication date: 14 December 2026 Application deadline (midnight Phnom Penh time ): 30 December 2026 Job ID: 14027 Department: RO-Asia and the Pacific Organization Unit: CO-Bangkok Location: Phnom Penh Contract type: Fixed Term Contract duration: 12 months Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in technical cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In order to support the best informed process in the filling of the above-mentioned vacancy by direct selection, the ILO invites interested candidates to submit their application online by the above date. The following are eligible to apply: ILO Internal candidates in accordance with paragraphs 31 and 32 of Annex I of the Staff Regulations. External candidates* *The recruitment process for National Officer positions is subject to specific local recruitment and eligibility criteria. The ILO values diversity among its staff and welcomes applications from qualified female candidates. We also encourage applicants with disabilities. If you are unable to complete",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://jobs.ilo.org/job/Phnom-Penh-National-Project-Coordinator/1465758533/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  },
+  {
+   "id": "url:99dd5f43ee207af4",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "Finance and Administrative Assistant (Phnom Penh, KH)",
+   "url": "https://jobs.ilo.org/job/Phnom-Penh-Finance-and-Administrative-Assistant/1465760833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-14T00:00:00+00:00",
+   "summary": "Grade: G5 Vacancy no.: DC/PHNOM PENH/GS/2026/02 Publication date: 14 December 2026 Application deadline (midnight Phnom Penh time): 30 December 2026 Job ID: 14026 Department: RO-Asia and the Pacific Organization Unit: CO-Bangkok Location: Phnom Penh Contract type: Fixed Term Contract duration: 12 months Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in technical cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In order to support the best informed process in the filling of the above-mentioned vacancy by direct selection, the ILO invites interested candidates to submit their application online by the above date. The following are eligible to apply: ILO Internal candidates in accordance with paragraphs 31 and 32 of Annex I of the Staff Regulations. External candidates* *The recruitment process for General Service positions is subject to specific local recruitment criteria. The ILO may only offer a contract to persons who have a valid residency status and work permit in Cambodia. The ILO values diversity among its staff and welcomes applications from qualified female ",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://jobs.ilo.org/job/Phnom-Penh-Finance-and-Administrative-Assistant/1465760833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:3fb8e8d31d00bcad",
+  "url:292864c2db0bb407",
+  "url:152b41da246bf0c7",
+  "url:55c657744c2c9ca0",
+  "url:99dd5f43ee207af4"
+ ],
+ "retries": [
+  {
+   "url": "https://www.nber.org/rss/new.xml",
+   "attempt": 1,
+   "status": null,
+   "wait": 2
+  },
+  {
+   "url": "https://www.nber.org/rss/new.xml",
+   "attempt": 2,
+   "status": null,
+   "wait": 5
+  },
+  {
+   "url": "https://www.nber.org/rss/new.xml",
+   "attempt": 3,
+   "status": null,
+   "wait": 10
+  }
+ ]
+}
