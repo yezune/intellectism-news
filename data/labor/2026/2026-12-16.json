@@ -1,0 +1,179 @@
+{
+ "date": "2026-12-16",
+ "field": "labor",
+ "generated_at": "2026-12-15T22:11:04+00:00",
+ "fetched": 36,
+ "errors": {
+  "rss:NBER": "ConnectTimeout: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x70b5c5c61590>, 'Connection to back.nber.org timed out. (connect timeout=30)'))"
+ },
+ "items": [
+  {
+   "id": "url:a553758c7b9b8b00",
+   "field": "labor",
+   "source": "rss:UNI Global Union",
+   "title": "Concentrix workers in Portugal on nationwide strike",
+   "url": "https://uniglobalunion.org/news/concentrix-workers-in-portugal-on-strike/",
+   "published": "2026-12-15T14:57:01+00:00",
+   "summary": "Concentrix workers in Portugal, providing services to companies including Apple, Booking.com, Europcar, Meta and TikTok, are on strike this week to demand a just wage and better working conditions. The proposed nationwide strike from 14 to 16 December comes after previous industrial action in October. “When I started working at Concentrix, a coffee downstairs cost The post Concentrix workers in Portugal on nationwide strike appeared first on UNI Global Union .",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://uniglobalunion.org/news/concentrix-workers-in-portugal-on-strike/",
+   "candidate": true
+  },
+  {
+   "id": "url:e9f22bef30280d75",
+   "field": "labor",
+   "source": "rss:US DOL",
+   "title": "US Department of Labor launches workforce development pilot tool to provide personalized career transition support for service members and veterans",
+   "url": "http://www.dol.gov/newsroom/releases/vets/vets20261215",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "WASHINGTON – The U.S. Department of Labor has launched an online workforce development pilot tool offering personalized employment planning, career preparation, and placement support to transitioning service members, veterans, and eligible military spouses.Administered by the department’s&nbsp;Veterans’ Employment and Training Service, the Veteran Opportunity Management and Advancement pilot tool is designed to help participants translate their military experience into a civilian employment profile and identify potential career pathways that match their skills, interests, geographic preferences, and long-term career goals.“Our veterans answered the call to serve our nation, and the Veteran Opportunity Management and Advancement tool is designed to help them take command of what comes next,” said U.S. Secretary of Labor Keith Sonderling. “By helping to translate military experience into marketable civilian skill sets, identifying career paths that match each veteran’s goals, and providing personalized preparation and placement support, we are helping veterans move confidently into rewarding civilian careers.”Through the tool, participants will receive:&nbsp;A civilian career profile",
+   "tags": [],
+   "score": 5.25,
+   "primary_source": "http://www.dol.gov/newsroom/releases/vets/vets20261215",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.21356",
+   "field": "labor",
+   "source": "arxiv",
+   "title": "Dividing the Rents",
+   "url": "https://arxiv.org/abs/2612.21356",
+   "published": "2026-12-14T02:32:25+00:00",
+   "summary": "Rent-sharing elasticities are widely used as measures of labor market imperfections. A common reading of the literature suggests that wages respond to productivity with a rent-sharing elasticity of around 0.1. We revisit this literature, finding that elasticities are reported inconsistently across studies involving different target parameters and shock normalizations, and show that these choices matter substantively. The normalization of demand shocks by firm size, as is often done in this literature, introduces a division bias that severely attenuates conventional estimates. Our findings suggest that the rent-sharing elasticities are two to five times the current consensus value.",
+   "tags": [
+    "econ.GN"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.21356",
+   "candidate": true
+  },
+  {
+   "id": "url:0a47f90fe643cc86",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "Coordinateur/rice national de projet- NOA (DC) (Yaoundé, CM)",
+   "url": "https://jobs.ilo.org/job/Yaound%C3%A9-Coordinateurrice-national-de-projet-NOA-%28DC%29/1466392633/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Grade: NOA No. du poste: DC/YAOUNDE/NO/2026/02 Date de publication: 15 décembre 2026 Date de clôture ( minuit, heure du Cameroun ): 05 janvier 2027 Job ID: 14028 Départment: BR-Afrique Unité: ETD/BP-Yaoundé Lieu d'affectation: Yaoundé Type de contrat: Durée déterminée Durée du contract: 12 mois Le recrutement est strictement conditionné à la signature de l’accord avec le bailleur concernant le projet et à la confirmation de la disponibilité des fonds. Aucune offre ne sera faite à un·e candidat·e tant que les fonds n’auront pas été transférés à l’OIT. Selon l’Article 4.2 (e) du Statut du personnel, le pourvoi des postes vacants dans les projets de coopération technique n’est pas régi dans le cadre de l’Annexe I du Statut du personnel et se fait par choix direct du Directeur général. Afin de pourvoir à ce poste par sélection directe le BIT invite les personnes intéressées à soumettre leur candidature en ligne avant la date limite citée ci-dessus. Peuvent soumettre leur candidature: Les candidats/tes internes, en accord avec les paragraphes 31 et 32 de l'Annexe I du statut du Personnel. Les candidats/tes externes* *Le processus de recrutement des fonctionnaires nationaux est soumis au",
+   "tags": [],
+   "score": 3.75,
+   "primary_source": "https://jobs.ilo.org/job/Yaound%C3%A9-Coordinateurrice-national-de-projet-NOA-%28DC%29/1466392633/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  },
+  {
+   "id": "url:52471002e43c599a",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "Responsable technique en sécurité sociale - P2 (Genève, CH)",
+   "url": "https://jobs.ilo.org/job/Gen%C3%A8ve-Responsable-technique-en-s%C3%A9curit%C3%A9-sociale-P2/1466428433/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Grade: P2 No. du poste: DC/ISSA/P/2026/04 Date de publication: 15 décembre 2026 Date de clôture (minuit, heure de Genève ): 18 janvier 2027 Job ID: 14036 Départment: ISSA Unité: ISSA Lieu d'affectation: Genève Type de contrat: Durée déterminée Durée du contract: 12 mois (renouvelable jusqu'à 2 années consécutives) Selon l’Article 4.2 (e) du Statut du personnel, le pourvoi des postes vacants dans les projets de coopération technique n’est pas régi dans le cadre de l’Annexe I du Statut du personnel et se fait par choix direct du Directeur général. Dans le but de s'assurer que la sélection directe pour pourvoir le poste vacant est fondée sur le meilleur processus décisionnel possible, le BIT invite les candidats intéressés à soumettre leur candidature en ligne avant la date indiquée ci-dessus. Les nominations avec des contrats de coopération technique ne confèrent pas le droit à une carrière au BIT ni à un renouvellement automatique de contrat ou une conversion pour un engagement d’une autre nature au sein de l'Organisation. Un an de contrat à durée déterminée sera accordé. Par ailleurs, les prolongations de contrats de coopération technique sont conditionnées notamment aux éléments s",
+   "tags": [],
+   "score": 3.75,
+   "primary_source": "https://jobs.ilo.org/job/Gen%C3%A8ve-Responsable-technique-en-s%C3%A9curit%C3%A9-sociale-P2/1466428433/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  },
+  {
+   "id": "url:b1ef19af2d5c060b",
+   "field": "labor",
+   "source": "rss:UNI Global Union",
+   "title": "UNI Europa stands with ver.di against the far-right’s attack on public media in Saxony-Anhalt",
+   "url": "https://uniglobalunion.org/news/uni-europa-stands-with-ver-di-against-the-far-rights-attack-on-public-media-in-saxony-anhalt/",
+   "published": "2026-12-15T07:00:39+00:00",
+   "summary": "On 10 December 2026, the group of the Alternative für Deutschland (AfD) in the regional parliament of Saxony-Anhalt tabled a motion asking the state government to terminate the media state treaties with effect from 31 December 2029. This is a frontal attack on independent public media at the top of the AfD’s 100-day programme. This The post UNI Europa stands with ver.di against the far-right’s attack on public media in Saxony-Anhalt appeared first on UNI Global Union .",
+   "tags": [],
+   "score": 3.75,
+   "primary_source": "https://uniglobalunion.org/news/uni-europa-stands-with-ver-di-against-the-far-rights-attack-on-public-media-in-saxony-anhalt/",
+   "candidate": true
+  },
+  {
+   "id": "url:cbc336533b23025a",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "Information Technology Manager - P4 (Geneva, CH)",
+   "url": "https://jobs.ilo.org/job/Geneva-Information-Technology-Manager-P4/1466430733/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Grade: P4 Vacancy no.: DC/ISSA/P/2026/03 Publication date: 15 December 2026 Application deadline (midnight Geneva time ): 18 January 2027 Job ID: 14032 Department: ISSA Organization Unit: ISSA Location: Geneva Contract type: Fixed Term Contract duration: 12 months (renewable for additional 2 years) Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in technical cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In order to support the best informed process in the filling of the present vacancy by direct selection, the ILO invites interested candidates to submit their candidature online by the above date. Technical cooperation appointments are not expected to lead to a career in the ILO and they do not carry any expectation of renewal or conversion to any other type of appointment in the Organization. A one-year fixed-term contract will be given. Extensions of technical cooperation contracts are subject to various elements including the following: availability of funds, continuing need of the functions and satisfactory conduct and performance. The following are eligible t",
+   "tags": [],
+   "score": 3.75,
+   "primary_source": "https://jobs.ilo.org/job/Geneva-Information-Technology-Manager-P4/1466430733/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  },
+  {
+   "id": "url:e4d839eef119d033",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "Technical Officer in Social Security - P2 (Geneva, CH)",
+   "url": "https://jobs.ilo.org/job/Geneva-Technical-Officer-in-Social-Security-P2/1466428533/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Grade: P2 Vacancy no.: DC/ISSA/P/2026/04 Publication date: 15 December 2026 Application deadline (midnight Geneva time ): 18 January 2027 Job ID: 14036 Department: ISSA Organization Unit: ISSA Location: Geneva Contract type: Fixed Term Contract duration: 12 months (renewable for additional 2 years) Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in technical cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In order to support the best informed process in the filling of the present vacancy by direct selection, the ILO invites interested candidates to submit their candidature online by the above date. Technical cooperation appointments are not expected to lead to a career in the ILO and they do not carry any expectation of renewal or conversion to any other type of appointment in the Organization. A one-year fixed-term contract will be given. Extensions of technical cooperation contracts are subject to various elements including the following: availability of funds, continuing need of the functions and satisfactory conduct and performance. The following are eligible t",
+   "tags": [],
+   "score": 3.75,
+   "primary_source": "https://jobs.ilo.org/job/Geneva-Technical-Officer-in-Social-Security-P2/1466428533/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  },
+  {
+   "id": "url:fbd40966e973cbec",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "Responsable des technologies de l'information - P4 (Genève, CH)",
+   "url": "https://jobs.ilo.org/job/Gen%C3%A8ve-Responsable-des-technologies-de-l'information-P4/1466430833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "Grade: P4 No. du poste: DC/ISSA/P/2026/03 Date de publication: 15 décembre 2026 Date de clôture (minuit, heure de Genève ): 18 janvier 2027 Job ID: 14032 Départment: ISSA Unité: ISSA Lieu d'affectation: Genève Type de contrat: Durée déterminée Durée du contract: 12 mois (renouvelable jusqu'à 2 années consécutives) Selon l’Article 4.2 (e) du Statut du personnel, le pourvoi des postes vacants dans les projets de coopération technique n’est pas régi dans le cadre de l’Annexe I du Statut du personnel et se fait par choix direct du Directeur général. Dans le but de s'assurer que la sélection directe pour pourvoir le poste vacant est fondée sur le meilleur processus décisionnel possible, le BIT invite les candidats intéressés à soumettre leur candidature en ligne avant la date indiquée ci-dessus. Les nominations avec des contrats de coopération technique ne confèrent pas le droit à une carrière au BIT ni à un renouvellement automatique de contrat ou une conversion pour un engagement d’une autre nature au sein de l'Organisation. Un an de contrat à durée déterminée sera accordé. Par ailleurs, les prolongations de contrats de coopération technique sont conditionnées notamment aux éléments s",
+   "tags": [],
+   "score": 3.75,
+   "primary_source": "https://jobs.ilo.org/job/Gen%C3%A8ve-Responsable-des-technologies-de-l'information-P4/1466430833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.22341",
+   "field": "labor",
+   "source": "arxiv",
+   "title": "Daily mobility reveals urban knowledge exposure beyond spatial opportunity",
+   "url": "https://arxiv.org/abs/2612.22341",
+   "published": "2026-12-14T14:25:54+00:00",
+   "summary": "Knowledge exchange is a key mechanism underlying urban agglomeration, yet the knowledge environments workers encounter are typically inferred from static co-location rather than their daily movements. Here, we measure mobility-based knowledge exposure by combining app-based GPS data from Sweden in 2019 with administrative registers in 2020 to estimate the industry profiles of workers and the places they visit. Focusing on work-related visits beyond workers' own workplaces, we compare observed exposure with the opportunities available at nearby employment locations. The analysis covers 11,728 devices and 1,174 destinations across manufacturing, ICT, finance, and professional, scientific and technical activities. We find that daily mobility creates broad but selective exposure, with 84.0% occurring across major industry sectors. Skill relatedness and input-output connectedness are positively associated with deviations in exposure from nearby employment-based expectations. Mobility also reshapes the geography of knowledge exposure: across three measures of industry connectedness, 58-63% of the most highly connected destinations are not among those ranked highest by spatial opportunity. These findings reveal substantial differences between the knowledge environments available through geographical proximity and those reached through daily mobility. Our framework offers a new way to measure opportunities for knowledge exchange, providing a foundation for future research on how such exposure translates into interaction, learning, and innovation.",
+   "tags": [
+    "physics.soc-ph",
+    "cs.SI",
+    "econ.GN"
+   ],
+   "score": 3.5,
+   "primary_source": "https://arxiv.org/abs/2612.22341",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:a553758c7b9b8b00",
+  "url:e9f22bef30280d75",
+  "arxiv:2612.21356",
+  "url:0a47f90fe643cc86",
+  "url:52471002e43c599a",
+  "url:b1ef19af2d5c060b",
+  "url:cbc336533b23025a",
+  "url:e4d839eef119d033",
+  "url:fbd40966e973cbec",
+  "arxiv:2612.22341"
+ ],
+ "retries": [
+  {
+   "url": "https://www.nber.org/rss/new.xml",
+   "attempt": 1,
+   "status": null,
+   "wait": 2
+  },
+  {
+   "url": "https://www.nber.org/rss/new.xml",
+   "attempt": 2,
+   "status": null,
+   "wait": 5
+  },
+  {
+   "url": "https://www.nber.org/rss/new.xml",
+   "attempt": 3,
+   "status": null,
+   "wait": 10
+  }
+ ]
+}
