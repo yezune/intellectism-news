@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-17",
+ "field": "labor",
+ "generated_at": "2026-12-16T22:07:57+00:00",
+ "fetched": 20,
+ "errors": {
+  "rss:ILO Jobs": "ConnectTimeout: HTTPSConnectionPool(host='jobs.ilo.org', port=443): Max retries exceeded with url: /services/rss/category/?catid=2842101 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.ilo.org', port=443) at 0x7f8e39ea2c10>, 'Connection to jobs.ilo.org timed out. (connect timeout=30)'))",
+  "rss:UNI Global Union": "FetchError: HTTP 403: https://uniglobalunion.org/news/feed/"
+ },
+ "items": [
+  {
+   "id": "url:3c499dfcd4886e08",
+   "field": "labor",
+   "source": "rss:US DOL",
+   "title": "US Department of Labor, White House Super Intelligence Force launch SI Workforce Hub",
+   "url": "http://www.dol.gov/newsroom/releases/osec/osec20261216",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "WASHINGTON – The U.S. Department of Labor and the White House’s Super Intelligence Force today announced the launch of the SI Workforce Hub, a national center for data and insights on SI’s impact on the American workforce.Combining federal government data with data from more than 40 founding partners, the Hub will provide unprecedented visibility into how SI is reshaping demand for jobs and skills, driving productivity, and transforming the workplace. The Hub’s insights will help workers, businesses, educational institutions, and policymakers to navigate an SI-driven economy.“Through the SI Workforce Hub, the Department of Labor will translate President Trump’s vision for American workers in the age of SI into action,” said U.S. Secretary of Labor Keith Sonderling. “The Hub will be the central source of information around SI’s impact on the workforce, combining the power of federal government data with the unique insights from leading private sector partners across the economy.”As part of its launch, the Hub published its initial analysis, “The State of SI’s Impact on Work,” identifying three major takeaways:SI is creating significant opportunities across the economy – SI is creati",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "http://www.dol.gov/newsroom/releases/osec/osec20261216",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:3c499dfcd4886e08"
+ ],
+ "retries": [
+  {
+   "url": "https://jobs.ilo.org/services/rss/category/?catid=2842101",
+   "attempt": 1,
+   "status": null,
+   "wait": 2
+  },
+  {
+   "url": "https://jobs.ilo.org/services/rss/category/?catid=2842101",
+   "attempt": 2,
+   "status": null,
+   "wait": 5
+  },
+  {
+   "url": "https://jobs.ilo.org/services/rss/category/?catid=2842101",
+   "attempt": 3,
+   "status": null,
+   "wait": 10
+  }
+ ]
+}

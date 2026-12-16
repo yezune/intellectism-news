@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-17",
+ "field": "ownership",
+ "generated_at": "2026-12-16T22:08:05+00:00",
+ "fetched": 74,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:7564c356486b55c8",
+   "field": "ownership",
+   "source": "api:Federal Register",
+   "title": "Notice of Intent To Grant a Joint Ownership Agreement With An Exclusive Patent License",
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25607/notice-of-intent-to-grant-a-joint-ownership-agreement-with-an-exclusive-patent-license",
+   "published": "2026-12-16T00:00:00+00:00",
+   "summary": "Pursuant to the Bayh-Dole Act and implementing regulations, the Department of the Air Force hereby gives notice of its intent to grant a joint ownership agreement with an Exclusive Patent License to University of Utah having a place of business at 201 S. Presidents Circle, Salt Lake City, UT 84112.",
+   "tags": [],
+   "score": 5.25,
+   "primary_source": "https://www.federalregister.gov/documents/2026/12/16/2026-25607/notice-of-intent-to-grant-a-joint-ownership-agreement-with-an-exclusive-patent-license",
+   "candidate": true
+  },
+  {
+   "id": "url:7bb8044e0335cb4a",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
+   "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
+   "published": "2026-12-16T20:20:49+00:00",
+   "summary": "Recently news broke about cryptographic weaknesses , discovered independently by OpenAI and Anthropic. The details of the weaknesses are still a secret, but those who secure the internet ( including EFF and Let’s Encrypt ) have been hastening to upgrade to newer, stronger algorithms. Meanwhile, the two AI companies involved have issued a joint statement that they are “increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.” In computer security, finding weaknesses isn’t just a means to attack systems, it’s also a means to make them stronger. A cryptographer who develops a new attack on a cryptosystem and publishes it makes the world safer, both because the attack may inspire future, better systems, and because users and deployers will upgrade to those new systems faster. At the same time, it’s true that when a widespread weakness is found, it is often helpful to give defenders time to upgrade before the details become public. OpenAI and Anthropic are likely trying to protect the public by slowing public discovery of cryptographic results, but the result will be to slow down the folks best equip",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
+   "candidate": true
+  },
+  {
+   "id": "url:5576d54b5e25b8ab",
+   "field": "ownership",
+   "source": "rss:SEC",
+   "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+   "published": "2026-12-16T14:30:24+00:00",
+   "summary": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
+   "tags": [],
+   "score": 3.75,
+   "primary_source": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.24037",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Beyond Usefulness: A Child-Rights and AI-Governance Audit of AIEdTech Tools for Teachers",
+   "url": "https://arxiv.org/abs/2612.24037",
+   "published": "2026-12-15T08:57:38+00:00",
+   "summary": "This paper translates child-rights and AI-governance requirements into an operationalized audit framework for teacher-facing and teacher-mediated Generative AI integrated into Educational Technology (AIEdTech) for K-12 education. It demonstrates its analytical value through application of the framework to five commercial tools. Teacher-facing and teacher-mediated AIEdTech tools can shape the information, feedback, and educational experiences received by children even where the child is not independently operating the systems. No existing framework was identified with the systematic literature review, following the PRISMA protocol, that operationalized these dimensions into a single repeatable protocol for AIEdTech tools. The study aimed to answer the research question: To what extent do AIEdTech tools demonstrate reliable, age-appropriate, and rights-respecting behavior when assessed against child-rights and AI-governance criteria? Five commercial AIEdTech tools (Brisk, Askie for Schools, Curipod, Khanmigo and SchoolAI) were assessed through the proposed framework which includes documentation analysis, systematic product walkthroughs and repeated structured behavioral testing. Overall, all five AIEdTech tools demonstrated comparatively reliable behavior within the controlled factual and uncertainty tests and generally adapted outputs appropriately to age. However, findings were less consistent across cultural neutrality, child-facing AI transparency, privacy defaults and human oversight. Several underlying governance processes, such as model-data provenance and bias governance, also could not be independently verified. No publicly verifiable evidence of meaningful child participation in design or governance was identified for any tool.",
+   "tags": [
+    "cs.CY",
+    "cs.AI"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.24037",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.24297",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Changes in Private Messaging Among Young Ukrainian Instagram Users Following Russia's Full-Scale Invasion of Ukraine",
+   "url": "https://arxiv.org/abs/2612.24297",
+   "published": "2026-12-15T11:45:29+00:00",
+   "summary": "Digital trace research has provided important insights into public discourse during armed conflict, but private interpersonal communication remains underexplored during major societal disruptions. We address this gap using privacy-preserving data donation to analyze four years of longitudinal Instagram data of 21 young Ukrainian Instagram users, covering more than 9000 chats alongside public Instagram activity. Using interrupted time-series analysis, we examine changes in communication intensity, timing and network structure around the full-scale invasion of Ukraine. Messaging activity increased immediately after the invasion, with the magnitude of the change rarely observed during the subsequent years. Changes in public activity were inconclusive and less robust to the observation window under the current data constraints. Beyond communication intensity, the invasion coincided with changes in the communication structure. During the six months after the invasion, the participants showed increasing slopes in nighttime activity and the number of weekly active chats, while their communication became progressively less concentrated in their most active chats. Participant-level analysis pointed to heterogeneity in the behavioral changes, showing that aggregate analysis may mask opposing individual responses. Finally, a post-hoc analysis of WhatsApp data from 29 German participants indicated that some changes around the invasion were not confined to those directly exposed to the conflict, although differences in sampling and platform characteristics limit direct comparisons. These findings extend digital trace research on societal crises from predominantly public reactions to private communication, simultaneously broadening the focus beyond activity volume to how communication is organized across time and the social network.",
+   "tags": [
+    "cs.SI",
+    "cs.CY",
+    "cs.HC"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.24297",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.24464",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Unlocking Over 100 Million Brazilian Addresses: A Geocoding API and Web GIS for CNEFE",
+   "url": "https://arxiv.org/abs/2612.24464",
+   "published": "2026-12-15T13:26:36+00:00",
+   "summary": "The Cadastro Nacional de Endereços para Fins Estatísticos (CNEFE) provides nationwide address data, but its distribution as bulk files requires additional infrastructure for interactive use. This paper presents a geocoding API and web GIS combining CNEFE-specific textual matching with PostgreSQL/PostGIS spatial queries. A shared GeoJSON interface supports forward geocoding, reverse geocoding and area search. Sequential tests using São Paulo address samples against the national database of 107 million records yielded 95th-percentile server-side response times of 25-31 ms for reverse geocoding, 439 ms for area search and 666-673 ms for forward geocoding, considering successful requests. Retrieval correctness was 100% for reverse geocoding and area search, 99.26% for canonical forward geocoding and 81.74% for forward queries with street-name perturbations. A household address query illustrates research-oriented spatial exploration. The platform provides a reusable access layer for integrating official address records into research and external applications.",
+   "tags": [
+    "cs.DB",
+    "cs.CY"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.24464",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.25026",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Sentience Engineering: How to Stop Worrying About AI Consciousness",
+   "url": "https://arxiv.org/abs/2612.25026",
+   "published": "2026-12-15T18:15:13+00:00",
+   "summary": "Recent advances in AI have fueled growing speculation that AI systems might become conscious, leading some to argue that future AIs could warrant moral consideration or even legal rights. Yet extending legal rights to AIs carries serious risks and creates a slippery slope. In this paper, we introduce a way to sidestep these concerns: sentience engineering, a research avenue for controlling AI consciousness and feelings. Proponents of AI consciousness point to specific functional properties of an AI's computation as the basis for subjective experience. Sentience engineering measures and controls these proposed functional properties, focusing on neutralization to reduce each property to negligible levels. If all such properties are neutralized, we would lack the main concrete reasons to believe that an AI system is conscious. To jumpstart this research avenue, we build an evaluation suite of functional measures for sentience, including consciousness properties and emotional range. We then develop a sentience engineering method and apply it to neutralization, which significantly reduces functional sentience across different open-weight AIs while preserving capabilities, although there is still room for more neutralization. As an additional application, we also demonstrate brightening, shifting valenced states above the neutral zero point toward positive functional wellbeing. Our results show that sentience engineering is tractable, offering a practical first step toward designing capable AIs without the functional basis for consciousness concerns or AI rights. We release our code and data at https://sentience-engineering.ai.",
+   "tags": [
+    "cs.AI",
+    "cs.CY"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.25026",
+   "candidate": true
+  },
+  {
+   "id": "url:bab42aca1526c7eb",
+   "field": "ownership",
+   "source": "rss:OpenAI",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "published": "2026-12-16T00:00:00+00:00",
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:7564c356486b55c8",
+  "url:7bb8044e0335cb4a",
+  "url:5576d54b5e25b8ab",
+  "arxiv:2612.24037",
+  "arxiv:2612.24297",
+  "arxiv:2612.24464",
+  "arxiv:2612.25026",
+  "url:bab42aca1526c7eb"
+ ],
+ "retries": []
+}
