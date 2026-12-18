@@ -1,0 +1,149 @@
+{
+ "date": "2026-12-19",
+ "field": "ownership",
+ "generated_at": "2026-12-18T22:05:12+00:00",
+ "fetched": 71,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:0f6d24d770e46fe7",
+   "field": "ownership",
+   "source": "rss:SEC",
+   "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+   "published": "2026-12-18T13:50:00+00:00",
+   "summary": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+   "candidate": true
+  },
+  {
+   "id": "url:f7a533a1f273037e",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
+   "url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
+   "published": "2026-12-18T20:11:08+00:00",
+   "summary": "Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12 . Getting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the Library of Congress doesn’t work for them—it works for the people. The Library’s stated mission is “to further the progress of knowledge and creativity for the benefit of the American people.” Since the purpose of copyright set out in the Constitution is “to promote the Progress of Science and useful Arts,” having it part of the Library is sensible. It’s been there for 156 years . In 2015, the Association of American Publishers backed legislation to remove the Copyright Office from the Library of Congress. Two years later, major movie and recording studios also made it clear they were on board, and urged Congress to make the head of the Office, called the Register, a presidential appointee. E",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.28933",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Sustainable and Resilient Hyperscale AI Data Centers: A Systematic Review and Integrated Multi-Domain Framework",
+   "url": "https://arxiv.org/abs/2612.28933",
+   "published": "2026-12-17T15:32:18+00:00",
+   "summary": "The rapid expansion of hyperscale artificial intelligence (AI) data centers is creating coupled challenges across facility operation, electric-grid interaction, environmental sustainability, and cyber-physical security. This paper presents a systematic review of this coupled problem using a documented search and screening protocol. The evidence is organized into four domains: operational infrastructure, grid and energy interaction, environmental sustainability, and cyber-physical security. Across these domains, the review identifies recurring constraints associated with high rack power density and cooling, reliability and infrastructure scaling, fast and concentrated electrical demand, interconnection and renewable-energy mismatch, water and lifecycle carbon impacts, hardware turnover, and the convergence of information technology and operational technology. To address this coordination problem, an Integrated Multi-Domain Data Center framework (IMD-DC) is proposed. IMD-DC combines multi-domain monitoring, domain-specific candidate interventions, cross-domain admissibility screening, external policy and operational constraints, and post-action performance verification within a closed-loop supervisory structure. The framework is intended to support facility-level decisions without assuming that improvement in one domain produces a system-level benefit. The review further examines future developments that may reshape these interactions, including advances in accelerator and semiconductor efficiency, lower-cost computing, large-scale renewable-energy deployment, energy-storage technologies, cooling systems, grid-interactive operation, and emerging infrastructure and security technologies.",
+   "tags": [
+    "eess.SY",
+    "cs.CY"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.28933",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.28497",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "An Ethical Standard for AI-led Interviews",
+   "url": "https://arxiv.org/abs/2612.28497",
+   "published": "2026-12-17T12:09:33+00:00",
+   "summary": "Using large language models (LLMs) to conduct qualitative interviews has the potential to revolutionise the field of qualitative research. While there is a growing literature on the data quality of AI-led interviews, little work has addressed the ethical consequences of replacing human interviewers with AI systems. Our work addresses that gap from the perspective of ethical guidelines for qualitative interviewing in social sciences. We identify the ethical practices underpinning conventional human-led qualitative interviewing, examine the tensions that arise when replacing the human interviewer with an AI system, and propose a set of provisional ethical standards for studies employing AI-led interviews. Our approach is based on prioritizing the principles of truthfulness, restraint, control, respondents being understood, and confidentiality.",
+   "tags": [
+    "cs.CY"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.28497",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.29307",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Unveiling Depression on Social Media: Active Learning with Human-in-the-Loop Labeling for Mental Health Data Annotation and Analysis",
+   "url": "https://arxiv.org/abs/2612.29307",
+   "published": "2026-12-17T18:15:48+00:00",
+   "summary": "Progress in mental health research remains constrained by the accessibility of adequate, high-quality data. Annotating mental health data requires a lot of resources and expert monitoring. In this study, we explore the utility of active learning with Human-in-the-Loop labeling approach to reduce the annotation task for identifying signs of depression in people's social media posts. The data for this study was collected from the #WorldMentalHealthDay trend on Twitter, which is a popular mental health campaign to raise awareness of mental illness across the global population. From the pool of unlabeled data, we initially labeled a small portion of data to train an LSTM model with GloVe embedding; thereafter, the entire pool was labeled using uncertainty sampling, labeling the least confident data in each cycle. Along with the methodology, we present a high-quality dataset of 3659 samples, with a notable proportion of 22% of tweets indicating symptoms of depression. We also analyze the language usage of depressed and non-depressed individuals on social media by dissecting the semantic structure of tweets. The quality of the dataset was validated by establishing strong baseline results with state-of-the-art models and word-embedding techniques. The dataset and models for this study have been made publicly available.",
+   "tags": [
+    "cs.CL",
+    "cs.CY"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.29307",
+   "candidate": true
+  },
+  {
+   "id": "url:5b605687a4e6290e",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.",
+   "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+   "published": "2026-12-17T21:52:28+00:00",
+   "summary": "Google announced that as part of an FTC settlement , it will let schools choose a version of its search tools without AI features. This is a big win for the growing movement of parents and educators demanding more control over the use of AI in schools. But as a trillion-dollar monopolist Google must go further to ensure all users have control over AI tools. EFF has been clear : Google tying AI Overviews to search—pushing this often-unwanted feature on its billions of users without an off-switch—is clumsy self-preferencing from a monopolist . AI Overviews are part of the search engine’s long trail of enshittification by implementing features which discourage people from leaving the site where they can be surveilled and advertised to. With a topic as sensitive as AI in schools , you and your community should decide how to access knowledge online. That is why EFF recently launched Just The Links , a new extension that puts you back in control of search with a way to turn off AI overviews. In a recent FTC settlement , the commission agreed, saying Google “deceptively and unfairly” integrated Gemini chatbot features into search without the ability to turn it off. As such, Google agreed ",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+   "candidate": true
+  },
+  {
+   "id": "url:e86c773126ef292a",
+   "field": "ownership",
+   "source": "rss:Hugging Face",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "published": "2026-12-18T05:00:13+00:00",
+   "summary": "",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "candidate": true
+  },
+  {
+   "id": "url:f4110be563fa6a85",
+   "field": "ownership",
+   "source": "rss:Hugging Face",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "published": "2026-12-17T17:52:43+00:00",
+   "summary": "",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.27741",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Schemas of Suspicion: Human assertions of suspicious behavior on Reddit",
+   "url": "https://arxiv.org/abs/2612.27741",
+   "published": "2026-12-17T01:37:33+00:00",
+   "summary": "Inauthentic accounts have been used across social media platforms to spread disinformation, commit fraud, and exploit socio-cultural tensions. While detection efforts have largely centered on automated bot accounts, human-controlled inauthentic accounts remain difficult to identify at scale, a growing challenge as generative AI becomes increasingly good at mimicking human behavior. Yet little is known about how users on these platforms recognize inauthentic accounts. This study examines how Reddit users evaluate the authenticity of other accounts via r/TheseFuckingAccounts, a subreddit devoted to identifying suspicious accounts across the platform. Drawing on theories of identity signaling and interpersonal deception, we qualitatively coded 1,948 accounts named in 495 posts, developed a 36-item taxonomy of user-perceived inauthentic behaviors in three categories (content, platform engagement, and self- presentation practices), leveraging machine learning to examine how these practices relate to account suspension across four subreddits. We find that only about half of the accounts called out by users had been suspended at the time of data collection, and that the signals users relied on varied within and across subreddits, with no single behavioral archetype delineating deceptive accounts. Our findings point to a misalignment in the way platforms and users evaluate authenticity, underscoring the limitations of platform-wide moderation strategies and the value of transparency and platform affordances that enable community-driven evaluations of authenticity.",
+   "tags": [
+    "cs.SI",
+    "cs.CY"
+   ],
+   "score": 2.0,
+   "primary_source": "https://arxiv.org/abs/2612.27741",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:0f6d24d770e46fe7",
+  "url:f7a533a1f273037e",
+  "arxiv:2612.28933",
+  "arxiv:2612.28497",
+  "arxiv:2612.29307",
+  "url:5b605687a4e6290e",
+  "url:e86c773126ef292a",
+  "url:f4110be563fa6a85",
+  "arxiv:2612.27741"
+ ],
+ "retries": []
+}
