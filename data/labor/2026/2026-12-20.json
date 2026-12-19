@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-20",
+ "field": "labor",
+ "generated_at": "2026-12-19T22:05:02+00:00",
+ "fetched": 23,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:3792ad74205674df",
+   "field": "labor",
+   "source": "rss:UNI Global Union",
+   "title": "Second Developing trainers and building strong unions: Fundamentals of Organizing training",
+   "url": "https://uniglobalunion.org/news/second-developing-trainers-and-building-strong-unions-fundamentals-of-organizing-training/",
+   "published": "2026-12-19T04:00:22+00:00",
+   "summary": "Building on the previous Fundamentals of Organizing training held in Bogor, UNI Asia &#38; Pacific held the second instalment of its Train the Trainer and Fundamentals of Organizing programme in Jakarta from 17 to 21 November 2026. The training brought together 83 participants, including three international trainers, six Indonesian trainers and 12 co-trainers, with participation The post Second Developing trainers and building strong unions: Fundamentals of Organizing training appeared first on UNI Global Union .",
+   "tags": [],
+   "score": 3.75,
+   "primary_source": "https://uniglobalunion.org/news/second-developing-trainers-and-building-strong-unions-fundamentals-of-organizing-training/",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:3792ad74205674df"
+ ],
+ "retries": []
+}

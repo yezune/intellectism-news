@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-20",
+ "field": "policy",
+ "generated_at": "2026-12-19T22:05:17+00:00",
+ "fetched": 45,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:8d467d8e79bac920",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887",
+   "published": "2026-12-19T14:10:22+00:00",
+   "summary": "European Commission Statement Brussels, 19 Dec 2026 I strongly condemn Russia's attacks on 3 commercial vessels in Romania's territorial waters. They threaten freedom of navigation and European security. Europe s...",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887",
+   "candidate": true
+  },
+  {
+   "id": "url:23c315e3cbccb649",
+   "field": "policy",
+   "source": "rss:SEC",
+   "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "published": "2026-12-18T21:12:39+00:00",
+   "summary": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+   "tags": [],
+   "score": 5.25,
+   "primary_source": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "candidate": true
+  },
+  {
+   "id": "url:cf27fa5af55395a7",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "Repeat Insider Trading Defendant Convicted At Trial Of Wire Fraud, Impersonating A Federal Officer, And Aggravated Identity Theft Offenses",
+   "url": "https://www.justice.gov/usao-sdny/pr/repeat-insider-trading-defendant-convicted-trial-wire-fraud-impersonating-federal",
+   "published": "2026-12-18T12:00:00+00:00",
+   "summary": "United States Attorney for the Southern District of New York, Jamie McDonald, announced today that JOHN AFRIYIE was convicted of wire fraud, impersonating a federal officer, and aggravated identity theft in connection with a scheme through which he stole over $1 million by promising victims he could obtain highly sought-after, luxury watches.&nbsp;&nbsp;",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.justice.gov/usao-sdny/pr/repeat-insider-trading-defendant-convicted-trial-wire-fraud-impersonating-federal",
+   "candidate": true
+  },
+  {
+   "id": "url:0f6d24d770e46fe7",
+   "field": "policy",
+   "source": "rss:SEC",
+   "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+   "published": "2026-12-18T13:50:00+00:00",
+   "summary": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+   "candidate": true
+  },
+  {
+   "id": "url:bb350bd871e377c2",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "Statement Of Deputy U.S. Attorney Sean S. Buckley On The Conviction Of Gannon Ken Van Dyke",
+   "url": "https://www.justice.gov/usao-sdny/pr/statement-deputy-us-attorney-sean-s-buckley-conviction-gannon-ken-van-dyke",
+   "published": "2026-12-18T12:00:00+00:00",
+   "summary": "",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.justice.gov/usao-sdny/pr/statement-deputy-us-attorney-sean-s-buckley-conviction-gannon-ken-van-dyke",
+   "candidate": true
+  },
+  {
+   "id": "url:c8d56e893947b8a0",
+   "field": "policy",
+   "source": "rss:EFF",
+   "title": "Reclaiming Control: We’ve Launched a Zine!",
+   "url": "https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine",
+   "published": "2026-12-18T16:46:21+00:00",
+   "summary": "We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the \" Privacy Index \" exhibition in London, which tracked surveillance from lens-based observations to its contemporary form. The exhibition asked those attending to recognize patterns of self-censorship in the surveillance-heavy world, and explored what refusal will look like. Within that context, we created a zine to help walk you through a few simple steps that can go a long way in refusing these systems, protecting your privacy, and building an online space that feels as free and safe as speaking with people close to you in real life. The zine walks you through taking back control when: Sending messages online Posting on social media Online dating Attending protests We know that these are not complete solutions to the nefarious and pervasive problems of surveillance and control online. Those require structural change and sustained advocacy, and that's what we at EFF spend each day trying to fight against. But good digital practices begin ",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine",
+   "candidate": true
+  },
+  {
+   "id": "url:fb5ac27d5fe8b487",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883",
+   "published": "2026-12-18T09:59:05+00:00",
+   "summary": "European Commission News Brussels, 18 Dec 2026 Commission President von der Leyen and European Council President António Costa met with Indian Prime Minister Modi in Brussels on Wednesday, 16 December, wher...",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:8d467d8e79bac920",
+  "url:23c315e3cbccb649",
+  "url:cf27fa5af55395a7",
+  "url:0f6d24d770e46fe7",
+  "url:bb350bd871e377c2",
+  "url:c8d56e893947b8a0",
+  "url:fb5ac27d5fe8b487"
+ ],
+ "retries": []
+}
