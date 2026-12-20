@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-21",
+ "field": "policy",
+ "generated_at": "2026-12-20T22:08:22+00:00",
+ "fetched": 38,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:0bdf40a2b279ce05",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Jordan: Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889",
+   "published": "2026-12-20T09:51:15+00:00",
+   "summary": "European Commission Statement Brussels, 20 Dec 2026 Jordan's execution of a number of convicted criminals on 19 December is a deeply regrettable step. The acts of terrorism committed by those convicted were abhor...",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:0bdf40a2b279ce05"
+ ],
+ "retries": []
+}
