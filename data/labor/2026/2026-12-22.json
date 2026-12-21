@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-22",
+ "field": "labor",
+ "generated_at": "2026-12-21T22:05:20+00:00",
+ "fetched": 14,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:25e7488a13c36fe9",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "Assistant(e) principal(e) aux finances - G6 (Abidjan, CI)",
+   "url": "https://jobs.ilo.org/job/Abidjan-Assistant%28e%29-principal%28e%29-aux-finances-G6/1468220433/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-21T00:00:00+00:00",
+   "summary": "Grade: G6 Date de publication: 21 Décembre 2026 Date de clôture ( minuit, heure locale ): 11 Janvier 2027 No. du poste: RB/ABIDJAN/GS/2026/01 Job ID: 13975 Département: BR-Afrique Unité: BR-Afrique Lieu d'affectation: Abidjan Type de contrat: Durée déterminée Le processus de recrutement des services généraux (GS) est soumis aux règles de recrutement local et de l'Article 4.3 du Statut du Personnel du BIT. Peuvent participer: Les candidats/tes internes du BIT, en accord avec les paragraphes 31 et 32 de l'annexe I du Statut du personnel. Candidats/tes externes Le BIT attache une grande importance à la diversité parmi son personnel et accueille favorablement les candidatures de femmes qualifiées. Nous encourageons aussi celles de personnes handicapées. Si vous ne pouvez pas remplir notre formulaire de candidature en ligne en raison d'un handicap, veuillez envoyer un courriel à ilojobs@ilo.org . *Conditions d'emploi pour les candidats externes: Conformément à la pratique en vigueur au BIT, le/la candidat/e extérieur/e sera normalement recruté/e au premier échelon de ce grade. Peuvent participer: Le personnel actuellement en service (WLT, FT, ST, SST), avec une attention particulière po",
+   "tags": [],
+   "score": 5.25,
+   "primary_source": "https://jobs.ilo.org/job/Abidjan-Assistant%28e%29-principal%28e%29-aux-finances-G6/1468220433/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  },
+  {
+   "id": "url:2d34c75e5f0ebb7a",
+   "field": "labor",
+   "source": "rss:US DOL",
+   "title": "US Department of Labor proposes rule to lower healthcare costs for small businesses through association health plans",
+   "url": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261221",
+   "published": "2026-12-21T12:00:00+00:00",
+   "summary": "WASHINGTON&nbsp;–&nbsp;The U.S. Department of Labor today announced a proposed rule that would make it easier for small businesses and self-employed individuals to join together to offer affordable health coverage through association health plans.&nbsp;Issued by the department’s Employee Benefits Security Administration, the proposal would give small employers and self-employed individuals access to the purchasing power, administrative efficiencies, and plan-design flexibility more often available to larger employers through sponsoring a single group health plan under the Employee Retirement Income Security Act.&nbsp;Under the proposal, qualifying employer groups or associations, such as chambers of commerce, regional business groups, and small-business associations, could offer an AHP even when their members work in different trades, industries, or professions.&nbsp;“We’re delivering on President Trump’s promise to lower healthcare costs by giving small businesses greater freedom to provide more affordable health coverage to their employees,” said U.S. Secretary of Labor Keith Sonderling. “This proposed rule would make it easier for small businesses to join together through Associ",
+   "tags": [],
+   "score": 3.75,
+   "primary_source": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261221",
+   "candidate": true
+  },
+  {
+   "id": "url:6e4b1dc7187ebc2e",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "Senior Administrative Assistant (Colombo, LK)",
+   "url": "https://jobs.ilo.org/job/Colombo-Senior-Administrative-Assistant/1468052133/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-21T00:00:00+00:00",
+   "summary": "Grade: G6 Vacancy no.: DC/COLOMBO/2026/04 Publication date: 21 December 2026 Application deadline (midnight Sri Lankan time):04 January 2027 Job ID: 13960 Department: RO-Asia and the Pacific Organization Unit: CO-Colombo Location: Colombo Contract type: Fixed Term Contract duration: 01 Year Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in technical cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In order to support the best informed process in the filling of the above-mentioned vacancy by direct selection, the ILO invites interested candidates to submit their application online by the above date. The following are eligible to apply: ILO Internal candidates in accordance with paragraphs 31 and 32 of Annex I of the Staff Regulations. External candidates* *The recruitment process for General Service positions is subject to specific local recruitment criteria. The ILO values diversity among its staff and welcomes applications from qualified female candidates. We also encourage applicants with disabilities. If you are unable to complete our online application form due",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://jobs.ilo.org/job/Colombo-Senior-Administrative-Assistant/1468052133/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:25e7488a13c36fe9",
+  "url:2d34c75e5f0ebb7a",
+  "url:6e4b1dc7187ebc2e"
+ ],
+ "retries": []
+}
