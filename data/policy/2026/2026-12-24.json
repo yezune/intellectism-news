@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-24",
+ "field": "policy",
+ "generated_at": "2026-12-23T22:05:41+00:00",
+ "fetched": 50,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:64a59046d7f5cc59",
+   "field": "policy",
+   "source": "rss:EFF",
+   "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23",
+   "url": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
+   "published": "2026-12-23T16:12:15+00:00",
+   "summary": "Do you ever feel like you're no longer in control of your search bar? These days, when you submit a web search using Google or Bing, you're first shown an AI summary, whether you want one or not. It would be great if these services included a setting to opt out of these overviews. Because they haven't, we built a tool to do it ourselves: Just the Links . Learn all about it, and the latest happenings in the realm of privacy and free speech in our latest EFFector newsletter . JOIN OUR NEWSLETTER For over 35 years, EFFector has been your guide to understanding the intersection of technology, civil liberties, and the law. This issue covers Flock searches cops ran just \"just because,\" the false promise of hidden camera \"detection\" apps , and a new tool to take more control of online searches . Prefer to listen in? EFFector is available on all major podcast platforms. This time, EFF's Lena Cohen gives us all the info on Just the Links, our latest free and open-source tool. We're also chatting with EFF's Dave Maass, Director of Investigations, about what we found when we looked at how cops search the Flock ALPR database. You can find the episode and subscribe on your podcast platform of c",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
+   "candidate": true
+  },
+  {
+   "id": "url:d486920e8832860f",
+   "field": "policy",
+   "source": "rss:EFF",
+   "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
+   "url": "https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and",
+   "published": "2026-12-22T22:04:26+00:00",
+   "summary": "In a world where access to abortion is under attack, the internet has become one of the last places many people can turn for safe, accurate information about reproductive healthcare. This month, EFF joined the Digital Defense Fund (DDF) in filing a friend-of-the-court brief to protect that information lifeline. The brief, submitted to the U.S. Court of Appeals for the Eighth Circuit in Mayday Health v. Rhoden , argues that enforcing a South Dakota law against “advertising” information about abortion would violate Section 230 of the Communications Decency Act and the First Amendment. The law, H.B. 1274 , threatens the online speech rights of advocacy and education groups who provide information and resources about reproductive healthcare. The law makes it a felony to “dispense, distribute, sell, or advertise ” anything for the purpose of “an unlawful abortion.” South Dakota wants to enforce the advertising ban against groups that merely provide information about medication abortion, including information shared online. Mayday Health is one of those groups. Mayday is a non-profit that provides education about medication abortions and how to access them in the United States. It shares",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and",
+   "candidate": true
+  },
+  {
+   "id": "url:33da3ac5ec539683",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Read-out from delegation trip to Israel*",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2914",
+   "published": "2026-12-23T06:56:12+00:00",
+   "summary": "European Commission Read-out Brussels, 23 Dec 2026 As stated by the President of the European Commission Ursula von der Leyen, the incoming government led by Prime Minister Gadi Eisenkot presents us with an oppo...",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2914",
+   "candidate": true
+  },
+  {
+   "id": "url:7ec8f53bae16a6bb",
+   "field": "policy",
+   "source": "rss:EFF",
+   "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
+   "published": "2026-12-23T17:50:27+00:00",
+   "summary": "Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security. We’ve seen days-long outages , the discovery of more critical security bugs than anyone knows what to do with, another round of compromised Android devices available for purchase at major retailers like Amazon, and zero-click spyware delivered through behavioral ads . These issues are only going to get more prevalent in the coming year, but EFF is here to explain what is going on, build tools to help you protect yourself, and cut through the hyperbole to deliver sensible advice. Computer security is the linchpin of so much of how we interact with the internet. It protects our personal privacy, allows us to shop online without fear of identity theft, safeguards our ability to speak anonymously, speak privately, speak without censorship, and so much more. If these issues are important to you, join the fight and donate today . EFF is building a world where strong security is the default for everyone. Much of our security work functions quietly, in the background, like a software update that doesn’t require a restart. For example, Certbot , our tool to help website owners simpli",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
+   "candidate": true
+  },
+  {
+   "id": "url:8658d341a9bfd01b",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Commission reports on partner countries' compliance with visa-free travel requirements",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2911",
+   "published": "2026-12-22T23:00:00+00:00",
+   "summary": "European Commission Press release Brussels, 23 Dec 2026 Today, the Commission adopted its ninth Visa Suspension Mechanism report, monitoring the EU visa-free regimes. While most partner countries have taken steps to address the recommendations issued under the previous Visa Suspension Mechanism reports, challenges persist.",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2911",
+   "candidate": true
+  },
+  {
+   "id": "url:9780027f392c2924",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "Appeals Court Affirms Compensation Owed for Arlington National Cemetery Expansion",
+   "url": "https://www.justice.gov/opa/pr/appeals-court-affirms-compensation-owed-arlington-national-cemetery-expansion",
+   "published": "2026-12-23T12:00:00+00:00",
+   "summary": "This week, an appeals court affirmed a decision on the amount of compensation owed for the expansion of Arlington National Cemetery, concluding that new roadways being built by the United States constitute full payment for property taken from Arlington County. The taking supports the broader Arlington National Cemetery Southern Expansion Project that will increase the cemetery’s burial capacity by approximately 80,000.",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.justice.gov/opa/pr/appeals-court-affirms-compensation-owed-arlington-national-cemetery-expansion",
+   "candidate": true
+  },
+  {
+   "id": "url:9bfb38d9e5ffc28e",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Daily News 23 / 12 / 2026",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2921",
+   "published": "2026-12-23T10:35:26+00:00",
+   "summary": "European Commission Daily news Brussels, 23 Dec 2026 Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU * Today, the European Commis...",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2921",
+   "candidate": true
+  },
+  {
+   "id": "url:b44c237b38c5709e",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+   "published": "2026-12-23T09:53:25+00:00",
+   "summary": "European Commission Press release Brussels, 23 Dec 2026 Today, the European Commission disbursed more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland to support key investments and reforms included in their national recovery and resilience plans.",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.36989",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps",
+   "url": "https://arxiv.org/abs/2612.36989",
+   "published": "2026-12-22T13:06:01+00:00",
+   "summary": "Romantic AI companion platforms facilitate intimate disclosure and relational engagement, yet governance of the associated data and risks remains underexplored. To address this, we examine 42 romantic AI companionship apps through policy analysis, task-based UX/UI walkthroughs, and a user-facing traceability analysis comparing policy statements to observable interface features. We find that platforms retain broad authority while users receive fragmented control over conversations, memories, and downstream data use. Policy and implementation correspond more closely for routine account management than for relationship-specific controls. We also find that most policies did not recognize intimate interaction as generating distinctive data-protection needs, a pattern we term an intimacy recognition gap. These findings reveal an imbalance between users' relational agency to shape companion relationships and their governance agency to understand and influence how relationships are governed. We offer implications for relationship-sensitive controls, traceable commitments, and accountable governance of AI-mediated intimacy.",
+   "tags": [
+    "cs.HC",
+    "cs.CY"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.36989",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.37380",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "Opinion Dynamics Across Coupled Topics: A Multidimensional Friedkin-Johnsen Model of Polarization, Disagreement, and Algorithmic Filtering",
+   "url": "https://arxiv.org/abs/2612.37380",
+   "published": "2026-12-22T16:15:11+00:00",
+   "summary": "Models of polarization and filter bubbles usually describe each person with a single opinion, yet people hold views on many related topics that influence each other. We introduce a multidimensional Friedkin-Johnsen (FJ) model in which a neighbor's opinion on one topic can influence a user's opinion on another. We call this cross-topic influence coupling, and show that the main one-dimensional results still hold. The equilibrium is unique, is reached geometrically, and minimizes disagreement plus internal conflict. Two mechanisms are new. First, mean opinion moves between topics, which adds a mean-energy term to the conservation law of polarization, disagreement, and internal conflict. Second, when coupling is uniform, meaning that it is the same fraction of same-topic influence for every pair of neighbors, polarization splits into two parts. One is common to all topics and cannot grow as coupling gets stronger. The other captures the contrasts between topics, which coupling shrinks. Experiments on 2,545 synthetic networks and a two-topic Reddit network show the consequences. Conflict concentrates on the topics where communities disagree, and coupling spreads it across topics while reducing overall polarization to about a quarter. Coupling also limits filter bubbles. A recommender that minimizes disagreement, adapted from Chitra and Musco, sharply increases polarization only when topics are independent, and on Reddit coupling turns this amplification into a reduction. Overall, polarization depends not only on who is connected to whom, but also on how the issues themselves are connected.",
+   "tags": [
+    "cs.SI",
+    "cs.CY"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.37380",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:64a59046d7f5cc59",
+  "url:d486920e8832860f",
+  "url:33da3ac5ec539683",
+  "url:7ec8f53bae16a6bb",
+  "url:8658d341a9bfd01b",
+  "url:9780027f392c2924",
+  "url:9bfb38d9e5ffc28e",
+  "url:b44c237b38c5709e",
+  "arxiv:2612.36989",
+  "arxiv:2612.37380"
+ ],
+ "retries": []
+}

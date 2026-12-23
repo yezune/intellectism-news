@@ -1,0 +1,105 @@
+{
+ "date": "2026-12-24",
+ "field": "ownership",
+ "generated_at": "2026-12-23T22:05:37+00:00",
+ "fetched": 61,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:64a59046d7f5cc59",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23",
+   "url": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
+   "published": "2026-12-23T16:12:15+00:00",
+   "summary": "Do you ever feel like you're no longer in control of your search bar? These days, when you submit a web search using Google or Bing, you're first shown an AI summary, whether you want one or not. It would be great if these services included a setting to opt out of these overviews. Because they haven't, we built a tool to do it ourselves: Just the Links . Learn all about it, and the latest happenings in the realm of privacy and free speech in our latest EFFector newsletter . JOIN OUR NEWSLETTER For over 35 years, EFFector has been your guide to understanding the intersection of technology, civil liberties, and the law. This issue covers Flock searches cops ran just \"just because,\" the false promise of hidden camera \"detection\" apps , and a new tool to take more control of online searches . Prefer to listen in? EFFector is available on all major podcast platforms. This time, EFF's Lena Cohen gives us all the info on Just the Links, our latest free and open-source tool. We're also chatting with EFF's Dave Maass, Director of Investigations, about what we found when we looked at how cops search the Flock ALPR database. You can find the episode and subscribe on your podcast platform of c",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
+   "candidate": true
+  },
+  {
+   "id": "url:7ec8f53bae16a6bb",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
+   "published": "2026-12-23T17:50:27+00:00",
+   "summary": "Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security. We’ve seen days-long outages , the discovery of more critical security bugs than anyone knows what to do with, another round of compromised Android devices available for purchase at major retailers like Amazon, and zero-click spyware delivered through behavioral ads . These issues are only going to get more prevalent in the coming year, but EFF is here to explain what is going on, build tools to help you protect yourself, and cut through the hyperbole to deliver sensible advice. Computer security is the linchpin of so much of how we interact with the internet. It protects our personal privacy, allows us to shop online without fear of identity theft, safeguards our ability to speak anonymously, speak privately, speak without censorship, and so much more. If these issues are important to you, join the fight and donate today . EFF is building a world where strong security is the default for everyone. Much of our security work functions quietly, in the background, like a software update that doesn’t require a restart. For example, Certbot , our tool to help website owners simpli",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
+   "candidate": true
+  },
+  {
+   "id": "url:e97d13413936bc8a",
+   "field": "ownership",
+   "source": "api:Federal Register",
+   "title": "Arbitrator's Personal Data Questionnaire",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26102/arbitrators-personal-data-questionnaire",
+   "published": "2026-12-23T00:00:00+00:00",
+   "summary": "The Federal Mediation and Conciliation Service (FMCS), invites the public and other Federal Agencies to take this opportunity to comment on the following information collection request, Arbitrator's Personal Data Questionnaire, FMCS Form R-22. This information collection request will be submitted for approval to the Office of Management Budget (OMB) in compliance with the Paperwork Reduction Act (PRA). The Arbitrator's Personal Data Questionnaire, FMCS Form R-22, allows FMCS to fulfill its statutory obligation to maintain a roster of arbitrators. The arbitrators are private citizens, not employees of FMCS, and are paid by the parties to an agreement to arbitrate requesting the arbitrators' services. Applicants for listing on the roster submit an Arbitrator's Personal Data Questionnaire, FMCS Form R- 22, which is used by FMCS to evaluate their qualifications. This allows FMCS to be able to restrict its roster to qualified individuals only.",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.federalregister.gov/documents/2026/12/23/2026-26102/arbitrators-personal-data-questionnaire",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.36904",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation",
+   "url": "https://arxiv.org/abs/2612.36904",
+   "published": "2026-12-22T12:20:03+00:00",
+   "summary": "Transforming academic documents into classroom-ready materials remains a labor-intensive process that limits the scalability of personalized education. Existing AI-powered tools address isolated stages of this pipeline, slide design, narration, or assessment generation, but none integrate these capabilities into a single cohesive workflow. This paper presents HikmaProf, an end-to-end AI platform that automatically converts uploaded documents into structured slide presentations, narrated video lectures, multi-speaker educational podcasts, interactive assessments, and an on-demand document-intelligence suite comprising a grounded AI tutor, structured summarization, and certified-assessment generation. The system integrates document parsing, large language model-driven content structuring, programmatic PowerPoint rendering, multilingual text-to-speech synthesis with voice cloning, AI presenter-avatar compositing, and quiz, true/false, and flashcard generation within one unified pipeline. HikmaProf leverages DeepSeek language models for content generation, XTTS v2 for personalized voice synthesis, and FFmpeg for video compositing. A structured feature-based evaluation against six competing platforms, Beautiful.ai, Gamma, Presentations.AI, Canva AI, Kimi Slides, and NotebookLM, demonstrates that while each competitor excels in narrow capabilities, none offers full-pipeline integration within the evaluated configurations. HikmaProf achieves complete coverage across all ten evaluated feature dimensions, establishing a practical foundation for scalable, personalized AI-driven educational content production.",
+   "tags": [
+    "cs.CY",
+    "cs.AI"
+   ],
+   "score": 2.0,
+   "primary_source": "https://arxiv.org/abs/2612.36904",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.36989",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps",
+   "url": "https://arxiv.org/abs/2612.36989",
+   "published": "2026-12-22T13:06:01+00:00",
+   "summary": "Romantic AI companion platforms facilitate intimate disclosure and relational engagement, yet governance of the associated data and risks remains underexplored. To address this, we examine 42 romantic AI companionship apps through policy analysis, task-based UX/UI walkthroughs, and a user-facing traceability analysis comparing policy statements to observable interface features. We find that platforms retain broad authority while users receive fragmented control over conversations, memories, and downstream data use. Policy and implementation correspond more closely for routine account management than for relationship-specific controls. We also find that most policies did not recognize intimate interaction as generating distinctive data-protection needs, a pattern we term an intimacy recognition gap. These findings reveal an imbalance between users' relational agency to shape companion relationships and their governance agency to understand and influence how relationships are governed. We offer implications for relationship-sensitive controls, traceable commitments, and accountable governance of AI-mediated intimacy.",
+   "tags": [
+    "cs.HC",
+    "cs.CY"
+   ],
+   "score": 2.0,
+   "primary_source": "https://arxiv.org/abs/2612.36989",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.37190",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Hybrid AI Platform for Automated Grading of Handwritten Mathematical Solutions",
+   "url": "https://arxiv.org/abs/2612.37190",
+   "published": "2026-12-22T14:40:04+00:00",
+   "summary": "Automated grading of handwritten mathematical solutions remains a challenging task due to the complexity of recognizing and evaluating unstructured responses. This paper presents the development and validation of a hybrid AI platform that integrates image preprocessing, LLM-based criteria generation, and an AI grader capable of assigning partial scores without using reference solutions. Experimental evaluation on 192 solution-expert score pairs from 60 applicants demonstrates substantial agreement between AI and expert assessments (Q = 85.9%, $κ= 0.815$). A systematic underestimation bias (-9.9%) is identified and attributed to stricter adherence to criteria, which can be mitigated by calibrating grading rules in advance. The proposed system offers a viable path toward reducing routine grading workload while achieving consistency with expert judgments in this experimental setting.",
+   "tags": [
+    "cs.AI",
+    "cs.CY"
+   ],
+   "score": 1.0,
+   "primary_source": "https://arxiv.org/abs/2612.37190",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:64a59046d7f5cc59",
+  "url:7ec8f53bae16a6bb",
+  "url:e97d13413936bc8a",
+  "arxiv:2612.36904",
+  "arxiv:2612.36989",
+  "arxiv:2612.37190"
+ ],
+ "retries": []
+}

@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-24",
+ "field": "labor",
+ "generated_at": "2026-12-23T22:05:31+00:00",
+ "fetched": 24,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:f869dc4b24f9207b",
+   "field": "labor",
+   "source": "rss:US DOL",
+   "title": "US Department of Labor unveils proposal aimed at lowering cost of banking, financial services for American families",
+   "url": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261223",
+   "published": "2026-12-23T12:00:00+00:00",
+   "summary": "WASHINGTON – The U.S. Department of Labor’s Employee Benefits Security Administration today announced a proposed class exemption that would make it easier for more financial institutions to offer relationship banking and brokerage programs to American families.&nbsp;The proposal would allow eligible banks and broker-dealers to consider the balances or fees paid by individual retirement and similar accounts when deciding whether a customer qualifies for benefits through a combined banking and brokerage program. These combined programs could offer benefits like waived account fees, lower brokerage costs, as well as better rates on savings and mortgages.“Under President Trump, the Department of Labor is focused on helping American workers keep more of their hard-earned money while protecting their retirement benefits,” said U.S. Secretary of Labor Keith Sonderling. “This proposal would allow more families to take advantage of lower brokerage and mortgage fees that translate into savings of $500 a year for the average family – that’s real money back in the pockets of American workers and families.”The department currently has separate class exemptions for relationship banking and broke",
+   "tags": [],
+   "score": 5.25,
+   "primary_source": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261223",
+   "candidate": true
+  },
+  {
+   "id": "url:fdeb86eb6235da25",
+   "field": "labor",
+   "source": "rss:US DOL",
+   "title": "Unemployment Insurance Weekly Claims Report",
+   "url": "http://www.dol.gov/newsroom/releases/eta/eta20261223",
+   "published": "2026-12-23T12:00:00+00:00",
+   "summary": "In the week ending December 19, the advance figure for seasonally adjusted initial claims was 181,000, unchanged from the previous week's unrevised level of 181,000. The 4-week moving average was 184,500, a decrease of 2,500 from the previous week's unrevised average of 187,000.",
+   "tags": [],
+   "score": 5.25,
+   "primary_source": "http://www.dol.gov/newsroom/releases/eta/eta20261223",
+   "candidate": true
+  },
+  {
+   "id": "url:5e7edfa42536cd07",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "Senior National Coordinator Libya (Tripoli, LY)",
+   "url": "https://jobs.ilo.org/job/Tripoli-Senior-National-Coordinator-Libya/1468956233/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-23T00:00:00+00:00",
+   "summary": "Grade: NOC Vacancy no.: ALG/DC/NO/2026/08 P ublication date: 18 Decembre 2026 . Application deadline (midnight Algiers local time): 09 Janvier 2027 . Job ID: 14021 Department: RO-Africa Organization Unit: CO-Algiers Location: Tripoli Contract type: Fixed Term Contract duration: Two years Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in technical cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In order to support the best informed process in the filling of the above-mentioned vacancy by direct selection, the ILO invites interested candidates to submit their application online by the above date. The following are eligible to apply: ILO Internal candidates in accordance with paragraphs 31 and 32 of Annex I of the Staff Regulations. External candidates* *The recruitment process for National Officer positions is subject to specific local recruitment and eligibility criteria. The ILO values diversity among its staff and welcomes applications from qualified female candidates. We also encourage applicants with disabilities. If you are unable to complete our online applic",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://jobs.ilo.org/job/Tripoli-Senior-National-Coordinator-Libya/1468956233/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:f869dc4b24f9207b",
+  "url:fdeb86eb6235da25",
+  "url:5e7edfa42536cd07"
+ ],
+ "retries": []
+}
