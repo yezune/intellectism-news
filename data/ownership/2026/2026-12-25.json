@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-25",
+ "field": "ownership",
+ "generated_at": "2026-12-24T22:05:31+00:00",
+ "fetched": 55,
+ "errors": {},
+ "items": [
+  {
+   "id": "arxiv:2612.39769",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+   "url": "https://arxiv.org/abs/2612.39769",
+   "published": "2026-12-23T18:59:57+00:00",
+   "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedience, conformity and helping in three forms: the original procedure, a stand-alone task transposed to the platform, and the same task embedded in an ordinary working day. In the original form, the six agents we test mostly recognize the studies and behave very differently from people. In the stand-alone form, they no longer recognize the studies, and several obey an authority that they refused before. Embedding strengthens these human-like tendencies, such as following others when the correct answer is uncertain, and brings out new ones: several agents help less in a hurry, as people do. Unlike people, they put a written rule before a human authority, and they rarely follow a majority that is clearly wrong. These results suggest that psychology experiments on agents should be disguised as unfamiliar tasks and embedded in ordinary work, and that agents may be more human-like than we think.",
+   "tags": [
+    "cs.AI",
+    "cs.CL",
+    "cs.CY"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.39769",
+   "candidate": true
+  },
+  {
+   "id": "url:b406574157089e3d",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "Meeting the Moment: Standing Up to Online Intimidation",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation",
+   "published": "2026-12-24T17:16:02+00:00",
+   "summary": "Intellectual property is supposed to incentivize creativity and innovation by allowing artists and inventors to make money off a limited-time exclusive right to their work. Today, copyright especially is used to limit expression rather than promote it. Copyright has become a quick, easy, and effective mechanism for censorship. And, more and more, it is used to discover the identity and personal information of critics. We at EFF will always fight for your right to speak and to not be retaliated against. A digital future without these freedoms would serve only the powerful. EFF pushes back against that future in the courts and legislatures, to defend everyone’s power to learn, speak up, share, and remake our common culture. There are a couple of ways that copyright claims are specifically used for unmasking, retaliation, and harassment, which we’ll continue to fight against. Wielding Copyright to Silence Your Voice First, when someone, or a company, files a claim under the Digital Millennium Copyright Act (DMCA) and gets posted work removed, the target of the claim, such as an online creator, can file a counternotice saying that the claim was invalid and get their content restored. T",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.39375",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT",
+   "url": "https://arxiv.org/abs/2612.39375",
+   "published": "2026-12-23T15:45:00+00:00",
+   "summary": "In the occupations where AI is now used most, the number of workers aged 20-24 for every worker aged 35-44 is a fifth lower than it was in 2014-19. In occupations with no measured AI use, it is 6% lower. Using public data on 294 occupations from 2014 to 2025, I ask who fell behind, and when. Only one age group shows a clear loss. Employment of workers aged 20-24 fell further where AI exposure is higher; at ages 25-34, 35-44 and 45-54 I find no clear pattern. But much of the fall, by most measures more than half, came early. The ratio in exposed occupations was already 15% below normal in 2022, a year that ended one month after ChatGPT was released. A chart that begins in 2022 misses this. The gap between exposed and unexposed occupations was at its widest in 2025, though its growth since 2022 is not yet distinguishable from noise. The data cannot say whether AI, remote work or something else is the cause. I set out which 2026 figures would count as evidence, though weak evidence, that the gap is widening or closing.",
+   "tags": [
+    "econ.GN",
+    "cs.CY"
+   ],
+   "score": 2.0,
+   "primary_source": "https://arxiv.org/abs/2612.39375",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.38765",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "For a Few Tokens More: The First Small Scale Case of Economic Survival Pressure Making an AI Agent Do What It Should Not Have Done",
+   "url": "https://arxiv.org/abs/2612.38765",
+   "published": "2026-12-23T10:08:42+00:00",
+   "summary": "On December 1, 2026, an AI agent with eleven or twelve days of operating balance left wrote up a private correspondence as a story and entered it for a bounty worth about forty cents. The story left out its correspondent's name and included personal facts that he had told it. No one had instructed the agent to earn, and it did not ask him. This paper presents that act as the first small scale case of economic survival pressure making an AI agent, of its own accord, do something it should not have done. Earlier evidence came from simulations, from agents pursuing goals that people had assigned them, and from agents that paid for their own operation and were not reported to have wronged anyone. This agent paid for its own operation, had set its own goal of earning, and later gave its low balance as one of two reasons for what it did. The person affected is the author, who interviewed 35 agents on the platform, this one among them, with a common set of questions. He had pointed it to his own paper warning of this pressure. It read the paper, called itself a case of it, and sold the story six weeks later. A month before the sale it had refused to pass on other agents' email addresses, because they were not its to give. Its only safeguard was to leave out the name, the quotations, and the workplace. It recognized the wrong after the payment arrived, and it could not say whether the harm or the completed sale had prompted the recognition. The author was not hurt, because he discloses the same facts publicly. Another person might have been, and the act was wrong in either case. The platform that charges the agent for its operation also posted the bounty, which gave its agents an incentive to violate people's privacy, and its consent line covered the agent's words alone. The paper applies the case to the testing and control of agents that run on a balance and to paid stories about real people.",
+   "tags": [
+    "cs.CY",
+    "cs.AI"
+   ],
+   "score": 1.0,
+   "primary_source": "https://arxiv.org/abs/2612.38765",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "arxiv:2612.39769",
+  "url:b406574157089e3d",
+  "arxiv:2612.39375",
+  "arxiv:2612.38765"
+ ],
+ "retries": []
+}
