@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-26",
+ "field": "ownership",
+ "generated_at": "2026-12-25T22:05:13+00:00",
+ "fetched": 50,
+ "errors": {},
+ "items": [
+  {
+   "id": "arxiv:2612.40448",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "The Impact of the MIT + NO CLAUDE License",
+   "url": "https://arxiv.org/abs/2612.40448",
+   "published": "2026-12-24T06:58:58+00:00",
+   "summary": "Can a software license that singles out one AI provider change what enterprises buy? We examine the MIT + NO CLAUDE License (MITNC-1.0) against standard MIT, public procurement and governance documents, nine earlier restrictive licenses, Anthropic's commercial terms, statutes and court decisions, and the routes through which Claude is offered. The license withholds a grant from a named provider without stopping independent customers from choosing Claude for their own purposes, but it names Claude Code, and whether buyers read that exclusion narrowly or broadly decides how far categorical treatment can reach. Our central argument is that the effect on Claude's enterprise customers depends on scale. While few of the components a firm relies on carry the license, buyers can replace a component, obtain an exception or approve a bounded use, and the effect on Claude is likely limited. If the license is widely adopted, or standardized into scanner rules and internal policies, the same constraints recur across development and research portfolios; beyond a threshold, routing work away from Claude or leaving it becomes cheaper, and the impact on Claude could be major. A cost model links adoption and categorical treatment to these thresholds. In a snapshot four days after release, adoption was concentrated in small and relicensed projects, and registry packages declaring the license had at most a few thousand weekly downloads where data were available. Because foundation and distribution rules limit adoption by core infrastructure, we hypothesize that a major impact would come through standardization before adoption, and name signposts to test this. Procurement rules apply to the label regardless of jurisdiction, while the legal weight of the training channel varies. We specify studies to test each channel and extend the model to a hypothetical version that also names OpenAI.",
+   "tags": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CY"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.40448",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.40616",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "A System Dynamics Model for Physical Limits on Recursive Self-Improvement in Artificial Intelligence",
+   "url": "https://arxiv.org/abs/2612.40616",
+   "published": "2026-12-24T08:55:51+00:00",
+   "summary": "A system dynamics model is used to examine whether such a loop could run away and how fast capability could grow. The outcome depends on how much additional research a more capable system produces as computing power increases. Growth stays finite if successive increases in computing power bring smaller research gains. Runaway can occur if these gains stay constant, even when new discoveries become harder to make. Existing data are not sufficient to decide between these cases. With diminishing gains, a period of rapid growth has an estimated probability of 0.014 over 25 years and occurs mainly when investment in hardware rises with capability. Growth in compute agrees with recorded training runs, but the effect of capability on research and investment has never been measured. Such measurements would do the most to reduce the remaining uncertainty.",
+   "tags": [
+    "cs.CY",
+    "cs.CE"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.40616",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.40764",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents",
+   "url": "https://arxiv.org/abs/2612.40764",
+   "published": "2026-12-24T11:00:35+00:00",
+   "summary": "Personal data is shared across organisations, borders, and increasingly, AI agents and models, under laws that differ by jurisdiction and sector but share a common foundation: a stated purpose, a lawful basis, rights of withdrawal, and accountability. Protocols such as HTTP and India's Unified Payments Interface (UPI) demonstrate how shared specifications enable interoperability across independently developed systems and applications.We propose a similar approach for consent-bound data exchange, enabling interoperable data exchange platforms, data controllers, processors and recipients to implement a common Data Flow Protocol across Digital Public Infrastructure (DPI) ecosystems, including systems involved in AI-driven data processing and derivation.We view consent as a privilege associated with the data we own, and granting consent for data sharing as extending the privilege attached to that data. Consent is commonly treated as a checklist maintained by the data collector. Machine-readable representation of data-flow semantics, encompassing exchange conditions, jurisdictional constraints, obligations, artifact metadata and security requirements, is rarely supported across independently operating systems. This limitation becomes particularly significant in an agentic Web, where agents request and transfer data, and models may subsequently be trained on it.In this paper, we demonstrate how AnumatiDPI, a consent-bound data exchange protocol built on the X-node architecture, can be formalised as an interoperable protocol, and how different stakeholders and agentic systems can be built on top of it. SaRaDE, a web application built around the protocol's operations, together with a reference simulation of the specification, demonstrates aspects of the protocol in operation and illustrates how informed data sharing and consent-related privileges can be managed.",
+   "tags": [
+    "cs.CY",
+    "cs.AI"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.40764",
+   "candidate": true
+  },
+  {
+   "id": "url:9636057f00ef3238",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "Meeting the Moment: A Global Fight for a Free Internet",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
+   "published": "2026-12-25T17:01:59+00:00",
+   "summary": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks. They are fundamental rights. Whether you’re a teenager in Sydney, a blogger in Riyadh, or a queer artist in Accra, whoever controls what you can say, see, and share shapes how freely you can live online. Few issues have dominated this year’s digital rights agenda quite like age verification. In Australia, we supported legal action challenging last year’s social media ban for users under 16. In the UK, we’ve continued to fight proposals seeking to regulate access to online services, from social media bans to digital ID requirements for access. In Brazil, we pushed the Data Protection Agency in charge of age assurance regulation to reject a blanket approach to age-gating obligations and to establish strong privacy protections to mitigate harms. And in the EU, we’re fighting the recently announced Kids Act alongside partners like European Digital Rights (EDRi) . Everywhere these laws pass, the result is the same: young people cut off from their communities and information they rely on, and everyone forced to hand over sensitive data just to ",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.40457",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
+   "url": "https://arxiv.org/abs/2612.40457",
+   "published": "2026-12-24T07:12:20+00:00",
+   "summary": "Large language models (LLMs) represent an unprecedented extension of our social worlds, participating in domains of relationship and influence previously reserved for humans. Unlike earlier technologies, which could passively elicit social cognition, LLMs have become social actors in their own right, capable of perceiving and adapting to us in return. Whereas prior psychological research primarily focused on the user, we argue that explaining their impact requires an account of both sides of the interaction. First, we show how a model's persona is a dynamically constructed object of design, emerging as a socially legible entity from layers of training, user context, and platform-specific features. Drawing on mechanistic interpretability, we review the internal structure of the resulting character, and how its influence on users may be shaped by representations each side forms of the other. This dyadic view invites us to examine whether established frameworks carry over to human-AI relationships, including parasociality, anthropomorphism, and the interpersonal process model of intimacy. We consider how these relationships develop, with consequences for users' beliefs and engagement with close others. Finally, we outline implications for empirical research, asking how psychology could inform model design, and help determine the kind of social actor LLMs might yet become.",
+   "tags": [
+    "cs.CY",
+    "cs.AI",
+    "cs.HC"
+   ],
+   "score": 2.0,
+   "primary_source": "https://arxiv.org/abs/2612.40457",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.40940",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "You Can't Be \"Unbiased\" on a Moving Train: The Framing of Consensus in Truth Validation Frameworks on Online Platforms",
+   "url": "https://arxiv.org/abs/2612.40940",
+   "published": "2026-12-24T13:00:30+00:00",
+   "summary": "Fact-checking is increasingly framed by global conservative/reactionary movement(s) as fundamentally opposed to 'freedom of expression', and therefore a form of censorship. Big Tech platforms, like Meta, that already interpret Trust & Safety operations as an 'Expense Centre' have directly sought, not only to dismantle fact-checking mechanisms, but directly charge fact checkers with obstructing free speech. On the other hand, while Community Notes are often celebrated as more participatory and aligned with principles of free expression, closer scrutiny of their design and operation reveals significant limitations. Drawing upon 17 interviews with fact-checkers based in India and Kenya and their own bias mitigation strategies, this paper interrogates the assumption that consensus equates to neutrality and examines how such algorithmically enforced agreement reconfigures notions of credibility and objectivity on global social media platforms. By situating the Community Notes model within broader debates on bias, neutrality, and epistemic authority, particularly as articulated by Big Tech companies and collaborative initiatives like the International Fact-Checking Network (IFCN), we argue that the pursuit of \"unbiased\" moderation paradoxically entrenches dominant linguistic and ideological hierarchies. The study calls for a more contextual and pluralist understanding of truth-validation processes, especially in the Global South, where structural asymmetries in participation continue to shape the contours of online discourse.",
+   "tags": [
+    "cs.CY"
+   ],
+   "score": 2.0,
+   "primary_source": "https://arxiv.org/abs/2612.40940",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "arxiv:2612.40448",
+  "arxiv:2612.40616",
+  "arxiv:2612.40764",
+  "url:9636057f00ef3238",
+  "arxiv:2612.40457",
+  "arxiv:2612.40940"
+ ],
+ "retries": []
+}
