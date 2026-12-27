@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-28",
+ "field": "policy",
+ "generated_at": "2026-12-27T22:05:41+00:00",
+ "fetched": 19,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:57738b63cdbcbbbc",
+   "field": "policy",
+   "source": "rss:EFF",
+   "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
+   "published": "2026-12-27T11:48:05+00:00",
+   "summary": "We live in a world where corporations and the government are constantly collecting information about us and developing new ways to extract even more of our data. In both the physical world and online, rapidly advancing digital technology has become the engine that drives surveillance as we communicate, work, shop, travel, see a doctor, and advocate for political change. This surveillance can make us vulnerable to unwanted influence over our lives and open us up to reprisals for what we do, say, and stand up for. That kind of society is not a free society. When we know we’re being watched, we speak less freely, organize less boldly, and trust our own devices less. This year, the march toward mass surveillance continued at a pace we’ve never seen before. Enhanced by AI, an out-of-control for-profit surveillance tech industry, and, in the United States, Constitution-trampling government agencies, surveillance reached further into our lives than ever—and EFF met that challenge head-on. Over the last twelve months, we’ve sued, investigated, lobbied, organized, and designed defensive tools to protect people from privacy invasions posed by companies, agencies, and bad actors that are ofte",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:57738b63cdbcbbbc"
+ ],
+ "retries": []
+}
