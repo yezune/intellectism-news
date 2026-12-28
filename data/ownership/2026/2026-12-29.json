@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-29",
+ "field": "ownership",
+ "generated_at": "2026-12-28T22:05:57+00:00",
+ "fetched": 41,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:13f2e27d1ad97b4c",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
+   "published": "2026-12-28T17:31:10+00:00",
+   "summary": "We’re at an inflection point for AI, and its future is still being decided. The real question isn’t whether AI is good or bad; it’s who gets to decide whether and how it shapes our lives, with what consequences. All of us, not just a handful of companies and officials, need to have a say in the answer. AI can be invaluable for scientists looking at everything from the inner workings of our biology to cosmic bodies in outer space . AI tools can improve accessibility for people with disabilities , facilitate police accountability initiatives , help artists express themselves , and much more. To protect those benefits, EFF intervened in several AI cases to make sure the courts hear the public interest perspective. The precedents set there must protect fair use and shield small creators so that a backlash against big AI companies doesn’t end up hurting artists, researchers, and everyday users. But governments and companies are also using AI to surveil what we do and where we go , moderate your speech , mine and sell your data to those who might use it against you , perpetuate existing biases in hiring, employment , lending, and government benefits , and shape what we see and say online",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:13f2e27d1ad97b4c"
+ ],
+ "retries": []
+}
