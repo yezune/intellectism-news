@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-30",
+ "field": "labor",
+ "generated_at": "2026-12-29T22:04:49+00:00",
+ "fetched": 16,
+ "errors": {},
+ "items": [
+  {
+   "id": "arxiv:2612.44049",
+   "field": "labor",
+   "source": "arxiv",
+   "title": "Age Meets AI: Workforce Age, Demographic Renewal, and the Speed of Automation",
+   "url": "https://arxiv.org/abs/2612.44049",
+   "published": "2026-12-28T00:11:26+00:00",
+   "summary": "Aging economies may have the greatest need for automation but the least flexibility to make productive use of it. We distinguish two demographic margins: the age of workers whose jobs are exposed and the renewal of the workforce. In a model with limited adjustment capacity calibrated to U.S. labor market data, age mainly affects adjustment costs and the socially optimal speed of adoption, whereas renewal mainly affects the gains from AI. Under the benchmark calibration, adoption should be slowest when exposure falls on prime-age workers. Older workers have weaker earnings recovery and higher exit probabilities, but shorter remaining working lives, and retirement can absorb part of the job elimination. The ranking is conditional on the calibration. When exposure is concentrated in a single age group, age also affects the gains, through the time reemployed workers remain active. In the strong-complementarity benchmark, a zero-immigration counterfactual relative to a stable workforce reduces the gains from AI per potential worker-year by about 6-7 percent at a common adoption speed in the two OECD productivity scenarios, yet lengthens the optimal transition by at most 0.3 years. Most of the shortfall in complementary labor arises after adoption is nearly complete. The demographic determinants of the desirable speed of automation thus need not coincide with those of its economic gains.",
+   "tags": [
+    "econ.GN"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.44049",
+   "candidate": true
+  },
+  {
+   "id": "url:a7dc478de34a82be",
+   "field": "labor",
+   "source": "rss:UNI Global Union",
+   "title": "UNI Global Union condemns US attack of Cuba",
+   "url": "https://uniglobalunion.org/news/uni-condemns-us-attack-cuba/",
+   "published": "2026-12-29T13:26:08+00:00",
+   "summary": "UNI Global Union strongly condemns the United States&#8217; bombing of Cuba — a clear violation of international law and respect for national sovereignty. The aggression punishes the innocent and already suffering Cuban people, under the false pretext that somehow Cuba is a threat to the US. The Trump administration’s intensifying blockade against Cuba has already The post UNI Global Union condemns US attack of Cuba appeared first on UNI Global Union .",
+   "tags": [],
+   "score": 3.75,
+   "primary_source": "https://uniglobalunion.org/news/uni-condemns-us-attack-cuba/",
+   "candidate": true
+  },
+  {
+   "id": "url:3e59aab8d59ee347",
+   "field": "labor",
+   "source": "rss:ILO Jobs",
+   "title": "National Project Coordinator - NOA (DC) (Harare, ZW)",
+   "url": "https://jobs.ilo.org/job/Harare-National-Project-Coordinator-NOA-%28DC%29/1469559733/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-12-29T00:00:00+00:00",
+   "summary": "Grade: NOA Vacancy no.: DC/HARARE/NO/2026/02 Publication date: 29 December 2026 Application deadline: 22 January 2027 midnight Harare time Job ID: 14013 Department: WORKQUALITY Organization Unit: GEDI Location: Harare Contract type: Fixed Term Contract duration: 30 months Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in technical cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In order to support the best informed process in the filling of the above-mentioned vacancy by direct selection, the ILO invites interested candidates to submit their application online by the above date. The following are eligible to apply: ILO Internal candidates in accordance with paragraphs 31 and 32 of Annex I of the Staff Regulations. External candidates* *The recruitment process for National Officer positions is subject to specific local recruitment and eligibility criteria. The ILO values diversity among its staff and welcomes applications from qualified female candidates. We also encourage applicants with disabilities. If you are unable to complete our online application form due t",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://jobs.ilo.org/job/Harare-National-Project-Coordinator-NOA-%28DC%29/1469559733/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "arxiv:2612.44049",
+  "url:a7dc478de34a82be",
+  "url:3e59aab8d59ee347"
+ ],
+ "retries": []
+}

@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-30",
+ "field": "policy",
+ "generated_at": "2026-12-29T22:05:02+00:00",
+ "fetched": 36,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:495c660012701135",
+   "field": "policy",
+   "source": "rss:EFF",
+   "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one",
+   "published": "2026-12-29T17:27:16+00:00",
+   "summary": "This year, an unprecedented wave of proposals threatened to make the internet smaller, more surveilled, and less free. EFF fought back. The internet is where we learn, organize, and build community. Yet, across the world, lawmakers and corporations have pushed to wall off the open web in the name of protecting young people online or copyright enforcement. Laws like age-gating mandates and site-blocking bills, which we saw plenty of this year, hand governments and tech giants the power to decide what we can see, say, and share—while forcing everyone, including the young people in our lives, to give up more personal information to companies. We all deserve a better internet, not a smaller one. Here is how EFF met the moment in 2026 to keep the web free and open, what that means for you, and how you can join the fight. Protecting Your Right to Browse Without Forfeiting Privacy or Safety For millions of people, 2027 starts with a new demand when they open an app or web page: prove who you are. Age-verification mandates force adults and teens alike to hand over IDs, face scans, or other sensitive data just to read, post, or find community, and every one of those databases is another bre",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one",
+   "candidate": true
+  },
+  {
+   "id": "url:7f1c66f4f85dd44f",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "Rapid City Man Convicted in Federal Court Trial of Possession of a Controlled Substance with Intent to Distribute",
+   "url": "https://www.justice.gov/usao-sd/pr/rapid-city-man-convicted-federal-court-trial-possession-controlled-substance-intent",
+   "published": "2026-12-29T12:00:00+00:00",
+   "summary": "United States Attorney Ron Parsons&nbsp;announced that a jury has convicted Anthony Story, age 48, of Rapid City, South Dakota, of Possession of a Controlled Substance with Intent to Distribute following a three-day jury trial in federal district court in Rapid City.&nbsp; The verdict was returned on December 17, 2026.",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.justice.gov/usao-sd/pr/rapid-city-man-convicted-federal-court-trial-possession-controlled-substance-intent",
+   "candidate": true
+  },
+  {
+   "id": "url:9fefd35500fcf288",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil",
+   "url": "https://www.justice.gov/usao-sdfl/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
+   "published": "2026-12-29T12:00:00+00:00",
+   "summary": "A Venezuelan businessman with ties to ousted dictator Nicolás Maduro’s regime made his initial appearance in federal court in Miami to face charges stemming from his alleged role in a sprawling international money laundering conspiracy. The newly unsealed indictment alleges that he participated in a scheme to corruptly exploit a Venezuelan public welfare program intended to provide food to vulnerable populations.&nbsp;",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.justice.gov/usao-sdfl/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
+   "candidate": true
+  },
+  {
+   "id": "url:aafcdfcb8a4b4247",
+   "field": "policy",
+   "source": "rss:EFF",
+   "title": "Meeting the Moment: How EFF Defended The Right To Speak Out Online",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-how-eff-defended-right-speak-out-online",
+   "published": "2026-12-29T17:26:53+00:00",
+   "summary": "This year, we saw unprecedented attacks on our rights to speak out. EFF fought back to protect all internet users’ free speech, including cases where people were targeted for criticizing the government, documenting immigration enforcement in the U.S., and speaking truth to power anonymously. This battle isn’t new. People rely on the internet to give them a wide audience when they speak out and demand change, and must be able to express themselves without government or corporations getting in the way. It’s essential to a world where everyone can develop their own beliefs and values, and where our access to knowledge isn’t throttled, censored, or walled off. EFF is pushing back against sweeping efforts by the United States government to surveil and censor people by defending their First Amendment rights and demanding more transparency. The court cases we’re pursuing show that the First Amendment still limits government surveillance and censorship, and that the law still provides real tools for the public to learn what their government is doing. Case Challenging Social Media Surveillance Moves Forward Since taking power, the Trump administration has used AI and other automated tools t",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/meeting-moment-how-eff-defended-right-speak-out-online",
+   "candidate": true
+  },
+  {
+   "id": "url:be3d4a7c9860a119",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil",
+   "url": "https://www.justice.gov/opa/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
+   "published": "2026-12-29T12:00:00+00:00",
+   "summary": "Walid Badih El Hage, 38, a Venezuelan businessman with ties to ousted dictator Nicolás Maduro’s regime, made his initial appearance in federal court in Miami to face charges stemming from his alleged role in a sprawling international money laundering conspiracy.",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.justice.gov/opa/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
+   "candidate": true
+  },
+  {
+   "id": "url:9d2dd21ce309071f",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "Justice Department Secures Revocation of U.S. Citizenship of Convicted Cuban Spy",
+   "url": "https://www.justice.gov/opa/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy",
+   "published": "2026-12-29T12:00:00+00:00",
+   "summary": "The U.S. Department of Justice has secured the revocation of the U.S. citizenship of Victor Manuel Rocha, a former U.S. ambassador and senior government official who secretly served as a Cuban spy for decades.",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.justice.gov/opa/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy",
+   "candidate": true
+  },
+  {
+   "id": "url:bf7deb40008116b2",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "U.S. Attorney's Office for the District of New Mexico Announces Intent to Seek Death Penalty Against Sheliky Sanchez",
+   "url": "https://www.justice.gov/usao-nm/pr/us-attorneys-office-district-new-mexico-announces-intent-seek-death-penalty-against-1",
+   "published": "2026-12-29T12:00:00+00:00",
+   "summary": "On December 29, 2026, the United States Attorney’s Office for the District of New Mexico filed a Notice of Intent to seek the death penalty against Sheliky Sanchez.",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.justice.gov/usao-nm/pr/us-attorneys-office-district-new-mexico-announces-intent-seek-death-penalty-against-1",
+   "candidate": true
+  },
+  {
+   "id": "url:e8cebe6afa221c58",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "Justice Department Secures Revocation of U.S. Citizenship of Convicted Cuban Spy",
+   "url": "https://www.justice.gov/usao-sdfl/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy",
+   "published": "2026-12-29T12:00:00+00:00",
+   "summary": "The U.S. Department of Justice has secured the revocation of the U.S. citizenship of Victor Manuel Rocha, a former U.S. ambassador and senior government official who secretly served as a Cuban spy for decades.&nbsp;",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.justice.gov/usao-sdfl/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.45229",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "The Hate Detection Suite: A Dataset, Classifiers, Prompts, and API for Antisemitism Detection Online",
+   "url": "https://arxiv.org/abs/2612.45229",
+   "published": "2026-12-28T17:43:13+00:00",
+   "summary": "Detecting hate speech is necessary for understanding social attitudes and extremification, countering misinformation and terrorist content, and informing policy and model construction. Proper detection requires both datasets and classifiers. Datasets are needed to study observed subcategories and stereotypes online, as well as to train and benchmark tools that classify hate. Classifiers, which can produce labels related to hate speech based on input samples, are needed for large-scale analysis, science, and moderation. As hate speech is highly contextual, political, constantly evolving, and nuanced, both datasets and classifiers can quickly get outdated and face performance challenges. In this report, we introduce the classifier and dataset we've constructed to fill these gaps, starting with antisemitism. We found the largest limitations across antisemitism datasets to be limited context, missing modalities, limited platforms, and inconsistent definitions of antisemitism. To rectify this, we developed and released an annotation tool that allowed our social science team to build a diverse dataset addressing these problems. We release this dataset, spanning 7,892 posts across 19 platforms, including contextual and multimodal data. We then optimized prompts for generators and decision models and trained multiple classifiers, with our best classifier performing 20% better than frontier models at antisemitism classification at under 5% of the cost and 10% of the latency. We release all the optimized prompts and classifiers at https://hateapi.com, hosting the best-performing lightweight model as well for ease of use. By introducing the Hate Detection Suite, we hope to further work towards treating hate as a robust and nuanced category of harm, improving the speed and scale of studies around it.",
+   "tags": [
+    "cs.CL",
+    "cs.CY"
+   ],
+   "score": 1.0,
+   "primary_source": "https://arxiv.org/abs/2612.45229",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:495c660012701135",
+  "url:7f1c66f4f85dd44f",
+  "url:9fefd35500fcf288",
+  "url:aafcdfcb8a4b4247",
+  "url:be3d4a7c9860a119",
+  "url:9d2dd21ce309071f",
+  "url:bf7deb40008116b2",
+  "url:e8cebe6afa221c58",
+  "arxiv:2612.45229"
+ ],
+ "retries": []
+}

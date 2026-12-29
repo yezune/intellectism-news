@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-30",
+ "field": "ownership",
+ "generated_at": "2026-12-29T22:04:56+00:00",
+ "fetched": 45,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:495c660012701135",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one",
+   "published": "2026-12-29T17:27:16+00:00",
+   "summary": "This year, an unprecedented wave of proposals threatened to make the internet smaller, more surveilled, and less free. EFF fought back. The internet is where we learn, organize, and build community. Yet, across the world, lawmakers and corporations have pushed to wall off the open web in the name of protecting young people online or copyright enforcement. Laws like age-gating mandates and site-blocking bills, which we saw plenty of this year, hand governments and tech giants the power to decide what we can see, say, and share—while forcing everyone, including the young people in our lives, to give up more personal information to companies. We all deserve a better internet, not a smaller one. Here is how EFF met the moment in 2026 to keep the web free and open, what that means for you, and how you can join the fight. Protecting Your Right to Browse Without Forfeiting Privacy or Safety For millions of people, 2027 starts with a new demand when they open an app or web page: prove who you are. Age-verification mandates force adults and teens alike to hand over IDs, face scans, or other sensitive data just to read, post, or find community, and every one of those databases is another bre",
+   "tags": [],
+   "score": 4.5,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.45263",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala",
+   "url": "https://arxiv.org/abs/2612.45263",
+   "published": "2026-12-28T17:58:45+00:00",
+   "summary": "Mainstream multilingual Large Language Models (LLMs) still offer limited support for low-resource languages such as Sinhala. We present SinhalaLM, a 32.85M-parameter decoder-only language model trained from scratch on a Sinhala corpus using a compute-aware sizing heuristic. We compare it, under a matched protocol, with SinLlama, a continually pretrained Llama-3-8B adaptation for Sinhala, on the three text-classification benchmarks of the original SinLlama study (sentiment, news category, writing style) and on a Sinhala question-answering (QA) task for which we additionally fine-tune SinLlama. Zero-shot results for Gemma-2-2B-Instruct and GPT-4o-mini situate SinhalaLM relative to widely used off-the-shelf models. Under our protocol, fine-tuned SinhalaLM outperforms the evaluated baselines on all three classification benchmarks; compared with fine-tuned SinLlama, its unweighted mean accuracy and macro-F1 across tasks are higher by 24.27 and 30.19 percentage points, with leads outside the 95% confidence intervals on every task. On QA, SinhalaLM achieves higher mean semantic similarity and ROUGE-L than all baselines while responding about 17 times faster than fine-tuned SinLlama on our hardware. Because the systems differ in size, adaptation method and training data, the results compare practical deployment options rather than isolating any single design choice. These results demonstrate the feasibility of compact, from-scratch Sinhala models.",
+   "tags": [
+    "cs.CL",
+    "cs.CY"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.45263",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.44768",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "CropYield-Bench: A Benchmark for Multivariate Time Series-Based Crop Yield Forecasting",
+   "url": "https://arxiv.org/abs/2612.44768",
+   "published": "2026-12-28T12:35:54+00:00",
+   "summary": "District yield models are often tested on one to three years and scored with pooled R-squared, which mostly measures how districts differ. We release a German district yield benchmark: a public daily panel for ten field crops in 367 districts (2000-2025) with 69,418 official yields; a strict rolling protocol that predicts each year from 2010 to 2025 with models trained up to two seasons earlier; season-end and in-season tasks; and an evaluator with fixed folds. As the main baseline, YieldFormer-DE, an ensemble of three time-series transformers (iTransformer, Temporal Fusion Transformer, PatchTST) with a district error memory, has a mean absolute percentage error of 11.2% in a retrospective test on 2016-2025, years that also informed the first model versions, against 13.8% for the 5-year average. Gradient boosting on the same inputs is level and an untuned LSTM 0.6 points behind, so the transformers are competitive, not clearly better. About three quarters of the gain over the district normal is the national and state swing between good and poor years. Retrained on the splits of two published German studies and one operational system built on the second, the ensemble leads in five of eight cases. Data, code, models and the evaluator are public.",
+   "tags": [
+    "cs.AI",
+    "cs.CY"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.44768",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.45229",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "The Hate Detection Suite: A Dataset, Classifiers, Prompts, and API for Antisemitism Detection Online",
+   "url": "https://arxiv.org/abs/2612.45229",
+   "published": "2026-12-28T17:43:13+00:00",
+   "summary": "Detecting hate speech is necessary for understanding social attitudes and extremification, countering misinformation and terrorist content, and informing policy and model construction. Proper detection requires both datasets and classifiers. Datasets are needed to study observed subcategories and stereotypes online, as well as to train and benchmark tools that classify hate. Classifiers, which can produce labels related to hate speech based on input samples, are needed for large-scale analysis, science, and moderation. As hate speech is highly contextual, political, constantly evolving, and nuanced, both datasets and classifiers can quickly get outdated and face performance challenges. In this report, we introduce the classifier and dataset we've constructed to fill these gaps, starting with antisemitism. We found the largest limitations across antisemitism datasets to be limited context, missing modalities, limited platforms, and inconsistent definitions of antisemitism. To rectify this, we developed and released an annotation tool that allowed our social science team to build a diverse dataset addressing these problems. We release this dataset, spanning 7,892 posts across 19 platforms, including contextual and multimodal data. We then optimized prompts for generators and decision models and trained multiple classifiers, with our best classifier performing 20% better than frontier models at antisemitism classification at under 5% of the cost and 10% of the latency. We release all the optimized prompts and classifiers at https://hateapi.com, hosting the best-performing lightweight model as well for ease of use. By introducing the Hate Detection Suite, we hope to further work towards treating hate as a robust and nuanced category of harm, improving the speed and scale of studies around it.",
+   "tags": [
+    "cs.CL",
+    "cs.CY"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.45229",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:495c660012701135",
+  "arxiv:2612.45263",
+  "arxiv:2612.44768",
+  "arxiv:2612.45229"
+ ],
+ "retries": []
+}
