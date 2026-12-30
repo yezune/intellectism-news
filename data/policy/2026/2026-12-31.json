@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-31",
+ "field": "policy",
+ "generated_at": "2026-12-30T22:05:22+00:00",
+ "fetched": 15,
+ "errors": {
+  "rss:DOJ": "FetchError: HTTP 403: https://www.justice.gov/news/rss"
+ },
+ "items": [
+  {
+   "id": "arxiv:2612.46833",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "Political Cycles in AI Safety Research",
+   "url": "https://arxiv.org/abs/2612.46833",
+   "published": "2026-12-29T15:48:13+00:00",
+   "summary": "Artificial intelligence (AI) safety is a global public good, and developers may fail to internalize negative AI safety externalities on third parties, leading to inefficiently low levels of AI safety research. This implies a role for state intervention; yet public support exposes AI safety research to political cycles. Administrations may give priority to dominance in an AI \"arms race\" over public safety. The current contribution studies how such political cycles affect AI safety research. In particular, we exploit a U.S. policy change in January 2025 as a natural experiment. We draw on a newly assembled corpus of 371,877 research papers on AI (from arXiv preprints) and trace the relative intensity of AI safety research in institutions with more versus less federal research funding, before and after the reform. While the number of safety papers continued to grow in every group we track, from 2025 on, the safety share fell by 0.86 percentage points more for papers at the 75th than at the 25th percentile of National Science Foundation (NSF) exposure, corresponding to about 6% of the pre-period mean. Moreover, the U.S. safety research share dropped by 3.0 percentage points relative to the U.K., amounting to about a fifth of the pre-period mean. Relative to Chinese universities, whose safety share kept rising, it dropped by 1.3 percentage points. We conduct an extensive analysis of the mechanisms and transmission channels. The results are consistent with researchers responding quickly and significantly to sudden changes in science policy.",
+   "tags": [
+    "econ.GN",
+    "cs.AI",
+    "cs.CY"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.46833",
+   "candidate": true
+  },
+  {
+   "id": "url:02216a954b34a158",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Video Message by President von der Leyen on the 20th anniversary of Romania's membership in the European Union",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907",
+   "published": "2026-12-29T23:00:00+00:00",
+   "summary": "European Commission Speech Brussels, 30 Dec 2026 “Check against delivery” Dear Romanians, Twenty years ago, Romania took its place in our European family. On that day in 2007, you returned to the heart of Eu...",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907",
+   "candidate": true
+  },
+  {
+   "id": "url:025350914eeeb449",
+   "field": "policy",
+   "source": "rss:EFF",
+   "title": "Meeting the Moment and Building the Future in 2027",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-and-building-future-2027",
+   "published": "2026-12-30T16:52:49+00:00",
+   "summary": "It’s been six months since I became EFF's new Executive Director , and we have hit the ground running in this consequential technological moment. It is truly go time for all of us to work together to ensure artificial intelligence and other technology is powering rights, justice, and democracy. And we need all of you in the fight . The world is at an inflection point—a time of both extraordinary technological possibility and potential peril. There is a vast chasm between what different people see and feel when they look at the horizon and consider what AI and other new technology will mean for the future of their lives, livelihoods, and our countries. More people than ever now know that we must win on the digital terrain to organize, speak freely, access health care, find work, get an education and participate fully in democracy. Decisions made today in our courts, legislatures, companies, and communities will determine if the power of technology empowers or oppresses for decades to come. It is just the type of pivotal moment that EFF was purpose-built to tackle. In recent weeks, we’ve highlighted how EFF work has been meeting this moment, including: Our strategic cases at all leve",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/meeting-moment-and-building-future-2027",
+   "candidate": true
+  },
+  {
+   "id": "url:6b5fd215e40e69d2",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Factsheet on the 20th anniversary of Romania's membership in the European Union",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924",
+   "published": "2026-12-29T23:00:00+00:00",
+   "summary": "European Commission Factsheet Brussels, 30 Dec 2026 Factsheet on the 20th anniversary of Romania's membership in the European Union Factsheet on the 20th anniversary of Romania's membership in the EU",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924",
+   "candidate": true
+  },
+  {
+   "id": "url:9a010d173d3c0c72",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Commission marks 20 years of EU membership for Bulgaria and Romania",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913",
+   "published": "2026-12-29T23:00:00+00:00",
+   "summary": "European Commission Press release Brussels, 30 Dec 2026 On 1 January 2027 the European Union will celebrate the 20th anniversary of Bulgaria's and Romania's EU membership.",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913",
+   "candidate": true
+  },
+  {
+   "id": "url:c6b61eb3ce88879f",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Factsheet on the 20th anniversary of Bulgaria's membership in the European Union",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923",
+   "published": "2026-12-29T23:00:00+00:00",
+   "summary": "European Commission Factsheet Brussels, 30 Dec 2026 Factsheet on the 20th anniversary of Bulgaria's membership in the European Union Factsheet on the 20th anniversary of Bulgaria's membership in the EU",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923",
+   "candidate": true
+  },
+  {
+   "id": "url:dcc1543f083d8d37",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908",
+   "published": "2026-12-29T23:00:00+00:00",
+   "summary": "European Commission Speech Brussels, 30 Dec 2026 “Check against delivery” Dear Bulgarians, Twenty years ago, we welcomed Bulgaria back into the European family. On that day in 2007 Bulgaria joined our common...",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "arxiv:2612.46833",
+  "url:02216a954b34a158",
+  "url:025350914eeeb449",
+  "url:6b5fd215e40e69d2",
+  "url:9a010d173d3c0c72",
+  "url:c6b61eb3ce88879f",
+  "url:dcc1543f083d8d37"
+ ],
+ "retries": []
+}

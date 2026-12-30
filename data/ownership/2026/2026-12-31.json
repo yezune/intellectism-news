@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-31",
+ "field": "ownership",
+ "generated_at": "2026-12-30T22:05:16+00:00",
+ "fetched": 16,
+ "errors": {
+  "rss:DOJ": "FetchError: HTTP 403: https://www.justice.gov/news/rss"
+ },
+ "items": [
+  {
+   "id": "arxiv:2612.46656",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Circumstance or Effort? Fairness Auditing Under Declared Worldviews",
+   "url": "https://arxiv.org/abs/2612.46656",
+   "published": "2026-12-29T14:11:11+00:00",
+   "summary": "Every fairness audit of a high-stakes decision rests on a judgment, declared or not, about which attributes count as a person's own and which as circumstance. A test score, a credential, or a credit history records both. Theories of equality of opportunity disagree about how to treat such attributes, and in practice the choice is buried in modelling assumptions which a reader cannot easily contest. In contrast, we propose a new audit protocol in which the boundary between the two is an explicit parameter, declared in advance and released with the verdict. The auditor declares which attributes count as circumstance, which as legitimate grounds for selection, and which as a mix of the two. A declared rule then compares outcomes across the groups so defined, for example by asking whether people from an advantaged background fare better without a qualification than people from a disadvantaged background do with it. The verdict is transparent about its limitations: it reports, alongside its outcome, the gaps too small for the data to detect, the comparisons the data cannot make, and the alternative declarations under which it would differ. Unlike causal fairness approaches that treat the protected attribute as the treatment, the audit treats the qualification as the treatment and uses the protected attribute only to define the groups it compares. We demonstrate the protocol on synthetic data with known truth, a factorial survey, and census microdata, three data sets chosen to exercise different components of the protocol. In each setting, a reader who disagrees with the declaration can see exactly where their disagreement would change the outcome of the audit.",
+   "tags": [
+    "cs.CY",
+    "stat.ME",
+    "stat.ML"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.46656",
+   "candidate": true
+  },
+  {
+   "id": "url:025350914eeeb449",
+   "field": "ownership",
+   "source": "rss:EFF",
+   "title": "Meeting the Moment and Building the Future in 2027",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-and-building-future-2027",
+   "published": "2026-12-30T16:52:49+00:00",
+   "summary": "It’s been six months since I became EFF's new Executive Director , and we have hit the ground running in this consequential technological moment. It is truly go time for all of us to work together to ensure artificial intelligence and other technology is powering rights, justice, and democracy. And we need all of you in the fight . The world is at an inflection point—a time of both extraordinary technological possibility and potential peril. There is a vast chasm between what different people see and feel when they look at the horizon and consider what AI and other new technology will mean for the future of their lives, livelihoods, and our countries. More people than ever now know that we must win on the digital terrain to organize, speak freely, access health care, find work, get an education and participate fully in democracy. Decisions made today in our courts, legislatures, companies, and communities will determine if the power of technology empowers or oppresses for decades to come. It is just the type of pivotal moment that EFF was purpose-built to tackle. In recent weeks, we’ve highlighted how EFF work has been meeting this moment, including: Our strategic cases at all leve",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.eff.org/deeplinks/2026/12/meeting-moment-and-building-future-2027",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.45694",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale",
+   "url": "https://arxiv.org/abs/2612.45694",
+   "published": "2026-12-29T00:07:12+00:00",
+   "summary": "Generative Artificial Intelligence (GenAI) is increasingly entering customer service through two organizational configurations: automation of customer-facing interactions and augmentation of frontline employees. This paper examines both configurations in production operations at a Brazilian mobility and payments platform. Study 1 analyzes daily chatbot-containment rates before and after the introduction of GenAI in a customer-facing chatbot. Mean daily containment was higher during the GenAI period across all comparison windows, although interrupted time-series estimates varied by window. Study 2 draws on an initial panel covering 5,611 operator-month observations for 1,219 operators. Using operator and provider-by-month fixed effects, the analysis found that recorded copilot use was associated with lower rates of repeat calls for the same reason, while associations with average handling time and customer satisfaction were not statistically significant. By examining automation and augmentation within a common service system, this research highlights the importance of assessing GenAI through multiple operational outcomes.",
+   "tags": [
+    "cs.HC",
+    "cs.AI",
+    "cs.CY",
+    "econ.EM"
+   ],
+   "score": 1.0,
+   "primary_source": "https://arxiv.org/abs/2612.45694",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "arxiv:2612.46656",
+  "url:025350914eeeb449",
+  "arxiv:2612.45694"
+ ],
+ "retries": []
+}
