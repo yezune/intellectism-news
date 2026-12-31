@@ -1,0 +1,26 @@
+{
+ "date": "2027-01-01",
+ "field": "labor",
+ "generated_at": "2026-12-31T22:05:04+00:00",
+ "fetched": 17,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:abc7bba1c0a70926",
+   "field": "labor",
+   "source": "rss:US DOL",
+   "title": "Unemployment Insurance Weekly Claims Report",
+   "url": "http://www.dol.gov/newsroom/releases/eta/eta20261231",
+   "published": "2026-12-31T12:00:00+00:00",
+   "summary": "In the week ending December 26, the advance figure for seasonally adjusted initial claims was 188,000, an increase of 6,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 181,000 to 182,000. The 4-week moving average was 186,250, an increase of 1,750 from the previous week's unrevised average of 184,500.",
+   "tags": [],
+   "score": 5.25,
+   "primary_source": "http://www.dol.gov/newsroom/releases/eta/eta20261231",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:abc7bba1c0a70926"
+ ],
+ "retries": []
+}

@@ -1,0 +1,153 @@
+{
+ "date": "2027-01-01",
+ "field": "policy",
+ "generated_at": "2026-12-31T22:05:20+00:00",
+ "fetched": 42,
+ "errors": {},
+ "items": [
+  {
+   "id": "url:19f6e214a4f39468",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "U.S. Attorney’s Office for the Southern District of Florida Announces Landmark Prosecutions and Significant Enforcement Results in 2026",
+   "url": "https://www.justice.gov/usao-sdfl/pr/us-attorneys-office-southern-district-florida-announces-landmark-prosecutions-and",
+   "published": "2026-12-31T12:00:00+00:00",
+   "summary": "The United States Attorney’s Office for the Southern District of Florida (USAO-SDFL) closes 2026 with a year of landmark prosecutions, significant enforcement accomplishments, and renewed momentum in its mission to protect the American people and uphold the rule of law.",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.justice.gov/usao-sdfl/pr/us-attorneys-office-southern-district-florida-announces-landmark-prosecutions-and",
+   "candidate": true
+  },
+  {
+   "id": "url:6784e15ab9dda1aa",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "Appellate Court Upholds Federal Management Rule for Mexican Gray Wolves",
+   "url": "https://www.justice.gov/opa/pr/appellate-court-upholds-federal-management-rule-mexican-gray-wolves",
+   "published": "2026-12-31T12:00:00+00:00",
+   "summary": "The U.S. Court of Appeals for the Ninth Circuit today upheld the U.S. Fish and Wildlife Service’s (USFWS) designation of wild Mexican gray wolves in the United States as a “nonessential” population under the Endangered Species Act (ESA). That designation provides USFWS with additional management flexibility that is critical to balancing Mexican wolf recovery with the needs of communities in Arizona and New Mexico, including landowners and livestock producers.",
+   "tags": [],
+   "score": 6.0,
+   "primary_source": "https://www.justice.gov/opa/pr/appellate-court-upholds-federal-management-rule-mexican-gray-wolves",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.48104",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "Security and Integrity: The Boundary Dynamics of Research Governance",
+   "url": "https://arxiv.org/abs/2612.48104",
+   "published": "2026-12-30T09:38:28+00:00",
+   "summary": "Research security and research integrity are often discussed together, sometimes as near-synonyms or points on a single scale. Yet conflating them obscures the real issue. Academia judges integrity by universal norms it sets and upholds across borders. Security judgements vary with the community those borders define. These binary assessments on orthogonal axes define four quadrants. One quadrant captures many cases policymakers cite: disclosure failures coincide with security concerns. Another poses a harder, easily overlooked challenge: integrity is upheld, yet security concerns arise. Individually legitimate choices can add up to 'silent erosion'. As researchers gravitate towards more attractive environments, one community gains an advantage over another with different security interests. Where the latter struggles to develop and retain talent and technology, growing dependence on research systems elsewhere can erode its capacity to sustain, on its own terms, research it considers vital. With AI-era open science and research platforms, this erosion can proceed at unprecedented speed and scale. As technology advances and geopolitics shifts, who will retain the power to draw these boundaries tomorrow? What sustains that power? Higher walls and stricter compliance are not enough. A community sustains that power when researchers worldwide keep choosing to participate in its scientific life and the next generation flourishes. That requires research environments rooted in academic autonomy and utmost integrity, and interoperable infrastructure governed jointly across borders. The four-quadrant framework offers academia and policymakers a compass for discerning, on both sides of shifting boundaries, what each must uphold and what both should pursue together.",
+   "tags": [
+    "physics.soc-ph",
+    "cs.CY",
+    "physics.hist-ph"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.48104",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.48153",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "Catalog of Field-specific Ethical Requirements for AI Certification",
+   "url": "https://arxiv.org/abs/2612.48153",
+   "published": "2026-12-30T10:08:45+00:00",
+   "summary": "How to deal with ethical challenges when using artificial intelligence (AI) applications in the fields of arts, biometric profiling, industry and critical infrastructure, law enforcement, medicine and care and social networks? The \"Catalog of Field-specific ethical requirements\" offers guidance and provides a basis for ethical reflection on this question. This work continues our effort tied to the \"Zertifizierte KI\" project, one of the KI.NRW flagship projects, financed by the Ministry of Economic Affairs, Innovation, Digitalization, and Energy of the State of North Rhine-Westphalia. The project seeks to develop certification methods for trustworthy artificial intelligence (AI). While in our Use Case Catalog we documented 18 potential fields ofapplication for AI systems, in our Catalog of General Ethical Requirements for AI Certification, we sought to propose general principles, evaluation criteria, normative recommendations, and practical implementations that can help developers and other types of stakeholders in making trustworthy AI development a pragmatic endeavor. Building upon the above mentioned works, this study explores the ethical challenges of applying the general principles and practices we mapped onto specific fields of application.",
+   "tags": [
+    "cs.CY"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.48153",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.48724",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
+   "url": "https://arxiv.org/abs/2612.48724",
+   "published": "2026-12-30T16:02:44+00:00",
+   "summary": "Recent artificial intelligence regulations increasingly set legal obligations on governance-relevant properties of machine learning workloads. Determining these properties is particularly challenging in cloud and high-performance computing infrastructures, where virtual machines and containers conceal workload semantics from the host. To address this challenge, we propose AIGENT, a non-invasive, operator-side framework that infers workload phase, type, task, model, and combined model-task categories using only host-level telemetry collected outside the virtualisation boundary. By combining feature selection via Extra Trees with temporal modelling using Gaussian Processes, Long Short-Term Memory networks, Transformer networks, and convolution-augmented Transformer (Conformer) networks, we demonstrate that host-visible telemetry contains sufficient information to distinguish these workload properties reliably. Our evaluation shows that the Conformer classifier achieves 99.84% accuracy and 99.83% weighted F1 for coarse-grained type classification (large language model (LLM) vs. non-LLM), 97.62% accuracy for fine-grained model-task classification, and an inference latency of $\\approx 1.5$ ms per input sequence. Beyond regulatory verification, classification-aware scheduling reduces aggregate workload execution time by 3.59% compared with the average random-placement baseline on a high-performance cluster testbed. These results demonstrate the feasibility of privacy-preserving, real-time inference of governance-relevant machine learning workload properties, providing a practical foundation for AI governance and workload-aware infrastructure management.",
+   "tags": [
+    "cs.LG",
+    "cs.CY",
+    "cs.DC"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.48724",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.48993",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "Privacy Challenges in Data Stewardship at Higher Education Institutions in the USA",
+   "url": "https://arxiv.org/abs/2612.48993",
+   "published": "2026-12-30T17:58:42+00:00",
+   "summary": "Higher education institutions (HEIs) have become complex ecosystems of digital technologies supporting education, research, HR, health, campus law enforcement, and other services. As these technologies collect enormous amounts of data from their users and the environment, there has been a surge in interest among researchers, practitioners, and private vendors to leverage this data for research and product development. However, HEIs are subject to legal and ethical obligations to ensure the privacy and safety of data subjects. How these obligations are carried out, and what challenges may bar their fulfillment, remain unexplored. To address this gap, we conducted a semi-structured interview study with 26 participants spanning HEI leadership, data stewards, and researchers at 17 HEIs across the United States. Following a grounded theory approach, we discover that privacy and liability concerns are major factors data stewards consider before sharing data. However, a lack of a standardized process and expertise in data privacy mechanisms and threat modeling tools preclude them from accurately determining and quantifying privacy risks. Consequently, privacy is generally reduced to preventing unauthorized access to data, overlooking a broader range of harms. This situation favors sharing data with industry partners because they offer contractual safeguards and established connections as well as can boost institutional reputation. In contrast, critical research that might surface practices portraying the institution in a negative light are generally not supported. We discuss the implications of our findings and provide concrete recommendations for the S&P community, data stewards, and HEI leadership to meaningfully improve privacy and safety of institutional data.",
+   "tags": [
+    "cs.CY"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.48993",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.49055",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "Preaching to the Choir: Audience Curation and Controversial Sharing on Digital Platforms",
+   "url": "https://arxiv.org/abs/2612.49055",
+   "published": "2026-12-30T18:33:55+00:00",
+   "summary": "Platforms try to curb controversial content by making it socially costly to share, for example through public notes and visible credibility scores. This approach follows the logic of spiral of silence theory, in which people who fear social disapproval withhold views they expect others to reject. Yet the theory assumes a largely fixed audience, whereas digital platforms let users choose who receives their content. We examine whether the people most sensitive to social disapproval share less controversial content on platforms where they can choose their audience, using survey-experimental data from 2,740 respondents in India, Pakistan, and Nigeria. We show that controversy lowers sharing intentions overall, but respondents higher in fear of isolation and willingness to self-censor generally report greater intentions to share controversial content. They also describe audiences that are more predictable and include a larger proportion of strong ties. To account for this pattern, we extend the spiral of silence theory with \"audience curation,\" the idea that users manage the social risk of sharing by choosing who receives and evaluates their content. Social pressure may thus redirect controversial expression toward supportive audiences as well as suppress it. Platform governance should therefore look beyond content moderation to platform affordances and consider whether interventions that rely on social disapproval remain effective when users can choose who judges them.",
+   "tags": [
+    "cs.SI",
+    "cs.CY"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.49055",
+   "candidate": true
+  },
+  {
+   "id": "url:1cd84f91e4d74a03",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "USAO-KS moves to denaturalize Chinese immigrant over falsified identity",
+   "url": "https://www.justice.gov/usao-ks/pr/usao-ks-moves-denaturalize-chinese-immigrant-over-falsified-identity",
+   "published": "2026-12-31T12:00:00+00:00",
+   "summary": "The U.S. Attorney’s Office for the District of Kansas (USAO-KS) seeks the denaturalization of a Chinese immigrant who allegedly used a false identity to become a United States citizen after he had received a deportation order.&nbsp;",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.justice.gov/usao-ks/pr/usao-ks-moves-denaturalize-chinese-immigrant-over-falsified-identity",
+   "candidate": true
+  },
+  {
+   "id": "url:f1f4b1698d28bf7f",
+   "field": "policy",
+   "source": "rss:DOJ",
+   "title": "National Fraud Enforcement Division Delivers Landmark First-Year Results",
+   "url": "https://www.justice.gov/opa/pr/national-fraud-enforcement-division-delivers-landmark-first-year-results",
+   "published": "2026-12-30T12:00:00+00:00",
+   "summary": "The Justice Department today announced the National Fraud Enforcement Division’s 2026 enforcement results.",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://www.justice.gov/opa/pr/national-fraud-enforcement-division-delivers-landmark-first-year-results",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "url:19f6e214a4f39468",
+  "url:6784e15ab9dda1aa",
+  "arxiv:2612.48104",
+  "arxiv:2612.48153",
+  "arxiv:2612.48724",
+  "arxiv:2612.48993",
+  "arxiv:2612.49055",
+  "url:1cd84f91e4d74a03",
+  "url:f1f4b1698d28bf7f"
+ ],
+ "retries": []
+}
