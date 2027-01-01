@@ -1,0 +1,78 @@
+{
+ "date": "2027-01-02",
+ "field": "policy",
+ "generated_at": "2027-01-01T22:05:15+00:00",
+ "fetched": 34,
+ "errors": {},
+ "items": [
+  {
+   "id": "arxiv:2612.50644",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure",
+   "url": "https://arxiv.org/abs/2612.50644",
+   "published": "2026-12-31T15:01:39+00:00",
+   "summary": "As Large Language Models (LLMs) become more capable and are increasingly used in practical applications, reliable evaluation becomes more important. Benchmarks are the main method used to compare models across commonsense reasoning, knowledge, mathematics, summarization, programming, and more recent reasoning tasks. However, the results presented by benchmarks are highly dependent on the benchmarks selected and on the way the evaluations are performed. In this review, we first study how LLM benchmarks evolved from standard NLP tasks to more challenging reasoning and real-world problems. We show that newer benchmarks have increased the difficulty of evaluation, but problems such as saturation, data contamination, and sensitivity to evaluation settings are still present. We then examine six major leader-boards and show that they use different benchmark sets, few-shot settings, answer extraction methods, and scoring metrics. Therefore, the standardization provided by leader-boards remains limited. We also discuss important properties that are not captured well by capability scores alone, including reliability, factuality, safety, fairness, multilingual performance, calibration, agentic behavior, and deployment outcomes. Based on these observations, we present a three-layer framework for LLM evaluation infrastructure. The first layer concerns the governance and maintenance of benchmarks, the second concerns evaluation protocols, and the third concerns how evaluation results influence model development, selection, and deployment. Finally, we present recommendations for future evaluation ecosystems, including multidimensional reporting, transparent evaluation settings, and evaluations that better match the intended deployment conditions.",
+   "tags": [
+    "cs.CL",
+    "cs.AI",
+    "cs.CY"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.50644",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.49711",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "Which Aspects of Public Responses to Generative AI Are Associated with National Cultural Dimensions? A 39-Country Comparison of YouTube Comments",
+   "url": "https://arxiv.org/abs/2612.49711",
+   "published": "2026-12-31T03:53:33+00:00",
+   "summary": "How the public responds to generative AI (GAI) may shape its adoption and governance. Previous cross-national studies have linked attitudes and perceptions of AI to national cultural dimensions, but it remains unclear which aspects of broader public responses are associated with culture. Public responses can differ in what people discuss and in how favorably they discuss it, and differences in favorability may reflect either a general tendency across issues or responses specific to particular issues. We therefore ask how similar countries are in what they discuss about GAI and how favorably they discuss it, and where associations with national culture appear within these response patterns. We analyzed GAI-related YouTube comments visible in searches from 39 countries, sorted them into eight issue groups, and measured how much each issue group was discussed (GAI Interest) and how favorably it was discussed (GAI Sentiment). We further distinguished each country's average sentiment across issues (general GAI Sentiment) from its distinctive sentiment toward particular issues (issue-specific GAI Sentiment). Countries were broadly similar in both GAI Interest and GAI Sentiment. \"Learning and Education\" was the most favorably discussed issue group in 37 of the 39 countries, whereas \"Risk, Society, and Governance\" was the least favorably discussed in all 39. Hofstede's six cultural dimensions were jointly associated with general GAI Sentiment, accounting for 28% of its between-country variation, while showing little association with GAI Interest or issue-specific GAI Sentiment. These findings suggest that the cross-national differences associated with culture are broad rather than issue-specific.",
+   "tags": [
+    "cs.CY",
+    "cs.SI"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.49711",
+   "candidate": true
+  },
+  {
+   "id": "url:98040c381970cc01",
+   "field": "policy",
+   "source": "rss:European Commission",
+   "title": "EU-Indonesia trade and investment agreements start applying",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912",
+   "published": "2026-12-31T23:00:00+00:00",
+   "summary": "European Commission Press release Brussels, 01 Jan 2027 Today, 1 January 2027, the EU-Indonesia Comprehensive Economic Partnership Agreement (CEPA) and Investment Protection Agreement (IPA) will start being provisionally applied.",
+   "tags": [],
+   "score": 3.0,
+   "primary_source": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.50527",
+   "field": "policy",
+   "source": "arxiv",
+   "title": "Measuring Stochastic Events in a Press Archive with Local Open-Weight Models: Validation without Human Labels",
+   "url": "https://arxiv.org/abs/2612.50527",
+   "published": "2026-12-31T14:00:54+00:00",
+   "summary": "Research on cabinet politics treats protests, economic crises, scandals and natural disasters as shocks that can destabilise governments, but comparable event histories for presidential democracies are scarce and costly to code by hand. This paper examines whether open-weight language models deployed locally can measure these events in a historical press archive, and how such measures can be validated before human labels exist. I used one model to code 4,823 country-pages of the Latin American Weekly Report on Brazil, Venezuela, Costa Rica and Mexico (1980-2019), selected by a classifier that predicts calls for ministers' resignations. In addition, six models coded a sample of 240 pages, on which each model was compared with the consensus of the other five in order to choose the deployed model and correct its country-year shares. The results show that the evidence depends on the event. The measure of economic crises has the strongest support: it is stable across prompt variants, tracks recession years and rises in all five documented crises, although its agreement with the consensus (F1 = 0.62) falls short of the 0.7 criterion. Protests and scandals pass two of the four checks each, and the external check of scandals is partly circular. Natural disasters are too rare in these pages to be compared with the consensus, and their measure misses most of the documented episodes. The paper contributes a design in which one consensus of local models serves to choose, evaluate and correct a measure, and four checks show, event by event, how much evidence stands behind it. These checks do not establish accuracy, so the measures still need human coding before they enter substantive models.",
+   "tags": [
+    "cs.CL",
+    "cs.CY"
+   ],
+   "score": 1.0,
+   "primary_source": "https://arxiv.org/abs/2612.50527",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "arxiv:2612.50644",
+  "arxiv:2612.49711",
+  "url:98040c381970cc01",
+  "arxiv:2612.50527"
+ ],
+ "retries": []
+}

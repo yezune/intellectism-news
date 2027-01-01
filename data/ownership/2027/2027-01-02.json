@@ -1,0 +1,48 @@
+{
+ "date": "2027-01-02",
+ "field": "ownership",
+ "generated_at": "2027-01-01T22:05:09+00:00",
+ "fetched": 40,
+ "errors": {},
+ "items": [
+  {
+   "id": "arxiv:2612.50644",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure",
+   "url": "https://arxiv.org/abs/2612.50644",
+   "published": "2026-12-31T15:01:39+00:00",
+   "summary": "As Large Language Models (LLMs) become more capable and are increasingly used in practical applications, reliable evaluation becomes more important. Benchmarks are the main method used to compare models across commonsense reasoning, knowledge, mathematics, summarization, programming, and more recent reasoning tasks. However, the results presented by benchmarks are highly dependent on the benchmarks selected and on the way the evaluations are performed. In this review, we first study how LLM benchmarks evolved from standard NLP tasks to more challenging reasoning and real-world problems. We show that newer benchmarks have increased the difficulty of evaluation, but problems such as saturation, data contamination, and sensitivity to evaluation settings are still present. We then examine six major leader-boards and show that they use different benchmark sets, few-shot settings, answer extraction methods, and scoring metrics. Therefore, the standardization provided by leader-boards remains limited. We also discuss important properties that are not captured well by capability scores alone, including reliability, factuality, safety, fairness, multilingual performance, calibration, agentic behavior, and deployment outcomes. Based on these observations, we present a three-layer framework for LLM evaluation infrastructure. The first layer concerns the governance and maintenance of benchmarks, the second concerns evaluation protocols, and the third concerns how evaluation results influence model development, selection, and deployment. Finally, we present recommendations for future evaluation ecosystems, including multidimensional reporting, transparent evaluation settings, and evaluations that better match the intended deployment conditions.",
+   "tags": [
+    "cs.CL",
+    "cs.AI",
+    "cs.CY"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.50644",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.50306",
+   "field": "ownership",
+   "source": "arxiv",
+   "title": "The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education",
+   "url": "https://arxiv.org/abs/2612.50306",
+   "published": "2026-12-31T11:50:11+00:00",
+   "summary": "A machine learning notebook can run without error even when data leakage invalidates its performance estimate on new data. As generative artificial intelligence (AI) makes notebooks easier to produce, instructors need to teach and assess how students verify results. The AI Co-Educator pairs a semester workflow with a Verification Contract. Students specify the task, predict a result by hand, test a counterexample, explain the outcome, and document the check so others can repeat it. A public-data dry run and a synthetic stress test of closed and open-weight models illustrate pre-release testing. The leakage probe detected few changes and was more often unavailable, usually because the solution returned no shifted-test output. Closed models scored higher when the prompt named the scored checks. Most open-weight runs returned no usable output. Instructors can use these checks to refine assignment specifications and rubrics before release.",
+   "tags": [
+    "cs.CY",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.50306",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "arxiv:2612.50644",
+  "arxiv:2612.50306"
+ ],
+ "retries": []
+}

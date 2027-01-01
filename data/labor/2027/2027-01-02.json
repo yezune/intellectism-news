@@ -1,0 +1,62 @@
+{
+ "date": "2027-01-02",
+ "field": "labor",
+ "generated_at": "2027-01-01T22:05:01+00:00",
+ "fetched": 22,
+ "errors": {},
+ "items": [
+  {
+   "id": "arxiv:2612.49505",
+   "field": "labor",
+   "source": "arxiv",
+   "title": "Multiskilling Training and Staffing Responses to Automation: Evidence from the Korean Workplace Panel Survey, 2015-2023",
+   "url": "https://arxiv.org/abs/2612.49505",
+   "published": "2026-12-31T00:15:58+00:00",
+   "summary": "Do establishments that train workers for multiple tasks respond differently to automation? I link each of 9,760 establishment-year observations in the Korean Workplace Panel Survey for 2017-2023 to the preceding survey wave. Establishments with prior multiskilling training report additional automation more often than those without it. Most of the difference comes from cases in which existing workers take charge of automated tasks or move to other tasks. The adjusted probability of reporting automation together with either response is 8.90 percentage points higher with prior training (95% confidence interval, 6.49 to 11.30). For automation accompanied by headcount reduction, the difference is -0.27 points (-0.88 to 0.34). Among the 1,084 reports of automation, the adjusted share citing headcount reduction is 7.20 points lower with prior training. This gap narrows when the model includes training in the outcome wave. Annual direct employment remains stable or rises in 42 of the 107 cases reporting headcount reduction. The lower share of reductions among automation reports does not imply fewer reduction reports overall or establish that training protects jobs.",
+   "tags": [
+    "econ.GN"
+   ],
+   "score": 4.0,
+   "primary_source": "https://arxiv.org/abs/2612.49505",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.49684",
+   "field": "labor",
+   "source": "arxiv",
+   "title": "Homicides, Labor Markets, and Climate Shocks in Ecuador, 2018-2026: Inferential Evidence from a Province-Month Panel",
+   "url": "https://arxiv.org/abs/2612.49684",
+   "published": "2026-12-31T03:26:46+00:00",
+   "summary": "This paper examines the relationship between labor market conditions and lethal violence in Ecuador using a balanced panel of 24 provinces and 104 months (January 2018-August 2026). We combine official homicide records, population projections, labor-force microdata, and the Oceanic Nino Index (ONI). A difference-in-differences design interacts El Nino months with provincial agricultural employment shares. A one-standard-deviation increase in agricultural exposure is associated with a 0.036 log-point increase in homicide rates during El Nino months (SE 0.016; 95% CI 0.003-0.070; wild cluster bootstrap p = 0.040; randomization-inference p = 0.0655). The association is sensitive to province-specific trends, the exclusion of the onset months of 2026, and alternative episode dating. Balanced-window pre-onset coefficients are jointly indistinguishable from zero, but the full-window pre-trend test rejects. Estimated differences between demographic and rural-urban subgroups are not statistically significant. An event study around the January 2024 internal armed conflict decree finds no significant differential change for provinces with weaker labor markets; a synthetic control for Esmeraldas is suggestive only. Cross-sectional labor-market associations are weak and unstable. These findings provide limited evidence consistent with a labor-income channel, but do not identify its causal effect and cannot account for the magnitude of Ecuador's homicide wave. The results highlight the importance of testing alternative explanations and explicitly accounting for climate conditions in subsequent analyses.",
+   "tags": [
+    "econ.GN"
+   ],
+   "score": 3.0,
+   "primary_source": "https://arxiv.org/abs/2612.49684",
+   "candidate": true
+  },
+  {
+   "id": "arxiv:2612.51177",
+   "field": "labor",
+   "source": "arxiv",
+   "title": "Social Cost of Carbon in a Deterministic Climate-Economy Equilibrium Model",
+   "url": "https://arxiv.org/abs/2612.51177",
+   "published": "2026-12-31T18:56:25+00:00",
+   "summary": "What if carbon policy required, starting today, that the atmospheric carbon stock never increase? We study this mandate in a brown-green extension of the climate-economy model of Golosov et al. [\"Optimal taxes on fossil fuel in general equilibrium\", Econometrica, 2014]. There, the optimal carbon tax is obtained from first-order conditions, as the tax under which the market equilibrium replicates the planner's allocation. For the model with the mandate, we solve the planner's Bellman equation: under full capital depreciation and an elasticity of substitution between the two energy sources below one, we derive the stationary value function analytically. We define the tax as the gap between the marginal products of brown and final-good labor, divided by emissions per unit of brown labor, that is, the value of emitting one more unit at the planner's optimum, and show that, in the stationary regime, it equals the Golosov et al. tax under geometric carbon decay, evaluated at the constrained allocation and adjusted for a one-period delay in damages, plus a premium proportional to the mandate's multiplier. Below a threshold on the excess carbon stock, the stock constraint binds and emissions exactly offset natural carbon removal; at and above it, the premium vanishes.",
+   "tags": [
+    "q-fin.MF",
+    "econ.GN",
+    "math.OC"
+   ],
+   "score": 2.5,
+   "primary_source": "https://arxiv.org/abs/2612.51177",
+   "candidate": true
+  }
+ ],
+ "candidates": [
+  "arxiv:2612.49505",
+  "arxiv:2612.49684",
+  "arxiv:2612.51177"
+ ],
+ "retries": []
+}
